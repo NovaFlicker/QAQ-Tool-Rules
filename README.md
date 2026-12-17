@@ -15,5 +15,10 @@
 ```bash
 python3 generator.py --input data/seed.json --out dist --base-url <base-url>
 ```
-
+```bash
+python log_import.py 日志文件.log --rules seed.json --min-count 1
+```
+```bash
+python log_import.py 日志文件.log --rules seed.json --min-count 5
+```
 生成文件在 `dist/<客户端>/` 下，引用片段在 `dist/snippets/` 下。
