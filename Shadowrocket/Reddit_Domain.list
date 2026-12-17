@@ -1,0 +1,8 @@
+# NAME: Reddit
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 4
+.redd.it
+.reddit.com
+.redditmedia.com
+.redditstatic.com

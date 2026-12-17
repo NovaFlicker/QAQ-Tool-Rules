@@ -1,0 +1,6 @@
+# NAME: PayPal
+# CLIENT: Loon
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 2
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com

@@ -1,0 +1,10 @@
+# NAME: Steam
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 6
+DOMAIN,steamcdn-a.akamaihd.net
+DOMAIN-SUFFIX,steamcommunity.com
+DOMAIN-SUFFIX,steamcontent.com
+DOMAIN-SUFFIX,steamgames.com
+DOMAIN-SUFFIX,steampowered.com
+DOMAIN-SUFFIX,steamstatic.com

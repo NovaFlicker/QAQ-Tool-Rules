@@ -1,0 +1,26 @@
+# NAME: GlobalMedia
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 21
+payload:
+  - '.bbc.co.uk'
+  - '.bbc.com'
+  - '.bgm.tv'
+  - '.bloomberg.com'
+  - '.cnn.com'
+  - '.ddys.app'
+  - '.ddys.io'
+  - '.ddys.lat'
+  - '.emby.moe'
+  - '.ft.com'
+  - '.jianpian.tv'
+  - '.jianpian25.com'
+  - '.media-imdb.com'
+  - '.ncat22.com'
+  - '.ncat3.com'
+  - '.nytimes.com'
+  - '.reuters.com'
+  - '.strem.io'
+  - '.theguardian.com'
+  - '.tmdb.org'
+  - '.wsj.com'

@@ -1,0 +1,8 @@
+# NAME: Line
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 4
+host-suffix,lin.ee,Line
+host-suffix,line-apps.com,Line
+host-suffix,line-scdn.net,Line
+host-suffix,line.me,Line

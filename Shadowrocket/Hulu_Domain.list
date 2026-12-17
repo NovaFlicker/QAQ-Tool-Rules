@@ -1,0 +1,6 @@
+# NAME: Hulu
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 2
+.hulu.com
+.hulustream.com

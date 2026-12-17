@@ -1,0 +1,9 @@
+# NAME: Disney
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 5
+host-suffix,bamgrid.com,Disney
+host-suffix,disney-plus.net,Disney
+host-suffix,disney.com,Disney
+host-suffix,disneyplus.com,Disney
+host-suffix,dssott.com,Disney

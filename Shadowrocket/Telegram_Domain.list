@@ -1,0 +1,8 @@
+# NAME: Telegram
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 4
+.t.me
+.telegram.me
+.telegram.org
+.telesco.pe

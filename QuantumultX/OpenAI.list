@@ -1,0 +1,8 @@
+# NAME: OpenAI
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 4
+host-suffix,chatgpt.com,OpenAI
+host-suffix,oaistatic.com,OpenAI
+host-suffix,oaiusercontent.com,OpenAI
+host-suffix,openai.com,OpenAI

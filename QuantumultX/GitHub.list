@@ -1,0 +1,10 @@
+# NAME: GitHub
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 6
+host-suffix,github.blog,GitHub
+host-suffix,github.com,GitHub
+host-suffix,github.dev,GitHub
+host-suffix,github.io,GitHub
+host-suffix,githubassets.com,GitHub
+host-suffix,githubusercontent.com,GitHub

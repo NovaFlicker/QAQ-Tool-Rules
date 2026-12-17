@@ -1,0 +1,51 @@
+# NAME: Developer
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 47
+host-suffix,1password.com,Developer
+host-suffix,apache.org,Developer
+host-suffix,archlinux.org,Developer
+host-suffix,browser-intake-us5-datadoghq.com,Developer
+host-suffix,clerk.com,Developer
+host-suffix,cloudflare.com,Developer
+host-suffix,cloudflarestorage.com,Developer
+host-suffix,cloudinary.com,Developer
+host-suffix,composio.dev,Developer
+host-suffix,crates.io,Developer
+host-suffix,ctfassets.net,Developer
+host-suffix,debian.org,Developer
+host-suffix,docker.com,Developer
+host-suffix,docker.io,Developer
+host-suffix,gitlab.com,Developer
+host-suffix,golang.org,Developer
+host-suffix,grep.app,Developer
+host-suffix,hashicorp.com,Developer
+host-suffix,hcaptcha.com,Developer
+host-suffix,jetbrains.com,Developer
+host-suffix,jsdelivr.com,Developer
+host-suffix,jsdelivr.net,Developer
+host-suffix,kameleoon.io,Developer
+host-suffix,kubernetes.io,Developer
+host-suffix,mintcdn.com,Developer
+host-suffix,mixpanel.com,Developer
+host-suffix,mozilla.org,Developer
+host-suffix,netlify.app,Developer
+host-suffix,nodejs.org,Developer
+host-suffix,npmjs.com,Developer
+host-suffix,npmjs.org,Developer
+host-suffix,publicsuffix.org,Developer
+host-suffix,pypi.org,Developer
+host-suffix,python.org,Developer
+host-suffix,rust-lang.org,Developer
+host-suffix,sentry.io,Developer
+host-suffix,split.io,Developer
+host-suffix,stackoverflow.com,Developer
+host-suffix,stripe.com,Developer
+host-suffix,stripe.network,Developer
+host-suffix,stripecdn.com,Developer
+host-suffix,tampermonkey.net,Developer
+host-suffix,termius.com,Developer
+host-suffix,ubuntu.com,Developer
+host-suffix,vercel.app,Developer
+host-suffix,wikimedia.org,Developer
+host-suffix,wikipedia.org,Developer

@@ -1,0 +1,25 @@
+# NAME: ProxyMisc
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 21
+host-suffix,allorigins.win,ProxyMisc
+host-suffix,asus.com,ProxyMisc
+host-suffix,cloudflare-dns.com,ProxyMisc
+host-suffix,digicert.com,ProxyMisc
+host-suffix,dns.google,ProxyMisc
+host-suffix,engclaw.org,ProxyMisc
+host-suffix,geforce.com,ProxyMisc
+host-suffix,gh-proxy.net,ProxyMisc
+host-suffix,globalsign.com,ProxyMisc
+host-suffix,kaspersky-labs.com,ProxyMisc
+host-suffix,kaspersky.com,ProxyMisc
+host-suffix,kaspersky.de,ProxyMisc
+host-suffix,ksord.com,ProxyMisc
+host-suffix,lencr.org,ProxyMisc
+host-suffix,nvidia.com,ProxyMisc
+host-suffix,pki.goog,ProxyMisc
+host-suffix,quad9.net,ProxyMisc
+host-suffix,sectigo.com,ProxyMisc
+host-suffix,splashtop.com,ProxyMisc
+host-suffix,ssl.com,ProxyMisc
+host-suffix,wooyun.cc,ProxyMisc

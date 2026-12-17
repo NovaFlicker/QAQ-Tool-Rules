@@ -1,0 +1,9 @@
+# NAME: Line
+# CLIENT: Mihomo
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 4
+payload:
+  - DOMAIN-SUFFIX,lin.ee
+  - DOMAIN-SUFFIX,line-apps.com
+  - DOMAIN-SUFFIX,line-scdn.net
+  - DOMAIN-SUFFIX,line.me

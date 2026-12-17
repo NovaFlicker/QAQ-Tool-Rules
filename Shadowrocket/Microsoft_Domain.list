@@ -1,0 +1,44 @@
+# NAME: Microsoft
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 40
+edge-consumer-static.azureedge.net
+.aka.ms
+.azure.com
+.azurefd.net
+.bing.com
+.bingapis.com
+.cloud.microsoft
+.hotmail.com
+.live.com
+.live.net
+.microsoft.com
+.microsoftonline.com
+.microsoftpersonalcontent.com
+.msauth.net
+.msedge.net
+.msftauth.net
+.msftconnecttest.com
+.msftncsi.com
+.msn.com
+.nelreports.net
+.office.com
+.office.net
+.office365.com
+.onedrive.com
+.outlook.com
+.s-microsoft.com
+.sfx.ms
+.sharepoint.com
+.signalr.net
+.skype.com
+.static.microsoft
+.trafficmanager.net
+.virtualearth.net
+.visualstudio.com
+.vsassets.io
+.vscode-cdn.net
+.windows.com
+.windows.net
+.windowsupdate.com
+.xboxservices.com

@@ -1,0 +1,10 @@
+# NAME: Steam
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 6
+steamcdn-a.akamaihd.net
+.steamcommunity.com
+.steamcontent.com
+.steamgames.com
+.steampowered.com
+.steamstatic.com

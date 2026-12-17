@@ -1,0 +1,7 @@
+# NAME: WhatsApp
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 2
+payload:
+  - '.whatsapp.com'
+  - '.whatsapp.net'

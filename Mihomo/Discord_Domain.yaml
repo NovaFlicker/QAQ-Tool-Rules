@@ -1,0 +1,11 @@
+# NAME: Discord
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 6
+payload:
+  - '.discord.com'
+  - '.discord.gg'
+  - '.discord.media'
+  - '.discordapp.com'
+  - '.discordapp.net'
+  - '.discordcdn.com'

@@ -1,0 +1,8 @@
+# NAME: Reddit
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 4
+host-suffix,redd.it,Reddit
+host-suffix,reddit.com,Reddit
+host-suffix,redditmedia.com,Reddit
+host-suffix,redditstatic.com,Reddit

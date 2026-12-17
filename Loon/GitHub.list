@@ -1,0 +1,10 @@
+# NAME: GitHub
+# CLIENT: Loon
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 6
+DOMAIN-SUFFIX,github.blog
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,github.dev
+DOMAIN-SUFFIX,github.io
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,githubusercontent.com

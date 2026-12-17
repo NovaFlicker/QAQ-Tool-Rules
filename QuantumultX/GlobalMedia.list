@@ -1,0 +1,25 @@
+# NAME: GlobalMedia
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 21
+host-suffix,bbc.co.uk,GlobalMedia
+host-suffix,bbc.com,GlobalMedia
+host-suffix,bgm.tv,GlobalMedia
+host-suffix,bloomberg.com,GlobalMedia
+host-suffix,cnn.com,GlobalMedia
+host-suffix,ddys.app,GlobalMedia
+host-suffix,ddys.io,GlobalMedia
+host-suffix,ddys.lat,GlobalMedia
+host-suffix,emby.moe,GlobalMedia
+host-suffix,ft.com,GlobalMedia
+host-suffix,jianpian.tv,GlobalMedia
+host-suffix,jianpian25.com,GlobalMedia
+host-suffix,media-imdb.com,GlobalMedia
+host-suffix,ncat22.com,GlobalMedia
+host-suffix,ncat3.com,GlobalMedia
+host-suffix,nytimes.com,GlobalMedia
+host-suffix,reuters.com,GlobalMedia
+host-suffix,strem.io,GlobalMedia
+host-suffix,theguardian.com,GlobalMedia
+host-suffix,tmdb.org,GlobalMedia
+host-suffix,wsj.com,GlobalMedia

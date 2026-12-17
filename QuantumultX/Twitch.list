@@ -1,0 +1,7 @@
+# NAME: Twitch
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+host-suffix,jtvnw.net,Twitch
+host-suffix,twitch.tv,Twitch
+host-suffix,twitchcdn.net,Twitch

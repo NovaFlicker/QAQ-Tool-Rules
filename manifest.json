@@ -1,0 +1,1133 @@
+{
+  "files": {
+    "Loon/AI.list": {
+      "lines": 22,
+      "sha256": "ca119980e1fcb1e38d939e84657cd25f6cf821e0aa698c83bc2b41ecc7d783b1"
+    },
+    "Loon/Advertising.list": {
+      "lines": 25,
+      "sha256": "b09429c7264198d39b924fb64cc7dbc5513e4dfbe560914e380444070de78ea0"
+    },
+    "Loon/Anthropic.list": {
+      "lines": 3,
+      "sha256": "f2693d73ce6bc820e882a325b8ffe6a9590ac1eac9598c98265484c798a6cafb"
+    },
+    "Loon/Apple.list": {
+      "lines": 10,
+      "sha256": "1d662ad4ff52e649c5f857d9f934b7cdce2eb702944364b610934407c6a994bf"
+    },
+    "Loon/Bahamut.list": {
+      "lines": 2,
+      "sha256": "10d26edbc987ef5b6a9789c8e31c4a6f15ffdcbc7e3db803f3cae09fef9bbae4"
+    },
+    "Loon/ChinaDirect.list": {
+      "lines": 133,
+      "sha256": "9244f40515edf3e9ec1264c65f69939ec1909096e2e751683e15d8c78d18be33"
+    },
+    "Loon/Crypto.list": {
+      "lines": 5,
+      "sha256": "28373da82484e37594a8d3a9074609581aee12176f7a8200942fbab7a65f7fef"
+    },
+    "Loon/Developer.list": {
+      "lines": 47,
+      "sha256": "40829bcf63c985e381e101fdf8d5b34cdc4653a49b2b59efd842c9bb1329ee21"
+    },
+    "Loon/Discord.list": {
+      "lines": 6,
+      "sha256": "e09dbbf094f85c37871035ba6bc09d33b5f08f1fd399b2d454bd4fb36a03d802"
+    },
+    "Loon/Disney.list": {
+      "lines": 5,
+      "sha256": "3ee01d1b5d599b55809c8860a6fab899a1752de73e6e667bb98463c7e19def3b"
+    },
+    "Loon/Game.list": {
+      "lines": 20,
+      "sha256": "8ed4edd21e212e561b5576fe4d50914d67c567e96fb14979a226814ea63ed418"
+    },
+    "Loon/GitHub.list": {
+      "lines": 6,
+      "sha256": "7221ea833d66f461182fed7bf5c141dc01b9e65a86b1039a806fbaa2f620f467"
+    },
+    "Loon/GlobalMedia.list": {
+      "lines": 21,
+      "sha256": "4b90f8c7b6d092b12db6d15e05d0eeae35c49bc3f68a1368a923df9fe244658b"
+    },
+    "Loon/Google.list": {
+      "lines": 13,
+      "sha256": "ac8c0adc1ec40f20630ff0a9700ee8fac94cabad3c07c89917a4991bbc7fe680"
+    },
+    "Loon/Hulu.list": {
+      "lines": 2,
+      "sha256": "defb3f37ea630d8a6b176535480f7b7a3caabebdd1d512ad27272e04e87aad1f"
+    },
+    "Loon/LAN.list": {
+      "lines": 8,
+      "sha256": "6257ddf82d907e13d31366010b83fddb5de3225157ca82ec2bf9dde780114105"
+    },
+    "Loon/Line.list": {
+      "lines": 4,
+      "sha256": "6b79bac590c11bb1033e6bcd66d49a3d828b947184cbffe0840f89eae08865a9"
+    },
+    "Loon/Max.list": {
+      "lines": 3,
+      "sha256": "98689897acc676e536db487227964a439795f97f06514ea14433e2d52f395b9b"
+    },
+    "Loon/Meta.list": {
+      "lines": 8,
+      "sha256": "0bc1c490957f5838cd7aaafad7716673954bc3f1558081d0b60614c3bd549656"
+    },
+    "Loon/Microsoft.list": {
+      "lines": 40,
+      "sha256": "91eca1fd7e3ea4306f7dd8e354315815b150dc23b228ab34abed8412762957e3"
+    },
+    "Loon/Netflix.list": {
+      "lines": 5,
+      "sha256": "15dcc409a3a3d8f59197defeacfa297333f40c18c59ca24cb5324ccea92351e7"
+    },
+    "Loon/OpenAI.list": {
+      "lines": 4,
+      "sha256": "c201b0a844f8527f498a2ec02f12b80c8687633b27f3e6041acc1a674b230621"
+    },
+    "Loon/PayPal.list": {
+      "lines": 2,
+      "sha256": "0672094e6a27459ae035dbfc42e0469f764addff3298bdd8afe0e3759c043e8f"
+    },
+    "Loon/PrimeVideo.list": {
+      "lines": 3,
+      "sha256": "929cc14ab2aecdb9f913d06eee2b0e1950e18cd95b1b2339464238d72d314edc"
+    },
+    "Loon/ProxyMisc.list": {
+      "lines": 21,
+      "sha256": "3e7141800e3393b82d9eb9ad5570ef7028effcf05354c76cb62489c0e3319301"
+    },
+    "Loon/Reddit.list": {
+      "lines": 4,
+      "sha256": "f5f14c7cd7cb5e1412a78695c844cb96551deadf4b5835bd03f75c0ff856fd52"
+    },
+    "Loon/Signal.list": {
+      "lines": 2,
+      "sha256": "c686c0a22c527b741a4284972dfd0770c88c682076dcb4d20745a0054dbbc8e3"
+    },
+    "Loon/Speedtest.list": {
+      "lines": 3,
+      "sha256": "5e749fe5f5a5395f9e9f1e719cc16ab5c0e11220840b57cc3bf3ae8118c43ef0"
+    },
+    "Loon/Spotify.list": {
+      "lines": 3,
+      "sha256": "9d948e44752998a7306d815c7d3dec6de2dddc4f00b0c5f57f7b368018e36fe5"
+    },
+    "Loon/Steam.list": {
+      "lines": 6,
+      "sha256": "d7a31d2247341d42b8ec94f50b9c2e7fb0bda1e85ce2eaab79eeac15b67ceea4"
+    },
+    "Loon/Telegram.list": {
+      "lines": 12,
+      "sha256": "bb7a8690063e00e249deb696c5abf574fa390780d71523209d2bc3186c5fca18"
+    },
+    "Loon/TikTok.list": {
+      "lines": 4,
+      "sha256": "cb51c2f55a6ab9cb5d569549473ba351fad3bd501a323680b4dabf11d8e554e0"
+    },
+    "Loon/Twitch.list": {
+      "lines": 3,
+      "sha256": "c135fa2587769a4fc71a5130c512e9db82c627910ee4917c7124deec08761811"
+    },
+    "Loon/Twitter.list": {
+      "lines": 4,
+      "sha256": "d0115e4c42ecfcf0f7adcb7e4b01cbfc0391f422035b65bac1f7252a248d45f6"
+    },
+    "Loon/WhatsApp.list": {
+      "lines": 2,
+      "sha256": "dc57673e93ab9f0d55177cf60be3020bf79531bd7f9a272b11ca9b673f15f9f2"
+    },
+    "Mihomo/AI.yaml": {
+      "lines": 23,
+      "sha256": "5a2f383137f6eecff8fef1e7c01789c76bf214e9042311c1defbdcc638d7ef42"
+    },
+    "Mihomo/AI_Domain.yaml": {
+      "lines": 23,
+      "sha256": "946d62c647e1e8940030f1e5b0138aed0392c3daf89fcb265df1ff70a12e722f"
+    },
+    "Mihomo/Advertising.yaml": {
+      "lines": 26,
+      "sha256": "3f7feb416b7fd11f2d69c14933d2bf66617c976c140c0faf49be9652cac694de"
+    },
+    "Mihomo/Advertising_Domain.yaml": {
+      "lines": 26,
+      "sha256": "57134172e2f5e273e4cebb6d5c6203111ba01ff9cbcad0ba6e4045477e56b6aa"
+    },
+    "Mihomo/Anthropic.yaml": {
+      "lines": 4,
+      "sha256": "4ff5d14e51022e8ba58f2710e99391567a61eecba9c1c23d90bcbdd6e2bc3e1a"
+    },
+    "Mihomo/Anthropic_Domain.yaml": {
+      "lines": 4,
+      "sha256": "551f0193c8784c8cd296102054ba0ec924d8f78d8eeb8ca09a2951c7c17ad8a6"
+    },
+    "Mihomo/Apple.yaml": {
+      "lines": 11,
+      "sha256": "80a5bad93cd771a7a107d22136c16f78db03544cf1d95e4582d870618bb29a56"
+    },
+    "Mihomo/Apple_Domain.yaml": {
+      "lines": 11,
+      "sha256": "6a94f38d73f1f9c72a1d61d85cfb797f625c236a0e9b5ade88fa06ea12bfa54e"
+    },
+    "Mihomo/Bahamut.yaml": {
+      "lines": 3,
+      "sha256": "b808dc636c8d9e0d56388ec40478057682292973ac2034b163a0e2447315a89c"
+    },
+    "Mihomo/Bahamut_Domain.yaml": {
+      "lines": 3,
+      "sha256": "6aef5e0a62545160d6cabab690b1c6a17a6f52485c4f381eaf8f5fc4cfe6eb7a"
+    },
+    "Mihomo/ChinaDirect.yaml": {
+      "lines": 134,
+      "sha256": "2f66c44cb3128ed780c8594fec9edfe345c0a5300b3bfd1bb3f7cf23db9a28a5"
+    },
+    "Mihomo/ChinaDirect_Domain.yaml": {
+      "lines": 134,
+      "sha256": "3db3ff763c4f2a266f6f1be6065a1bd43a807cc3c50b5334c00520c8d6067f74"
+    },
+    "Mihomo/Crypto.yaml": {
+      "lines": 6,
+      "sha256": "b145e9bb88b5470ab7fd246be913a47a06019b9d1222a5ea24c424b15e46a0ea"
+    },
+    "Mihomo/Crypto_Domain.yaml": {
+      "lines": 6,
+      "sha256": "c85b290ef1414ffb37f86500c4b7763dc7339a3114dda6b9fdd5111a58dcb12a"
+    },
+    "Mihomo/Developer.yaml": {
+      "lines": 48,
+      "sha256": "6185169962a7d7663b9589379a2d75ee83a2a46021722614a056eb57e0c1b97f"
+    },
+    "Mihomo/Developer_Domain.yaml": {
+      "lines": 48,
+      "sha256": "cebded7d5819157513aed4ce05faddfbd4e4c56eab9615f75b1690552e871281"
+    },
+    "Mihomo/Discord.yaml": {
+      "lines": 7,
+      "sha256": "e3091094bff5a55e81ccb333812b0580665c2292d53377a9dc11c029501476ba"
+    },
+    "Mihomo/Discord_Domain.yaml": {
+      "lines": 7,
+      "sha256": "82bc95ce690fbd4be04c500d9cc34c556effbf19bd097dd48d1a9e753124ec14"
+    },
+    "Mihomo/Disney.yaml": {
+      "lines": 6,
+      "sha256": "dd421febc99b4755c9e922ca0a04a7a839e39f75959cc826c32df6871af871a1"
+    },
+    "Mihomo/Disney_Domain.yaml": {
+      "lines": 6,
+      "sha256": "f49861fb2a3ee5a608041d320344362c868b329f83784b842bfa2655e9c9dd4d"
+    },
+    "Mihomo/Game.yaml": {
+      "lines": 21,
+      "sha256": "436b71afa8f783f9a5d91aa8bb73690402ae3475aaf8a49c16d54c410848bcab"
+    },
+    "Mihomo/Game_Domain.yaml": {
+      "lines": 21,
+      "sha256": "d2659c5a791161be19e405e208c1410adca195661fa8363c3c9ffb5a3f8242bf"
+    },
+    "Mihomo/GitHub.yaml": {
+      "lines": 7,
+      "sha256": "fb67944144b05837996096b51c15bc29ba179af89b9ece05db1fd5ede61579ef"
+    },
+    "Mihomo/GitHub_Domain.yaml": {
+      "lines": 7,
+      "sha256": "b688cfc8fda4a5a17901b6eb70b09b4f24d0a6cca7574d043d10dd54b2476e41"
+    },
+    "Mihomo/GlobalMedia.yaml": {
+      "lines": 22,
+      "sha256": "02469f973e2fd034a6f6c85b3a33fe24af3553f9e2c762e57f02ee69a47f7dab"
+    },
+    "Mihomo/GlobalMedia_Domain.yaml": {
+      "lines": 22,
+      "sha256": "760bd28f0a5de1f453c51b24fd5df77babf47a62d5cb9bad2e16fbcd8f07a893"
+    },
+    "Mihomo/Google.yaml": {
+      "lines": 14,
+      "sha256": "8ba0c7ec0e4f58a864b7f485bfdaf97a452b5d66f93ff3a736ff9fede16c3487"
+    },
+    "Mihomo/Google_Domain.yaml": {
+      "lines": 14,
+      "sha256": "53e53defc9603e338b862b57dcc5253de9227338ebaec293dcf82c4bb46fb14a"
+    },
+    "Mihomo/Hulu.yaml": {
+      "lines": 3,
+      "sha256": "23195f99b8dce469e937242b88f342cb8ad1b7de250ae98f23661ce56f4860c5"
+    },
+    "Mihomo/Hulu_Domain.yaml": {
+      "lines": 3,
+      "sha256": "57d14b6d7253f13eb864adbc2a9888b85b3ed85391b0ed19be9b094070ae9363"
+    },
+    "Mihomo/LAN.yaml": {
+      "lines": 9,
+      "sha256": "872b2e3401fb3d234126ec206425d56642648e2f10ebf0fa52b58c5c51290e27"
+    },
+    "Mihomo/LAN_Domain.yaml": {
+      "lines": 4,
+      "sha256": "b58ef4303276fbb3761e86c9d1051e7f9affd2a0279fb29adc737bcc1982669f"
+    },
+    "Mihomo/LAN_IP.yaml": {
+      "lines": 6,
+      "sha256": "00e290e04072b1f95c6d37aa0989c4c34e4b0cda1974347040488be7a98c4dd1"
+    },
+    "Mihomo/Line.yaml": {
+      "lines": 5,
+      "sha256": "2f577d1de2be2f40b5a6b38fcc6bec4f19888110174419e9f5b4fe4f897941ee"
+    },
+    "Mihomo/Line_Domain.yaml": {
+      "lines": 5,
+      "sha256": "1c8059d79d46e4136b7d58d51a30f0e0b6addd1057d13bbd85e2c02c4fd87efe"
+    },
+    "Mihomo/Max.yaml": {
+      "lines": 4,
+      "sha256": "9e2208a92185b0079f4cda5b857cb8e8495d6d79f78b43aabcc72dfce8863285"
+    },
+    "Mihomo/Max_Domain.yaml": {
+      "lines": 4,
+      "sha256": "aa4dd3d912c39a364914480e84529127fbd07872a21ec510336353ebdd8c39da"
+    },
+    "Mihomo/Meta.yaml": {
+      "lines": 9,
+      "sha256": "cee193e02834ab59537ab39d7f100062b54fc40cb3fd4baca74f352f57d089b9"
+    },
+    "Mihomo/Meta_Domain.yaml": {
+      "lines": 9,
+      "sha256": "0c1017858404491c98021fc8df660efffabac20cb940f8e788a25339bf73a362"
+    },
+    "Mihomo/Microsoft.yaml": {
+      "lines": 41,
+      "sha256": "60995bf3266afb0deee00017a0d9f3599cebcc6c60fb266f7f2d5e5d6f5f1edd"
+    },
+    "Mihomo/Microsoft_Domain.yaml": {
+      "lines": 41,
+      "sha256": "d37666dc81ac736e1f6bd9ef86fd2b9de63e8d56b8d1577d997bf4cef45402d8"
+    },
+    "Mihomo/Netflix.yaml": {
+      "lines": 6,
+      "sha256": "cf0eac18d69f55234e13325d6729404de3dc4023b3e6b81270015754204100ca"
+    },
+    "Mihomo/Netflix_Domain.yaml": {
+      "lines": 6,
+      "sha256": "cde0d7ca235125e5c14de9b65c531ac1c87f96974bfac5d744c44ef08e84387b"
+    },
+    "Mihomo/OpenAI.yaml": {
+      "lines": 5,
+      "sha256": "2af58c83d7972f912e2c955656b53e8f964780d1b5c0f321a5799450611ab587"
+    },
+    "Mihomo/OpenAI_Domain.yaml": {
+      "lines": 5,
+      "sha256": "1ec1b7470616a51d843eada042aa5fbfa9aafc58443944937d8b5297a5e54757"
+    },
+    "Mihomo/PayPal.yaml": {
+      "lines": 3,
+      "sha256": "8ae24010f205008d8f8774e42ce9a098c8535a0c58306c7e4487569692cca19c"
+    },
+    "Mihomo/PayPal_Domain.yaml": {
+      "lines": 3,
+      "sha256": "dc5acdf3fa73fabc7dce0da94dc8acbe88122422fe598d7986f706e1282b9e2f"
+    },
+    "Mihomo/PrimeVideo.yaml": {
+      "lines": 4,
+      "sha256": "0e401c3385eebb17b7949bf82656aa2a54ee6b2adf7551578ee2be6f8617e3d4"
+    },
+    "Mihomo/PrimeVideo_Domain.yaml": {
+      "lines": 4,
+      "sha256": "659afe757142ad48cbab10ddb274183d1829587fcd1729e743f86accc2d87008"
+    },
+    "Mihomo/ProxyMisc.yaml": {
+      "lines": 22,
+      "sha256": "338faa2ad19c75ef5d2d285868779a00fb0e4d288203e385297dcf260b163c2c"
+    },
+    "Mihomo/ProxyMisc_Domain.yaml": {
+      "lines": 22,
+      "sha256": "cb6c7a6b3d7da10948c23f65fc65179f4f0e8dc23e27bea541f2f4da14409d18"
+    },
+    "Mihomo/Reddit.yaml": {
+      "lines": 5,
+      "sha256": "e8f467fcefbe7d4350e8122fd076ffdf94c2a67bb5d852732499ac65587dd774"
+    },
+    "Mihomo/Reddit_Domain.yaml": {
+      "lines": 5,
+      "sha256": "80fe26bf89d64febf597e4a802a61b224af3ecd53e6b1224e645f5f14bef456c"
+    },
+    "Mihomo/Signal.yaml": {
+      "lines": 3,
+      "sha256": "d76d82e277faca52b70c12385fda82f39b897daee60e83dab10acac1ffd3555f"
+    },
+    "Mihomo/Signal_Domain.yaml": {
+      "lines": 3,
+      "sha256": "29be3533c160624c8a7e96fe3d3128389d35503f0d3a2a8c6d9ca86d8427a2ed"
+    },
+    "Mihomo/Speedtest.yaml": {
+      "lines": 4,
+      "sha256": "1f39fb4f83f1ee69860aaa0623c9949879092b7d4d5a044123d66f6fcab0b87f"
+    },
+    "Mihomo/Speedtest_Domain.yaml": {
+      "lines": 4,
+      "sha256": "c19e096d1a018a6a3079e4ea83f708a3c7930b0887dcaad0869ece37c7a467fe"
+    },
+    "Mihomo/Spotify.yaml": {
+      "lines": 4,
+      "sha256": "251e853f3f5713470689ed2abf1c1f87964899f636646697cea7471ca2c0eb6f"
+    },
+    "Mihomo/Spotify_Domain.yaml": {
+      "lines": 4,
+      "sha256": "648c3e820747c8ffb8b7f4dcf17b888aac04dd964ce69d87864a48c3876ff2a9"
+    },
+    "Mihomo/Steam.yaml": {
+      "lines": 7,
+      "sha256": "3b494c9cd422659657e2848b6d3de082bb8568d1eeca5ace543b8c9af94f8975"
+    },
+    "Mihomo/Steam_Domain.yaml": {
+      "lines": 7,
+      "sha256": "69e1de7fa3ea58d867646b6a6f6b73272535308effb0af006144789fc0aeb6cf"
+    },
+    "Mihomo/Telegram.yaml": {
+      "lines": 13,
+      "sha256": "7d19f578bc24b81595f68e04129a20f7ccc018e510a291331fc61ef05909ae20"
+    },
+    "Mihomo/Telegram_Domain.yaml": {
+      "lines": 5,
+      "sha256": "75153d2957bf8397e3267ddd28a57839eeb62b58add08742d54880d813258bca"
+    },
+    "Mihomo/Telegram_IP.yaml": {
+      "lines": 9,
+      "sha256": "1589853c36b66bac3015d5a4f0e232a9b260fc5e47f208a57ba2075cdcc236ba"
+    },
+    "Mihomo/TikTok.yaml": {
+      "lines": 5,
+      "sha256": "ea1fa4b055c55a6478c6a6b840393b014c715107d32094f5554dbe7e3cb984e4"
+    },
+    "Mihomo/TikTok_Domain.yaml": {
+      "lines": 5,
+      "sha256": "cf64849e2cca05c32c4f90f318a0fadec9e4cff0fc87fd3740a5ea2627149d65"
+    },
+    "Mihomo/Twitch.yaml": {
+      "lines": 4,
+      "sha256": "ef01e2b3c5a4c412366fe1b98f9813fcd761c8c00a6e4ba5c7986cb4e6f3bc25"
+    },
+    "Mihomo/Twitch_Domain.yaml": {
+      "lines": 4,
+      "sha256": "dfd7b6112b26258c76f9e71b8620863d007bcddac7df76e286a7f7ad435df7b3"
+    },
+    "Mihomo/Twitter.yaml": {
+      "lines": 5,
+      "sha256": "ba29d051a1455d1d7b7a9662c0b80391435d17e2493fe86f725faaf2990ce9e4"
+    },
+    "Mihomo/Twitter_Domain.yaml": {
+      "lines": 5,
+      "sha256": "4c0e2b3846e5201521cc1208dc85b8a31de807075ecb0cea39f388e208a50850"
+    },
+    "Mihomo/WhatsApp.yaml": {
+      "lines": 3,
+      "sha256": "88484ef2eab088ee673f28119430961badfdf6394f091676a44989307f285a74"
+    },
+    "Mihomo/WhatsApp_Domain.yaml": {
+      "lines": 3,
+      "sha256": "98d1e46d468f3525c4e3a60669f736f6bcb264c7326c7b281d39d2f2715b85c8"
+    },
+    "QuantumultX/AI.list": {
+      "lines": 22,
+      "sha256": "714327f7260fd33a3ec07f94dad8763edf677060e139ee45ce5f11bad7bc6247"
+    },
+    "QuantumultX/Advertising.list": {
+      "lines": 25,
+      "sha256": "4529240be011345d252c31560015516e3b31f9a46814eb963e03aff81dade2b2"
+    },
+    "QuantumultX/Anthropic.list": {
+      "lines": 3,
+      "sha256": "33f1a52540d70ed999dc30628e7893c56e6a45c6472a5d1ad7471f14e5d8b3b7"
+    },
+    "QuantumultX/Apple.list": {
+      "lines": 10,
+      "sha256": "9f2901bab0fa449c1f8cfa405e8bcd5617885e38f4e49464acf9a107711cad33"
+    },
+    "QuantumultX/Bahamut.list": {
+      "lines": 2,
+      "sha256": "8e8907895ec9a77ce37ef031d7fc1f8ad8dcc56a4463ddc85a42cc78e1f390da"
+    },
+    "QuantumultX/ChinaDirect.list": {
+      "lines": 133,
+      "sha256": "3253ea3caa9242c6fd6970db30f994ed6084ff2972b603f81ee758a0f8418404"
+    },
+    "QuantumultX/Crypto.list": {
+      "lines": 5,
+      "sha256": "344799b6bc70f0318457bd1486a420a300ded24481495060195406f0350e1f3e"
+    },
+    "QuantumultX/Developer.list": {
+      "lines": 47,
+      "sha256": "f554adb9a7ab7ec2e23a3da9f1def96747c93fe682f0a1f8f0d570438f94f99e"
+    },
+    "QuantumultX/Discord.list": {
+      "lines": 6,
+      "sha256": "331c352af4d7251313af0cb904c1b8dc280918210ccdc2cba979e40cdf03497f"
+    },
+    "QuantumultX/Disney.list": {
+      "lines": 5,
+      "sha256": "bf732f02f40f1f3682e3c8f17a88c2086e82b29477b8cd9cdbdd0fb8e2fee99a"
+    },
+    "QuantumultX/Game.list": {
+      "lines": 20,
+      "sha256": "3cfacd40e6d3b102c58514acd71c0df605da0bece3dc1c22babad213800b9fda"
+    },
+    "QuantumultX/GitHub.list": {
+      "lines": 6,
+      "sha256": "814aa1d629d7f35134ecf0855d2be7b1fe1bcb164c5b3d4c14fc8c1384faf10a"
+    },
+    "QuantumultX/GlobalMedia.list": {
+      "lines": 21,
+      "sha256": "fe79e84becb3a282df3ed1c6caf9de24040c59aaefc8b90f527656c7c1529eea"
+    },
+    "QuantumultX/Google.list": {
+      "lines": 13,
+      "sha256": "943e4471d6085e0a55e4ea579915cad1cc650a4fee758becc8de2445f473a418"
+    },
+    "QuantumultX/Hulu.list": {
+      "lines": 2,
+      "sha256": "f9e3abe737b958d64c5727c4d174db8c43edde433d3ae1beb09f3a21e12a952e"
+    },
+    "QuantumultX/LAN.list": {
+      "lines": 8,
+      "sha256": "1bf9fe4cf6e9b5e419081dd56eab19539d1715db5001cd51615a419dd4e9484f"
+    },
+    "QuantumultX/Line.list": {
+      "lines": 4,
+      "sha256": "fe7f41cd1c32f69b1a66be14498790977af0fc10c72e96121ae54c69e4e8f4d1"
+    },
+    "QuantumultX/Max.list": {
+      "lines": 3,
+      "sha256": "bf176672331b90e74f889973ba5c0c60996dd6c66adab8faabb41ce83efdcfe5"
+    },
+    "QuantumultX/Meta.list": {
+      "lines": 8,
+      "sha256": "76ba9e87231b7729cd24447fa7bac25ed11a95c928e04a8b6f60de3ef7ad9c3b"
+    },
+    "QuantumultX/Microsoft.list": {
+      "lines": 40,
+      "sha256": "7833bdbe3d3cd7ff35ade68ffe21d2ce930c92b437861d39f3e9bc149180f89c"
+    },
+    "QuantumultX/Netflix.list": {
+      "lines": 5,
+      "sha256": "44499176406db140b90518a67f4736fa13345e3c098f8a907e857d4f351dc30c"
+    },
+    "QuantumultX/OpenAI.list": {
+      "lines": 4,
+      "sha256": "11b7a2028816b42266e1295ae0a7531258cdcd3bda07e513fb0cc0a201bfce24"
+    },
+    "QuantumultX/PayPal.list": {
+      "lines": 2,
+      "sha256": "b1732d52971380ac2964f42ce481dceeb103f10df942d4d6ba5fa8f7f59d0939"
+    },
+    "QuantumultX/PrimeVideo.list": {
+      "lines": 3,
+      "sha256": "c75514b0092e4934871d77e3a89b54e965a7edac057416dd9900e241b4ec5c29"
+    },
+    "QuantumultX/ProxyMisc.list": {
+      "lines": 21,
+      "sha256": "acef1af8fd14f62fbd5e8a3d9847975210dac64f8ee88cac0a3f59d75389e763"
+    },
+    "QuantumultX/Reddit.list": {
+      "lines": 4,
+      "sha256": "bbd0358e4946d38b7ec2f2ccb3556adc1b727d297d92e50b84bbfee2bcf375ca"
+    },
+    "QuantumultX/Signal.list": {
+      "lines": 2,
+      "sha256": "b004f0e8acd696bcd2fa15b62e9a9ee00b334fba5276dcc509a98d19ef1f265c"
+    },
+    "QuantumultX/Speedtest.list": {
+      "lines": 3,
+      "sha256": "ed7e5855d5592445a40203fa871c6201f97f0e3112e599ababe5f5b4b5a6620c"
+    },
+    "QuantumultX/Spotify.list": {
+      "lines": 3,
+      "sha256": "c456ef98d5a6d881c5015e5a4800d4c9fd27703bfe185bf12572149014107f72"
+    },
+    "QuantumultX/Steam.list": {
+      "lines": 6,
+      "sha256": "a398949f6f8a99944aa6eea2819d8e4aaf33fcbd0e11400a5ba82472eef3ffc7"
+    },
+    "QuantumultX/Telegram.list": {
+      "lines": 12,
+      "sha256": "b39bdb85d5fa68429cfe5b6b9f3ac97f6c95de5e55d9f9b9c116fdbf5fba84aa"
+    },
+    "QuantumultX/TikTok.list": {
+      "lines": 4,
+      "sha256": "d0d6a172877d92cc349cc7fdd1b94c3728219a99b04182de2231817df9f0eb69"
+    },
+    "QuantumultX/Twitch.list": {
+      "lines": 3,
+      "sha256": "0a878d000a969520787eead94fad5ed953a9937f9c302df4a84fd73a0d6d12e7"
+    },
+    "QuantumultX/Twitter.list": {
+      "lines": 4,
+      "sha256": "13972ea581be2c93f779517656a0edeaf1673635dde3b3286d29fb17cbcad05d"
+    },
+    "QuantumultX/WhatsApp.list": {
+      "lines": 2,
+      "sha256": "1118b377be1eb4f903c2a838a28bf228b853ac38916c029b1d4abee1229cf2c9"
+    },
+    "Shadowrocket/AI.list": {
+      "lines": 22,
+      "sha256": "80fb5a536eda0cf6533b2c40726f46b6369ab555b4ce8f552e2e949cfad8d415"
+    },
+    "Shadowrocket/AI_Domain.list": {
+      "lines": 22,
+      "sha256": "afe12d4b19d2a72b5bed4b2a63d135a3bc56ddfa6e5b210cad46cd7a6bccaf05"
+    },
+    "Shadowrocket/Advertising.list": {
+      "lines": 25,
+      "sha256": "4e975c5557ce1b1c7f55daecf4b148ac187874a067808343668dbca2b8c15e73"
+    },
+    "Shadowrocket/Advertising_Domain.list": {
+      "lines": 25,
+      "sha256": "91f00cfc6b2f9c54f0a094656a6b348585493ef319aec246ffd7701ba92dc95e"
+    },
+    "Shadowrocket/Anthropic.list": {
+      "lines": 3,
+      "sha256": "a01f32f57569e675f5a2fa306111fb4294a23678b5e35272108fba8a87a820fc"
+    },
+    "Shadowrocket/Anthropic_Domain.list": {
+      "lines": 3,
+      "sha256": "8ef52ea61d2c54489446bce2ba05b0a5f6fef119dbca821952b953f5ddbbdd66"
+    },
+    "Shadowrocket/Apple.list": {
+      "lines": 10,
+      "sha256": "126762478660f6a42030229f9dbe17af0159b6198f8cf5782e7d0bc15ea1977f"
+    },
+    "Shadowrocket/Apple_Domain.list": {
+      "lines": 10,
+      "sha256": "1c07893c75f9fccfb5b4f31560d681f5bd8cf58690c3b2681356fd4ecb2c3188"
+    },
+    "Shadowrocket/Bahamut.list": {
+      "lines": 2,
+      "sha256": "bb7758a5e4b96beb420034330a41b8b17e71b9dc2f47b141d8a762b6fc15e87c"
+    },
+    "Shadowrocket/Bahamut_Domain.list": {
+      "lines": 2,
+      "sha256": "d9448e452fa26554768887c4e8e177a712a4943a733d1ae7547194c28dd60707"
+    },
+    "Shadowrocket/ChinaDirect.list": {
+      "lines": 133,
+      "sha256": "7efcc8b01ec898375238b2dc3044a5c886079473ffe620451b3f7571bd27a414"
+    },
+    "Shadowrocket/ChinaDirect_Domain.list": {
+      "lines": 133,
+      "sha256": "ca509ec99fc0e52b981c49056340c6ac573e9344fa0f43476d370ccb2c12914b"
+    },
+    "Shadowrocket/Crypto.list": {
+      "lines": 5,
+      "sha256": "070edb914ce9f9645621b93a299067fff48914d0e397777e99a80ba50777186d"
+    },
+    "Shadowrocket/Crypto_Domain.list": {
+      "lines": 5,
+      "sha256": "af6139eca814d8f37276db76bbf9a334355af89f297bb9e82726f1d22e448949"
+    },
+    "Shadowrocket/Developer.list": {
+      "lines": 47,
+      "sha256": "6cb20e1ff34df07f74735c759fd5968a74fce7da142075e6d8b32b5be0f41746"
+    },
+    "Shadowrocket/Developer_Domain.list": {
+      "lines": 47,
+      "sha256": "9c1e513bb1cc262a5b6c9cc0ae75e65e1e97b825bdbd34e6faaf3faed0d931dc"
+    },
+    "Shadowrocket/Discord.list": {
+      "lines": 6,
+      "sha256": "c834c8bbdb67a5c231025440b52c803b5616d419e4b40a09ec49f554e1510b79"
+    },
+    "Shadowrocket/Discord_Domain.list": {
+      "lines": 6,
+      "sha256": "8a916d16a675509bb42a59787286f22a6a62123e7b22018d5d904bfd39a9e055"
+    },
+    "Shadowrocket/Disney.list": {
+      "lines": 5,
+      "sha256": "341e0d387a38044f4430e6b483376a73b3dc18dead2523d57f59b9cc5518a5a8"
+    },
+    "Shadowrocket/Disney_Domain.list": {
+      "lines": 5,
+      "sha256": "93e412bcab36f4cee7df8a98b7dca45304f2cc4b59054e173d984cbb1c2fd017"
+    },
+    "Shadowrocket/Game.list": {
+      "lines": 20,
+      "sha256": "1f80c499ce59cdb97199bf7d6903d8ba0a83d7b48032c69562337225872a4ff0"
+    },
+    "Shadowrocket/Game_Domain.list": {
+      "lines": 20,
+      "sha256": "74c03adc74c769fb256609c8badc4b0c272e11ba41e32f9cdbebb87ec96b46dd"
+    },
+    "Shadowrocket/GitHub.list": {
+      "lines": 6,
+      "sha256": "ca30a578d0dcd1592c94d579deab8d565c48004ef464d80b99ab92ea402a2a40"
+    },
+    "Shadowrocket/GitHub_Domain.list": {
+      "lines": 6,
+      "sha256": "dde080229c341ab92ab7d0827ece7dbdbcfbd93a6cfebf649e4abc0fc3e21768"
+    },
+    "Shadowrocket/GlobalMedia.list": {
+      "lines": 21,
+      "sha256": "93a3d783822a74c3ad6db951544898de0522c16ac8d623c1513dc6b7c98fc2c2"
+    },
+    "Shadowrocket/GlobalMedia_Domain.list": {
+      "lines": 21,
+      "sha256": "529dfbbbabc6d70b6ec3a17c6f7b03d382daf6736a688226bfc8ebff7fc3a793"
+    },
+    "Shadowrocket/Google.list": {
+      "lines": 13,
+      "sha256": "b288b735966dfa4eecec49feefd885d263409b02b8912320cfe98515035e5ae4"
+    },
+    "Shadowrocket/Google_Domain.list": {
+      "lines": 13,
+      "sha256": "5ff8f5d4ffae53b1ef2b70e2f2b30523415384a94362fce5805c82294ccaf709"
+    },
+    "Shadowrocket/Hulu.list": {
+      "lines": 2,
+      "sha256": "f02181199b7795883058e8db7c6ac64c76e5baa2613eafe7d8825a3df5dce323"
+    },
+    "Shadowrocket/Hulu_Domain.list": {
+      "lines": 2,
+      "sha256": "0870d6c836b1c77d675f77e5e32fb7c69ec5a7fefa2af977a7ff0ab9df76a18f"
+    },
+    "Shadowrocket/LAN.list": {
+      "lines": 8,
+      "sha256": "64635480770508c20def7cb1c37672ebd7d3c46f49ac3c9aa1d0723332858e63"
+    },
+    "Shadowrocket/LAN_Domain.list": {
+      "lines": 3,
+      "sha256": "65d0d989e94beca1a9b2b662d734443c90818f15b3360b1e2e16ecd1e026aa10"
+    },
+    "Shadowrocket/Line.list": {
+      "lines": 4,
+      "sha256": "f8fd332a843154b19823e0e2b21c4ee3c3cab0f24f0e8de7cf56cd1a4e5ecf90"
+    },
+    "Shadowrocket/Line_Domain.list": {
+      "lines": 4,
+      "sha256": "00941fbaf176d66e715814075a351d3728ff44b6ef4e8b2691793772df3f92ea"
+    },
+    "Shadowrocket/Max.list": {
+      "lines": 3,
+      "sha256": "51a446938aa12ab6bceb6bcd929a5a6947d806503c5fc902e5f0655bf4db1b80"
+    },
+    "Shadowrocket/Max_Domain.list": {
+      "lines": 3,
+      "sha256": "8939273a713a4005374fee03ca930018d60feba5ffdd7c7935850e990f5497ec"
+    },
+    "Shadowrocket/Meta.list": {
+      "lines": 8,
+      "sha256": "4bd683ba50544472397258865bc5c342bc8dc3c5719116fe29e0a11fae3c9620"
+    },
+    "Shadowrocket/Meta_Domain.list": {
+      "lines": 8,
+      "sha256": "1ef8d2e82728503364586bacbc44a7ac56719cef8c0768d92109eaf549ad28f3"
+    },
+    "Shadowrocket/Microsoft.list": {
+      "lines": 40,
+      "sha256": "60016e9814cc7222b701b4b49235a8854835518a3504a5c1830f18c10aa9f5cd"
+    },
+    "Shadowrocket/Microsoft_Domain.list": {
+      "lines": 40,
+      "sha256": "4def855113061aa06649d73f66b759d6f1beb497ac4b40b3f75d727eee7c1ddd"
+    },
+    "Shadowrocket/Netflix.list": {
+      "lines": 5,
+      "sha256": "3b66cd1399eeb20cd8661bd1a3a5d664bce474f41b190416300e4a7baea41029"
+    },
+    "Shadowrocket/Netflix_Domain.list": {
+      "lines": 5,
+      "sha256": "8d7393e890a93dd94327c8d7d4a8f1fc5f5aa19dda41f4f9884df0fee31376f0"
+    },
+    "Shadowrocket/OpenAI.list": {
+      "lines": 4,
+      "sha256": "64dd96e1e4a9473f3ae4337729c6eb73e3d687b7fc1e4b399df19141be255dbc"
+    },
+    "Shadowrocket/OpenAI_Domain.list": {
+      "lines": 4,
+      "sha256": "6cb3ae99f73f5036f8a739b7f55cc0d4327710eebbb053c0a2265417d726a445"
+    },
+    "Shadowrocket/PayPal.list": {
+      "lines": 2,
+      "sha256": "7ec31effa78e5dab82460f7c00c44af0ba50e585a561800b4e5378be740ad5aa"
+    },
+    "Shadowrocket/PayPal_Domain.list": {
+      "lines": 2,
+      "sha256": "a09dd492eeea91bd473538310280767f63eb1fafee60226a5082a41b4ec0c8aa"
+    },
+    "Shadowrocket/PrimeVideo.list": {
+      "lines": 3,
+      "sha256": "cbdb109a08cbfff5fbedf9261f669a86a6114d8cb10a577a62fb0cb06ea4dbbe"
+    },
+    "Shadowrocket/PrimeVideo_Domain.list": {
+      "lines": 3,
+      "sha256": "8ce52295e3b5205237f2bc5ef706a314540adad99a1ad320f1ef4e3a0080bca4"
+    },
+    "Shadowrocket/ProxyMisc.list": {
+      "lines": 21,
+      "sha256": "2457112112eb1c843efb82341e8aa9e481b2ac06b80fb7485f99fe9632c078f9"
+    },
+    "Shadowrocket/ProxyMisc_Domain.list": {
+      "lines": 21,
+      "sha256": "42845e6e80cd077b001cf7ca5f1b03e7ef6eadbe66ef93aea77920ea92c7b256"
+    },
+    "Shadowrocket/Reddit.list": {
+      "lines": 4,
+      "sha256": "d04a801fb3532ffa58c54533e26495e8593d8b0f2064f088835a71c6d01c36d3"
+    },
+    "Shadowrocket/Reddit_Domain.list": {
+      "lines": 4,
+      "sha256": "229724c5f8b1ddab631196df1595ad0ae64c03b7a84b2a5f1441bafd0ba382f4"
+    },
+    "Shadowrocket/Signal.list": {
+      "lines": 2,
+      "sha256": "fc147f79b58aac3721a6c84593c81977743700d0060ad06a008d527276407fc0"
+    },
+    "Shadowrocket/Signal_Domain.list": {
+      "lines": 2,
+      "sha256": "b92f31a4d3c2708bdb2741411e99547cf0783d4fc6e795aff7033fd1216ec928"
+    },
+    "Shadowrocket/Speedtest.list": {
+      "lines": 3,
+      "sha256": "57bd2460e0c64a6600522e01f834cc779952cecf30f38db202f73db0633826ed"
+    },
+    "Shadowrocket/Speedtest_Domain.list": {
+      "lines": 3,
+      "sha256": "f7b1ec3122082bd76bad12fd82e2a7d09f38015ca786dfcd587c1df6a27b699f"
+    },
+    "Shadowrocket/Spotify.list": {
+      "lines": 3,
+      "sha256": "3cd9afc431ab41b68929c8e88b2d1935bffdbd68b186e3b0a0e2bbb2da07afee"
+    },
+    "Shadowrocket/Spotify_Domain.list": {
+      "lines": 3,
+      "sha256": "b29bf1172de6956923a1988848f7c827c99de71a0ccdad01e77d302dc7f12c46"
+    },
+    "Shadowrocket/Steam.list": {
+      "lines": 6,
+      "sha256": "c017253f10959ab0250a2293d60bf356fcc8c42626019bf5305a47f6b35cc7bb"
+    },
+    "Shadowrocket/Steam_Domain.list": {
+      "lines": 6,
+      "sha256": "b3d8c53235e98585672c0c5a32b2b708ade317b5d9d03e43b7b5351269b2f782"
+    },
+    "Shadowrocket/Telegram.list": {
+      "lines": 12,
+      "sha256": "8270d0fe51e2f937fb379a932a90010c31ea5c5bb81c45282dc3f7fdf307faba"
+    },
+    "Shadowrocket/Telegram_Domain.list": {
+      "lines": 4,
+      "sha256": "c41e8b242ce795a4ce762706bc7c461ba6187870f05bd9959d4fe80cfa7d6593"
+    },
+    "Shadowrocket/TikTok.list": {
+      "lines": 4,
+      "sha256": "d9536839d848a84605b847a96764fb7037d2ba8cf27286c497ef64b4d58de615"
+    },
+    "Shadowrocket/TikTok_Domain.list": {
+      "lines": 4,
+      "sha256": "bf6e6aef577ac39e1a3e1a7ac37002ba4d39b1590b5d8f5a476f979daae9eeb0"
+    },
+    "Shadowrocket/Twitch.list": {
+      "lines": 3,
+      "sha256": "4c614d44f81e61a6ec2aa53241323b206d1716f906d4f88fd809e6ad186e393b"
+    },
+    "Shadowrocket/Twitch_Domain.list": {
+      "lines": 3,
+      "sha256": "39990e21296f4651b2e995b75ec17364df72dcb46c4f19b7ea0a9b186cac8dad"
+    },
+    "Shadowrocket/Twitter.list": {
+      "lines": 4,
+      "sha256": "f95c7e54164733d94be3a43ed761578eb14a4e610e5e3d8f137f011d05a56a51"
+    },
+    "Shadowrocket/Twitter_Domain.list": {
+      "lines": 4,
+      "sha256": "8032139f5326620111f34208961604cc91fbf21756b1b9afdd2520ce6890f4e5"
+    },
+    "Shadowrocket/WhatsApp.list": {
+      "lines": 2,
+      "sha256": "1cbdda9b82918db594076b24759e46f3b4619ed16efbcb59aadd2d2768fb6eed"
+    },
+    "Shadowrocket/WhatsApp_Domain.list": {
+      "lines": 2,
+      "sha256": "c0fb87f98ab482c7c466227f4983efb7a3c63a61edea2f26e82e67a13e415caa"
+    },
+    "Surge/AI.list": {
+      "lines": 22,
+      "sha256": "85c07466fec0e37f6f8e238abf8a8e19f7b90c55a5465e6052214f3a480b947d"
+    },
+    "Surge/AI_Domain.txt": {
+      "lines": 22,
+      "sha256": "138c807167eb9cca97742f6ea33a806421e72e91734c839bdd79b4ba5b792767"
+    },
+    "Surge/Advertising.list": {
+      "lines": 25,
+      "sha256": "a746aed3ce1d85131dc3a0d889803241bd72f776932ebdba5b1365142a6d6f26"
+    },
+    "Surge/Advertising_Domain.txt": {
+      "lines": 25,
+      "sha256": "cbbbb8f6812dbeb4b8255bfadec6d675868243e780640430cbd210093acee3a8"
+    },
+    "Surge/Anthropic.list": {
+      "lines": 3,
+      "sha256": "8931c750245bc240d9f484f0e334fff8759879815c146bf380b7fc5e513bf66f"
+    },
+    "Surge/Anthropic_Domain.txt": {
+      "lines": 3,
+      "sha256": "b0538b18683b88778df69807cfbbe216e999d1ac0c531f24449d42153c9af85c"
+    },
+    "Surge/Apple.list": {
+      "lines": 10,
+      "sha256": "7747142665d9a4d3fef19a347e78d755f5f260c5f420409f6a0b655319cbe89d"
+    },
+    "Surge/Apple_Domain.txt": {
+      "lines": 10,
+      "sha256": "032d92405f48e52fbcb9393350154668124fc7a143f6f2fcae27d20ca8ed08c4"
+    },
+    "Surge/Bahamut.list": {
+      "lines": 2,
+      "sha256": "c884f79ba6b6587bb88a063f84d09eb5d63d4d2b42181b82c45f2a8db905a42e"
+    },
+    "Surge/Bahamut_Domain.txt": {
+      "lines": 2,
+      "sha256": "1ffbd548c2110326576672b4e0eac9e129f2f5940f752c426cc1d8f846e8fda8"
+    },
+    "Surge/ChinaDirect.list": {
+      "lines": 133,
+      "sha256": "ecbbecaea28254c9908f774040395dd57292369394fb29d8b7d4eff2a4e1c6b0"
+    },
+    "Surge/ChinaDirect_Domain.txt": {
+      "lines": 133,
+      "sha256": "fbef2ba6aa98b2907da142713a5ae13a403426f8bee1123392501ec4a12c806e"
+    },
+    "Surge/Crypto.list": {
+      "lines": 5,
+      "sha256": "86068cfeb98b38ef7a1a650b806216952eca365e88ba9889a1d639cc8ee7af67"
+    },
+    "Surge/Crypto_Domain.txt": {
+      "lines": 5,
+      "sha256": "07e216456fc3a9b20a876e647f2cb8217f08ae8a6eaf1dee075eb838f1238f7c"
+    },
+    "Surge/Developer.list": {
+      "lines": 47,
+      "sha256": "796a7c4c9663b5dfacf642d7af011a2e4e64a76a65f41a1af70998d097f7de4d"
+    },
+    "Surge/Developer_Domain.txt": {
+      "lines": 47,
+      "sha256": "3ab9d45cc68c43e735f790011750bd2e5739c98f3381b939f8aaebd7df41deb1"
+    },
+    "Surge/Discord.list": {
+      "lines": 6,
+      "sha256": "d11893fd7252bda35f99939c8753e3948380cb40b9a7a7f0c39dd6ff59b2ca68"
+    },
+    "Surge/Discord_Domain.txt": {
+      "lines": 6,
+      "sha256": "cb156c007974b4eb874f040438c367ad4606fc76c33587f86f076e8507f0743d"
+    },
+    "Surge/Disney.list": {
+      "lines": 5,
+      "sha256": "ff3e830ba308ebbb303f10169e7a1cbe905280790896158cc05670f38191f8c0"
+    },
+    "Surge/Disney_Domain.txt": {
+      "lines": 5,
+      "sha256": "0dd13e6f59d77c27af44a74456f428b5cf25f7110755bca27ca3b8ad13a98b94"
+    },
+    "Surge/Game.list": {
+      "lines": 20,
+      "sha256": "59bf7288250ed320d2051acb79d4b8937db2584ab8351330902984fb7e514f2f"
+    },
+    "Surge/Game_Domain.txt": {
+      "lines": 20,
+      "sha256": "0e8d55564e84bdd14f301d5bccc8cff5b30f226fbbe713fb42cb86415b033259"
+    },
+    "Surge/GitHub.list": {
+      "lines": 6,
+      "sha256": "79530baa173c4e0789660b5816ca540f5bd7568ab12d6e93155da2d9968b6206"
+    },
+    "Surge/GitHub_Domain.txt": {
+      "lines": 6,
+      "sha256": "105839693fabedd5ef2d72d289a0dd1f3138630bc10a216cd35c3c119daad143"
+    },
+    "Surge/GlobalMedia.list": {
+      "lines": 21,
+      "sha256": "21b1f5abe5edbbade0e59a9756949d8fd6921eaa0346e4606987138415757ce6"
+    },
+    "Surge/GlobalMedia_Domain.txt": {
+      "lines": 21,
+      "sha256": "5e2dc76527cd1932768c33a755aeb13612946a52c9e7911617b1904ba01a707f"
+    },
+    "Surge/Google.list": {
+      "lines": 13,
+      "sha256": "66476e008a6f8205850051ac07b766cdfb92838988d4b0e8f49f07fc4335b3b8"
+    },
+    "Surge/Google_Domain.txt": {
+      "lines": 13,
+      "sha256": "6795e71111abbb5d26959637b74495d0998bfb4a842a0351d8839ed441bfa6c2"
+    },
+    "Surge/Hulu.list": {
+      "lines": 2,
+      "sha256": "6a942ac697b27b199fa82d0391a835e7a3a77303960b3ff452efccca2aa0f92b"
+    },
+    "Surge/Hulu_Domain.txt": {
+      "lines": 2,
+      "sha256": "03b333dd3cdeedb526f0d434b5f83aa70c74ae573e187cdddfb4c84e1d0650f9"
+    },
+    "Surge/LAN.list": {
+      "lines": 8,
+      "sha256": "8e589559f687d86ae13cc9dc09ed06aebd331d23a6f94bc09141e3cedfc321a8"
+    },
+    "Surge/LAN_Domain.txt": {
+      "lines": 3,
+      "sha256": "e4a73147b0f4616f1e395b68834b936b8e5e36485553805f4e24323862324445"
+    },
+    "Surge/Line.list": {
+      "lines": 4,
+      "sha256": "1b4de4d8dc2aae06a8b3f9d7a754754877dbde63c45f7be4b49b62737ba771a5"
+    },
+    "Surge/Line_Domain.txt": {
+      "lines": 4,
+      "sha256": "73d4903af4cc5bcd08fccdc44270e639d34242bda972320f498f990cb847fbd1"
+    },
+    "Surge/Max.list": {
+      "lines": 3,
+      "sha256": "2fdfb4711ad0e251878c610bd17fc2e694ffdc618d27ec8f32be11ec11fca6a7"
+    },
+    "Surge/Max_Domain.txt": {
+      "lines": 3,
+      "sha256": "c2f50c886f5bdf52a28d5ee4b380b7b6b1a03e8dc04208dd8e014053cedd9f47"
+    },
+    "Surge/Meta.list": {
+      "lines": 8,
+      "sha256": "511b5c5e772efb3aafb89e54f7584dd07d5184467740e56898d9884a70fe686c"
+    },
+    "Surge/Meta_Domain.txt": {
+      "lines": 8,
+      "sha256": "56823207b1ddd79f4fc27662c39f170cfa2c924555bb30dc363ba1ebe2550dd9"
+    },
+    "Surge/Microsoft.list": {
+      "lines": 40,
+      "sha256": "f949226bba849f7fd59d732acb09abe2831848953c9da650ed0aec045ba994f2"
+    },
+    "Surge/Microsoft_Domain.txt": {
+      "lines": 40,
+      "sha256": "f30692af92b77e9d0448cf429245d6dd6f31848e86943a1e0d726c6f80462bbf"
+    },
+    "Surge/Netflix.list": {
+      "lines": 5,
+      "sha256": "9c29031db88f4cfcee7b2636cda2f02463f9562f9c51824ee355a8e7d7dc0ba1"
+    },
+    "Surge/Netflix_Domain.txt": {
+      "lines": 5,
+      "sha256": "8bbb20bbe73bb45f6bb4235151a3415ee7ca7d7b88b54f94fa34526ccc0d578d"
+    },
+    "Surge/OpenAI.list": {
+      "lines": 4,
+      "sha256": "a0015821e93445d27e13017e068b77ed2df865833dfd5de37cbb1c8cd55be954"
+    },
+    "Surge/OpenAI_Domain.txt": {
+      "lines": 4,
+      "sha256": "960824c6125bf4b2534baee10c277d5b0aae7b6306a7741a9324e9c0ffd8a7a5"
+    },
+    "Surge/PayPal.list": {
+      "lines": 2,
+      "sha256": "00be7863f1b03380b51c4b4e3eaf655096fcef9a56d67e3eae82a8d1bba81e3e"
+    },
+    "Surge/PayPal_Domain.txt": {
+      "lines": 2,
+      "sha256": "1ea5ebebcaec05ccd48fab6be2dd7662e546600c2633fd80e66de91a8427c539"
+    },
+    "Surge/PrimeVideo.list": {
+      "lines": 3,
+      "sha256": "fd2b35b45e83b55c9aaf5ec2d49a0a844e09ba23fb86aeff977019955117318a"
+    },
+    "Surge/PrimeVideo_Domain.txt": {
+      "lines": 3,
+      "sha256": "8e9b2c71a2d21076c690e8ae3a25875adc67c2e5361c6b8c9d21663de36b6a98"
+    },
+    "Surge/ProxyMisc.list": {
+      "lines": 21,
+      "sha256": "31f2643ebedf9219d18ffe64e1a53ca3a8fdf03842fe815d2d977c5966da627f"
+    },
+    "Surge/ProxyMisc_Domain.txt": {
+      "lines": 21,
+      "sha256": "27eac3c4d4274f8524118d8b72e679bbbbd56584775ae2d2b899fb72d7a091cf"
+    },
+    "Surge/Reddit.list": {
+      "lines": 4,
+      "sha256": "cbe2a1a2359baa08422ffecfa200f9292ad0c6157852100bdd019220e2af7e3b"
+    },
+    "Surge/Reddit_Domain.txt": {
+      "lines": 4,
+      "sha256": "d7665bcc22f93fd0ae3f6ea5f157d16e4ab1f58b17d404ffe3fbd87f0229fa5c"
+    },
+    "Surge/Signal.list": {
+      "lines": 2,
+      "sha256": "a5f8cce7e94dda5aec2ce5b3505e73b952347bbd6b9daa6e4f96a84c7e55ae22"
+    },
+    "Surge/Signal_Domain.txt": {
+      "lines": 2,
+      "sha256": "36ef8697582a5fa875354e7a6d216052428184214046eced2b6308254ee1a1bd"
+    },
+    "Surge/Speedtest.list": {
+      "lines": 3,
+      "sha256": "4ddad303f0d5e3eefdf27931037234ddede0c7f3dbcd6911b8d3de76ec848430"
+    },
+    "Surge/Speedtest_Domain.txt": {
+      "lines": 3,
+      "sha256": "3b09d38dd27c5b938b96df11d1c5ea534b49e87e6979b217dd84d50fd029690c"
+    },
+    "Surge/Spotify.list": {
+      "lines": 3,
+      "sha256": "6c197c3cbf8780d955fc6d932dbc448d587eef59f0de864fb36731aefe71a636"
+    },
+    "Surge/Spotify_Domain.txt": {
+      "lines": 3,
+      "sha256": "830f2d43218b2f2c793427a9fbbdee1f07efe870edc5297002a5012954d60338"
+    },
+    "Surge/Steam.list": {
+      "lines": 6,
+      "sha256": "5d5327389a9b1c06832587e385dd85f803a82d2c2079340cecdbf8716d994c85"
+    },
+    "Surge/Steam_Domain.txt": {
+      "lines": 6,
+      "sha256": "32915c002632cfea93dd8772277db4427e8c561774b1512ad8653d9e1edf5740"
+    },
+    "Surge/Telegram.list": {
+      "lines": 12,
+      "sha256": "9939813e4a1cc13ed959e901eb3d844065463ff0abfee346cc1a7f292674f11d"
+    },
+    "Surge/Telegram_Domain.txt": {
+      "lines": 4,
+      "sha256": "a8f607f9dfd45acca7dea5972e5d9b1d3d651e28f2382937893f0feb00c1c946"
+    },
+    "Surge/TikTok.list": {
+      "lines": 4,
+      "sha256": "21ba0125d729e5b683b92808c7b0855fbae24437376910f332640abd760a0930"
+    },
+    "Surge/TikTok_Domain.txt": {
+      "lines": 4,
+      "sha256": "dbd4f5467f73e51deed69c9245363692c0b925e172cf707b05557fea9a8a130d"
+    },
+    "Surge/Twitch.list": {
+      "lines": 3,
+      "sha256": "acb8802509e57700bfcc9a7d60ab4ddee3f9c0fd421b845835ad1ebd2ec4fae6"
+    },
+    "Surge/Twitch_Domain.txt": {
+      "lines": 3,
+      "sha256": "9eeff09d7274a07e28b38b7f4b22b0912ca659511acd7ca1318c8c6fd74ec778"
+    },
+    "Surge/Twitter.list": {
+      "lines": 4,
+      "sha256": "ea952aa91887d61d90e9b5f06667abeaf8b25c94d637e9c8a1d3443409c08588"
+    },
+    "Surge/Twitter_Domain.txt": {
+      "lines": 4,
+      "sha256": "120059e5be09268a7063089228a7d876b8dede4d1333c3545090d882a8848672"
+    },
+    "Surge/WhatsApp.list": {
+      "lines": 2,
+      "sha256": "ffa0787a3068e5a750c41bd9f199012d051b3d7fe5a775b220a6e5db6df520e6"
+    },
+    "Surge/WhatsApp_Domain.txt": {
+      "lines": 2,
+      "sha256": "c19aba6cdf285f9c0cf0caae704129e7400aaf2b901bb75aab73a7e49755687b"
+    }
+  },
+  "total_lines": 3734
+}

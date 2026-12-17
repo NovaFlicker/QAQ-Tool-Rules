@@ -1,0 +1,6 @@
+# NAME: Hulu
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 2
+host-suffix,hulu.com,Hulu
+host-suffix,hulustream.com,Hulu

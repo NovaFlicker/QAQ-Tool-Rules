@@ -1,0 +1,7 @@
+# NAME: Bahamut
+# CLIENT: Mihomo
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 2
+payload:
+  - DOMAIN-SUFFIX,bahamut.com.tw
+  - DOMAIN-SUFFIX,gamer.com.tw

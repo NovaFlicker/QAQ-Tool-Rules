@@ -1,0 +1,10 @@
+# NAME: Discord
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 6
+.discord.com
+.discord.gg
+.discord.media
+.discordapp.com
+.discordapp.net
+.discordcdn.com

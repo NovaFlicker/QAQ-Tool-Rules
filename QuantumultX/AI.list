@@ -1,0 +1,26 @@
+# NAME: AI
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 22
+host,aistudio.google.com,AI
+host,copilot.microsoft.com,AI
+host,gemini.google.com,AI
+host-suffix,aihero.dev,AI
+host-suffix,character.ai,AI
+host-suffix,elevenlabs.io,AI
+host-suffix,githubcopilot.com,AI
+host-suffix,grok.com,AI
+host-suffix,huggingface.co,AI
+host-suffix,jina.ai,AI
+host-suffix,metaaivm.com,AI
+host-suffix,midjourney.com,AI
+host-suffix,models.dev,AI
+host-suffix,muse.ai,AI
+host-suffix,nousresearch.com,AI
+host-suffix,ollama.ai,AI
+host-suffix,ollama.com,AI
+host-suffix,openrouter.ai,AI
+host-suffix,perplexity.ai,AI
+host-suffix,poe.com,AI
+host-suffix,runwayml.com,AI
+host-suffix,x.ai,AI

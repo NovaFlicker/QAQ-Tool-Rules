@@ -1,0 +1,8 @@
+# NAME: Reddit
+# CLIENT: Loon
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 4
+DOMAIN-SUFFIX,redd.it
+DOMAIN-SUFFIX,reddit.com
+DOMAIN-SUFFIX,redditmedia.com
+DOMAIN-SUFFIX,redditstatic.com

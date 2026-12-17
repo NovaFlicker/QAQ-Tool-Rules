@@ -1,0 +1,12 @@
+# NAME: Meta
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+host-suffix,cdninstagram.com,Meta
+host-suffix,facebook.com,Meta
+host-suffix,fbcdn.net,Meta
+host-suffix,instagram.com,Meta
+host-suffix,messenger.com,Meta
+host-suffix,meta.com,Meta
+host-suffix,oculus.com,Meta
+host-suffix,threads.net,Meta

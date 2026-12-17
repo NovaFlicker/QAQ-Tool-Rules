@@ -1,0 +1,29 @@
+# NAME: Advertising
+# CLIENT: Loon
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 25
+DOMAIN-SUFFIX,3lift.com
+DOMAIN-SUFFIX,adform.net
+DOMAIN-SUFFIX,adnxs.com
+DOMAIN-SUFFIX,adsafeprotected.com
+DOMAIN-SUFFIX,adsrvr.org
+DOMAIN-SUFFIX,amazon-adsystem.com
+DOMAIN-SUFFIX,bidswitch.net
+DOMAIN-SUFFIX,casalemedia.com
+DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-SUFFIX,criteo.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,fbthirdpartypixel.com
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,moatads.com
+DOMAIN-SUFFIX,openx.net
+DOMAIN-SUFFIX,outbrain.com
+DOMAIN-SUFFIX,pubmatic.com
+DOMAIN-SUFFIX,quantserve.com
+DOMAIN-SUFFIX,rubiconproject.com
+DOMAIN-SUFFIX,scorecardresearch.com
+DOMAIN-SUFFIX,smartadserver.com
+DOMAIN-SUFFIX,taboola.com

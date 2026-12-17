@@ -1,0 +1,25 @@
+# NAME: ProxyMisc
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 21
+DOMAIN-SUFFIX,allorigins.win
+DOMAIN-SUFFIX,asus.com
+DOMAIN-SUFFIX,cloudflare-dns.com
+DOMAIN-SUFFIX,digicert.com
+DOMAIN-SUFFIX,dns.google
+DOMAIN-SUFFIX,engclaw.org
+DOMAIN-SUFFIX,geforce.com
+DOMAIN-SUFFIX,gh-proxy.net
+DOMAIN-SUFFIX,globalsign.com
+DOMAIN-SUFFIX,kaspersky-labs.com
+DOMAIN-SUFFIX,kaspersky.com
+DOMAIN-SUFFIX,kaspersky.de
+DOMAIN-SUFFIX,ksord.com
+DOMAIN-SUFFIX,lencr.org
+DOMAIN-SUFFIX,nvidia.com
+DOMAIN-SUFFIX,pki.goog
+DOMAIN-SUFFIX,quad9.net
+DOMAIN-SUFFIX,sectigo.com
+DOMAIN-SUFFIX,splashtop.com
+DOMAIN-SUFFIX,ssl.com
+DOMAIN-SUFFIX,wooyun.cc

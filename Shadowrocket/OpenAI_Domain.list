@@ -1,0 +1,8 @@
+# NAME: OpenAI
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 4
+.chatgpt.com
+.oaistatic.com
+.oaiusercontent.com
+.openai.com

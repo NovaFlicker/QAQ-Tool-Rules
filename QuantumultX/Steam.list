@@ -1,0 +1,10 @@
+# NAME: Steam
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 6
+host,steamcdn-a.akamaihd.net,Steam
+host-suffix,steamcommunity.com,Steam
+host-suffix,steamcontent.com,Steam
+host-suffix,steamgames.com,Steam
+host-suffix,steampowered.com,Steam
+host-suffix,steamstatic.com,Steam

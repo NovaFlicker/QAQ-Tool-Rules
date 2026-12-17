@@ -1,0 +1,7 @@
+# NAME: Spotify
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+.scdn.co
+.spotify.com
+.spotifycdn.com

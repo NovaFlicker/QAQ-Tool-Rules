@@ -1,0 +1,7 @@
+# NAME: Spotify
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+host-suffix,scdn.co,Spotify
+host-suffix,spotify.com,Spotify
+host-suffix,spotifycdn.com,Spotify

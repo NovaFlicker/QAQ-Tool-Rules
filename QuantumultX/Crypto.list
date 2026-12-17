@@ -1,0 +1,9 @@
+# NAME: Crypto
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 5
+host-suffix,binance.com,Crypto
+host-suffix,bybit.com,Crypto
+host-suffix,coinbase.com,Crypto
+host-suffix,kraken.com,Crypto
+host-suffix,okx.com,Crypto

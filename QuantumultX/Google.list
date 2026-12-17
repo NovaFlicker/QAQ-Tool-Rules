@@ -1,0 +1,17 @@
+# NAME: Google
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 13
+host-suffix,android.com,Google
+host-suffix,ggpht.com,Google
+host-suffix,google.com,Google
+host-suffix,google.dev,Google
+host-suffix,googleapis.com,Google
+host-suffix,googleusercontent.com,Google
+host-suffix,googlevideo.com,Google
+host-suffix,gstatic.com,Google
+host-suffix,gvt1.com,Google
+host-suffix,gvt2.com,Google
+host-suffix,withgoogle.com,Google
+host-suffix,youtube.com,Google
+host-suffix,ytimg.com,Google

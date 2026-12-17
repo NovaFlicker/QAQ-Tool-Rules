@@ -1,0 +1,8 @@
+# NAME: TikTok
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 4
+host-suffix,musical.ly,TikTok
+host-suffix,tiktok.com,TikTok
+host-suffix,tiktokcdn.com,TikTok
+host-suffix,tiktokv.com,TikTok

@@ -1,0 +1,18 @@
+# NAME: Google
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 13
+payload:
+  - '.android.com'
+  - '.ggpht.com'
+  - '.google.com'
+  - '.google.dev'
+  - '.googleapis.com'
+  - '.googleusercontent.com'
+  - '.googlevideo.com'
+  - '.gstatic.com'
+  - '.gvt1.com'
+  - '.gvt2.com'
+  - '.withgoogle.com'
+  - '.youtube.com'
+  - '.ytimg.com'

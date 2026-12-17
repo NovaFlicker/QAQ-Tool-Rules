@@ -1,0 +1,7 @@
+# NAME: PrimeVideo
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+host-suffix,aiv-cdn.net,PrimeVideo
+host-suffix,aiv-delivery.net,PrimeVideo
+host-suffix,primevideo.com,PrimeVideo

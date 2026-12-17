@@ -1,0 +1,29 @@
+# NAME: Advertising
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 25
+host-suffix,3lift.com,Advertising
+host-suffix,adform.net,Advertising
+host-suffix,adnxs.com,Advertising
+host-suffix,adsafeprotected.com,Advertising
+host-suffix,adsrvr.org,Advertising
+host-suffix,amazon-adsystem.com,Advertising
+host-suffix,bidswitch.net,Advertising
+host-suffix,casalemedia.com,Advertising
+host-suffix,cloudflareinsights.com,Advertising
+host-suffix,criteo.com,Advertising
+host-suffix,doubleclick.net,Advertising
+host-suffix,fbthirdpartypixel.com,Advertising
+host-suffix,google-analytics.com,Advertising
+host-suffix,googleadservices.com,Advertising
+host-suffix,googlesyndication.com,Advertising
+host-suffix,googletagmanager.com,Advertising
+host-suffix,moatads.com,Advertising
+host-suffix,openx.net,Advertising
+host-suffix,outbrain.com,Advertising
+host-suffix,pubmatic.com,Advertising
+host-suffix,quantserve.com,Advertising
+host-suffix,rubiconproject.com,Advertising
+host-suffix,scorecardresearch.com,Advertising
+host-suffix,smartadserver.com,Advertising
+host-suffix,taboola.com,Advertising

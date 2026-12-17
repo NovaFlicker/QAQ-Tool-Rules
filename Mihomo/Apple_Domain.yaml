@@ -1,0 +1,15 @@
+# NAME: Apple
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 10
+payload:
+  - '.aaplimg.com'
+  - '.apple-cloudkit.com'
+  - '.apple-dns.net'
+  - '.apple.com'
+  - '.appstore.com'
+  - '.cdn-apple.com'
+  - '.icloud-content.com'
+  - '.icloud.com'
+  - '.itunes.com'
+  - '.mzstatic.com'

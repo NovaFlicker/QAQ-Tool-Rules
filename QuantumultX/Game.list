@@ -1,0 +1,24 @@
+# NAME: Game
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 20
+host-suffix,battle.net,Game
+host-suffix,blizzard.com,Game
+host-suffix,ea.com,Game
+host-suffix,epicgames.com,Game
+host-suffix,hoyolab.com,Game
+host-suffix,hoyoverse.com,Game
+host-suffix,leagueoflegends.com,Game
+host-suffix,mihoyo.com,Game
+host-suffix,minecraft.net,Game
+host-suffix,mojang.com,Game
+host-suffix,nintendo.com,Game
+host-suffix,nintendo.net,Game
+host-suffix,playstation.com,Game
+host-suffix,playstation.net,Game
+host-suffix,riotgames.com,Game
+host-suffix,roblox.com,Game
+host-suffix,supercell.com,Game
+host-suffix,ubisoft.com,Game
+host-suffix,xbox.com,Game
+host-suffix,xboxlive.com,Game

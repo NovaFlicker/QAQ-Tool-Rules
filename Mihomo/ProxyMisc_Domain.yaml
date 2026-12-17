@@ -1,0 +1,26 @@
+# NAME: ProxyMisc
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 21
+payload:
+  - '.allorigins.win'
+  - '.asus.com'
+  - '.cloudflare-dns.com'
+  - '.digicert.com'
+  - '.dns.google'
+  - '.engclaw.org'
+  - '.geforce.com'
+  - '.gh-proxy.net'
+  - '.globalsign.com'
+  - '.kaspersky-labs.com'
+  - '.kaspersky.com'
+  - '.kaspersky.de'
+  - '.ksord.com'
+  - '.lencr.org'
+  - '.nvidia.com'
+  - '.pki.goog'
+  - '.quad9.net'
+  - '.sectigo.com'
+  - '.splashtop.com'
+  - '.ssl.com'
+  - '.wooyun.cc'

@@ -1,0 +1,7 @@
+# NAME: LAN
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+.home.arpa
+.lan
+.local

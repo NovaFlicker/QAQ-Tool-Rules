@@ -1,0 +1,7 @@
+# NAME: Twitch
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+.jtvnw.net
+.twitch.tv
+.twitchcdn.net

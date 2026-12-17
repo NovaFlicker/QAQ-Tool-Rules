@@ -1,0 +1,51 @@
+# NAME: Developer
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 47
+.1password.com
+.apache.org
+.archlinux.org
+.browser-intake-us5-datadoghq.com
+.clerk.com
+.cloudflare.com
+.cloudflarestorage.com
+.cloudinary.com
+.composio.dev
+.crates.io
+.ctfassets.net
+.debian.org
+.docker.com
+.docker.io
+.gitlab.com
+.golang.org
+.grep.app
+.hashicorp.com
+.hcaptcha.com
+.jetbrains.com
+.jsdelivr.com
+.jsdelivr.net
+.kameleoon.io
+.kubernetes.io
+.mintcdn.com
+.mixpanel.com
+.mozilla.org
+.netlify.app
+.nodejs.org
+.npmjs.com
+.npmjs.org
+.publicsuffix.org
+.pypi.org
+.python.org
+.rust-lang.org
+.sentry.io
+.split.io
+.stackoverflow.com
+.stripe.com
+.stripe.network
+.stripecdn.com
+.tampermonkey.net
+.termius.com
+.ubuntu.com
+.vercel.app
+.wikimedia.org
+.wikipedia.org

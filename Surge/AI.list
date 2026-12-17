@@ -1,0 +1,26 @@
+# NAME: AI
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 22
+DOMAIN,aistudio.google.com
+DOMAIN,copilot.microsoft.com
+DOMAIN,gemini.google.com
+DOMAIN-SUFFIX,aihero.dev
+DOMAIN-SUFFIX,character.ai
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,jina.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,models.dev
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,nousresearch.com
+DOMAIN-SUFFIX,ollama.ai
+DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,x.ai

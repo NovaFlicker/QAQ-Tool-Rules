@@ -1,0 +1,7 @@
+# NAME: Anthropic
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+host-suffix,anthropic.com,Anthropic
+host-suffix,claude.ai,Anthropic
+host-suffix,claude.com,Anthropic

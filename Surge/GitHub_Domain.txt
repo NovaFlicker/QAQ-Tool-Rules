@@ -1,0 +1,10 @@
+# NAME: GitHub
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 6
+.github.blog
+.github.com
+.github.dev
+.github.io
+.githubassets.com
+.githubusercontent.com

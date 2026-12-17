@@ -1,0 +1,9 @@
+# NAME: Line
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 4
+payload:
+  - '.lin.ee'
+  - '.line-apps.com'
+  - '.line-scdn.net'
+  - '.line.me'

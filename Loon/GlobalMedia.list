@@ -1,0 +1,25 @@
+# NAME: GlobalMedia
+# CLIENT: Loon
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 21
+DOMAIN-SUFFIX,bbc.co.uk
+DOMAIN-SUFFIX,bbc.com
+DOMAIN-SUFFIX,bgm.tv
+DOMAIN-SUFFIX,bloomberg.com
+DOMAIN-SUFFIX,cnn.com
+DOMAIN-SUFFIX,ddys.app
+DOMAIN-SUFFIX,ddys.io
+DOMAIN-SUFFIX,ddys.lat
+DOMAIN-SUFFIX,emby.moe
+DOMAIN-SUFFIX,ft.com
+DOMAIN-SUFFIX,jianpian.tv
+DOMAIN-SUFFIX,jianpian25.com
+DOMAIN-SUFFIX,media-imdb.com
+DOMAIN-SUFFIX,ncat22.com
+DOMAIN-SUFFIX,ncat3.com
+DOMAIN-SUFFIX,nytimes.com
+DOMAIN-SUFFIX,reuters.com
+DOMAIN-SUFFIX,strem.io
+DOMAIN-SUFFIX,theguardian.com
+DOMAIN-SUFFIX,tmdb.org
+DOMAIN-SUFFIX,wsj.com

@@ -1,0 +1,10 @@
+# NAME: Discord
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 6
+host-suffix,discord.com,Discord
+host-suffix,discord.gg,Discord
+host-suffix,discord.media,Discord
+host-suffix,discordapp.com,Discord
+host-suffix,discordapp.net,Discord
+host-suffix,discordcdn.com,Discord
