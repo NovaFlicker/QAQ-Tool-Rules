@@ -1,0 +1,62 @@
+name: publish-rules
+
+# 种子或生成器变更时自动重建五端规则并发布到 release 分支。
+# release 分支是单提交孤儿分支（每次强制推送），历史不会膨胀；
+# 客户端订阅 raw.githubusercontent.com/<owner>/<repo>/release/... 即可。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "generator.py"
+      - "validate_dist.py"
+      - ".github/workflows/publish-rules.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-rules
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        run: python3 -m unittest discover -s tests
+
+      - name: Generate five-client rules
+        run: >
+          python3 generator.py --input data/seed.json --out dist
+          --base-url "https://raw.githubusercontent.com/${{ github.repository }}/release"
+
+      - name: Fetch previous manifest (for drop check)
+        run: |
+          curl -fsSL -o /tmp/prev-manifest.json \
+            "https://raw.githubusercontent.com/${{ github.repository }}/release/manifest.json" \
+            || echo "no previous release yet, skipping drop check"
+
+      - name: Validate before publish
+        run: python3 validate_dist.py dist --prev /tmp/prev-manifest.json --max-drop 0.3
+
+      - name: Publish dist/ to release branch (single-commit orphan)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -q -b release
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "rules: publish from ${GITHUB_SHA::7}"
+          git push -qf \
+            "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" \
+            release
