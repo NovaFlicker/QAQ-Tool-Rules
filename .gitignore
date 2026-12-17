@@ -1,0 +1,10 @@
+# 生成结果由 Actions 发布到 release 分支，主分支不提交
+dist/
+__pycache__/
+
+# 原始日志与待确认报告只留在本地，绝不进仓库（里面是你的访问记录）
+*.log
+unknown-domains.md
+candidates.json
+review.csv
+data/seed.json.bak*
