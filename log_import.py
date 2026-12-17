@@ -13,13 +13,16 @@ Nothing is merged automatically and raw logs never leave this machine.
 Edit each candidate's route/category, merge the ones you accept into your
 seed source, and rerun generator.py. Reject suggestions are never auto-applied.
 """
-import argparse, csv, json, re
+import argparse, csv, glob, json, re
 from collections import Counter, defaultdict
 from pathlib import Path
 
 DOMAIN_RE = re.compile(r"(?<![\w.-])((?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,})(?![\w.-])", re.I)
 NOT_TLD = {"json", "txt", "list", "yaml", "yml", "md", "log", "png", "jpg", "jpeg",
-           "gif", "css", "js", "html", "xml", "csv", "zip", "py", "local", "lan", "home"}
+           "gif", "css", "js", "html", "xml", "csv", "zip", "py", "local", "lan", "home",
+           # Mihomo find-process-mode logs process names (msedge.exe etc.) and
+           # geo-data filenames (country.mmdb) that look like domains but aren't.
+           "exe", "dll", "mmdb", "state", "example", "internal"}
 # Two-label public suffixes (PSL-lite): registrable domain keeps one more label.
 TWO_LABEL = {"com.cn", "net.cn", "org.cn", "gov.cn", "edu.cn", "co.jp", "co.uk",
              "com.hk", "com.tw", "com.sg", "com.au", "github.io", "appspot.com"}
@@ -81,8 +84,15 @@ def main():
     exact = {r["value"].lower() for r in rules if r["type"] == "DOMAIN"}
     keywords = [r["value"].lower() for r in rules if r["type"] == "DOMAIN-KEYWORD"]
 
+    # Expand globs ourselves: Windows PowerShell/cmd do not expand wildcards
+    # for native commands, so "sparkle-*.log" would arrive literally.
+    log_paths = []
+    for pattern in args.logs:
+        matched = sorted(glob.glob(pattern))
+        log_paths.extend(matched if matched else [pattern])
+
     counts = Counter()
-    for p in args.logs:
+    for p in log_paths:
         counts.update(extract(Path(p).read_text(encoding="utf-8", errors="ignore")))
 
     groups = defaultdict(Counter)

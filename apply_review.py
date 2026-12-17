@@ -4,8 +4,12 @@
   python3 apply_review.py review.csv [--seed data/seed.json] [--dry-run]
   python3 apply_review.py candidates.json
 
-Only rows you actually decided are merged: category must not be "Unknown"
-and route must not be "REVIEW". Everything else is reported and skipped.
+Only rows you actually classified are merged: category must not be "Unknown"
+(rows marked SKIP are also skipped). Route is NOT a merge decision — rule
+files are policy-free; the route only seeds the suggested policy in the
+reference snippets, so an empty/REVIEW route inherits the category's
+existing route (or "Proxy" for a new category) and you override it in
+your own client config when referencing the rule set.
 A timestamped backup of the seed file is written before any change.
 After merging, rerun generator.py to rebuild the five-client outputs.
 """
@@ -35,17 +39,16 @@ def merge(seed, candidates):
         route = (c.get("route") or "").strip()
         rtype = (c.get("type") or "").strip()
         value = (c.get("value") or "").strip().lower()
-        if not cat or cat == "Unknown" or not route or route == "REVIEW":
-            skipped.append((value, "未确认（category/route 未填写）"))
+        if not cat or cat == "Unknown" or route == "SKIP":
+            skipped.append((value, "未分类或标记跳过"))
             continue
         if rtype not in TYPE_TO_KEY or not value:
             skipped.append((value, f"不支持的类型 {rtype}"))
             continue
-        spec = seed.setdefault(cat, {"route": route})
-        if spec.get("route") != route:
-            skipped.append((value, f"分类 {cat} 已有 route={spec.get('route')}，"
-                                   f"与填写的 {route} 冲突，请改分类名"))
-            continue
+        # Route only matters when creating a category (snippet suggestion);
+        # for existing categories the stored route wins and is not a conflict.
+        default_route = route if route and route != "REVIEW" else "Proxy"
+        spec = seed.setdefault(cat, {"route": default_route})
         bucket = spec.setdefault(TYPE_TO_KEY[rtype], [])
         if value in bucket:
             skipped.append((value, "已存在"))
