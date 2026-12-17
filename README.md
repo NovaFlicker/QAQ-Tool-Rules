@@ -1,7 +1,6 @@
 # Rules
 
-由一份源数据生成的域名规则集，支持 Mihomo、Quantumult X、Surge、Loon
-和 Shadowrocket。
+由一份源数据生成的域名规则集，支持多种格式。
 
 规则文件只负责把域名按分类归类，具体走什么策略由引用它的客户端配置决定。
 
