@@ -1,10 +1,4 @@
-# rule-generator-mvp
 
-一份规范化规则源，生成五个客户端的规则集：Mihomo、Quantumult X、Surge、Loon、Shadowrocket。
-
-原版 Clash 内核已于 2023 年 11 月停止维护，Mihomo（原 Clash.Meta）是其社区分支迭代版本，因此只保留 Mihomo 输出；Mihomo 的 classical YAML 与旧 Clash Premium 规则集格式兼容，存量配置一般可直接沿用。
-
-这是自采域名方案的阶段 0 最小版：先证明“一份数据源 → 五端输出”跑得通，采集/富化/自动分类在后续阶段接入，输出层不用改。
 
 ## 运行
 
