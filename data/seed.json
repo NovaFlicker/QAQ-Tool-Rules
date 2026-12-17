@@ -1,1 +1,650 @@
-{"AI":{"domain":["gemini.google.com","aistudio.google.com","copilot.microsoft.com"],"route":"AI","suffix":["perplexity.ai","x.ai","grok.com","midjourney.com","huggingface.co","poe.com","character.ai","runwayml.com","elevenlabs.io"]},"Advertising":{"route":"REJECT","suffix":["doubleclick.net","googlesyndication.com","googleadservices.com","adnxs.com","adsrvr.org","taboola.com","outbrain.com","criteo.com","scorecardresearch.com","quantserve.com","moatads.com","amazon-adsystem.com","adsafeprotected.com","pubmatic.com","rubiconproject.com","openx.net","casalemedia.com","smartadserver.com","adform.net","bidswitch.net"]},"Anthropic":{"route":"AI","suffix":["anthropic.com","claude.ai","claude.com"]},"Apple":{"route":"DIRECT","suffix":["apple.com","icloud.com","mzstatic.com","aaplimg.com","apple-cloudkit.com","cdn-apple.com","appstore.com","itunes.com","apple-dns.net","icloud-content.com"]},"Bahamut":{"route":"Streaming","suffix":["gamer.com.tw","bahamut.com.tw"]},"ChinaDirect":{"route":"DIRECT","suffix":["bilibili.com","hdslb.com","taobao.com","tmall.com","alipay.com","alicdn.com","aliyun.com","jd.com","jdcdn.com","qq.com","weixin.com","tencent.com","baidu.com","bdstatic.com","zhihu.com","weibo.com","sina.com.cn","xiaohongshu.com","xhscdn.com","douyin.com","bytedance.com","pinduoduo.com","meituan.com","dianping.com","amap.com","12306.cn","gov.cn","edu.cn","icbc.com.cn","ccb.com","abchina.com","bankofchina.com","cmbchina.com","163.com","126.com","126.net","netease.com","iqiyi.com","youku.com","acfun.cn","douban.com","csdn.net","gitee.com","huawei.com","xiaomi.com","mi.com","oppo.com","vivo.com.cn","ctrip.com","qunar.com","58.com","ximalaya.com","kuaishou.com","gifshow.com","dingtalk.com","feishu.cn","sogou.com","360.cn","sohu.com","ifeng.com","toutiao.com","snssdk.com","zijieapi.com"]},"Crypto":{"route":"Proxy","suffix":["binance.com","okx.com","coinbase.com","kraken.com","bybit.com"]},"Developer":{"route":"Proxy","suffix":["gitlab.com","docker.com","docker.io","stackoverflow.com","npmjs.com","npmjs.org","pypi.org","python.org","nodejs.org","rust-lang.org","crates.io","golang.org","jetbrains.com","ubuntu.com","debian.org","archlinux.org","cloudflare.com","wikipedia.org","wikimedia.org","mozilla.org","apache.org","kubernetes.io","hashicorp.com","vercel.app","netlify.app"]},"Discord":{"route":"Proxy","suffix":["discord.com","discord.gg","discordapp.com","discordapp.net","discord.media","discordcdn.com"]},"Disney":{"route":"Streaming","suffix":["disneyplus.com","disney-plus.net","dssott.com","bamgrid.com","disney.com"]},"Game":{"route":"Game","suffix":["epicgames.com","playstation.com","playstation.net","xbox.com","xboxlive.com","nintendo.com","nintendo.net","battle.net","blizzard.com","riotgames.com","leagueoflegends.com","ea.com","ubisoft.com","supercell.com","hoyoverse.com","mihoyo.com","hoyolab.com","roblox.com","minecraft.net","mojang.com"]},"GitHub":{"route":"Proxy","suffix":["github.com","githubusercontent.com","githubassets.com","github.io","github.dev","github.blog"]},"GlobalMedia":{"route":"Proxy","suffix":["bbc.com","bbc.co.uk","cnn.com","nytimes.com","theguardian.com","reuters.com","bloomberg.com","wsj.com","ft.com"]},"Google":{"route":"Proxy","suffix":["google.com","googleapis.com","gstatic.com","googleusercontent.com","youtube.com","ytimg.com","ggpht.com","googlevideo.com","gvt1.com","gvt2.com","android.com","google.dev","withgoogle.com"]},"Hulu":{"route":"Streaming","suffix":["hulu.com","hulustream.com"]},"LAN":{"ip":["10.0.0.0/8","172.16.0.0/12","192.168.0.0/16","127.0.0.0/8","100.64.0.0/10"],"route":"DIRECT","suffix":["local","home.arpa","lan"]},"Line":{"route":"Proxy","suffix":["line.me","line-apps.com","line-scdn.net","lin.ee"]},"Max":{"route":"Streaming","suffix":["max.com","hbomax.com","hbo.com"]},"Meta":{"route":"Proxy","suffix":["facebook.com","fbcdn.net","instagram.com","cdninstagram.com","threads.net","meta.com","messenger.com","oculus.com"]},"Microsoft":{"route":"Proxy","suffix":["microsoft.com","office.com","office365.com","live.com","outlook.com","bing.com","msedge.net","onedrive.com","sharepoint.com","windowsupdate.com","microsoftonline.com","msn.com","hotmail.com","skype.com","teams.microsoft.com"]},"Netflix":{"route":"Streaming","suffix":["netflix.com","nflxvideo.net","nflximg.net","nflxext.com","nflxso.net"]},"OpenAI":{"route":"AI","suffix":["openai.com","chatgpt.com","oaistatic.com","oaiusercontent.com"]},"PayPal":{"route":"Proxy","suffix":["paypal.com","paypalobjects.com"]},"PrimeVideo":{"route":"Streaming","suffix":["primevideo.com","aiv-cdn.net","aiv-delivery.net"]},"Reddit":{"route":"Proxy","suffix":["reddit.com","redditmedia.com","redd.it","redditstatic.com"]},"Signal":{"route":"Proxy","suffix":["signal.org","signal.art"]},"Speedtest":{"route":"Proxy","suffix":["speedtest.net","ookla.com","fast.com"]},"Spotify":{"route":"Streaming","suffix":["spotify.com","scdn.co","spotifycdn.com"]},"Steam":{"domain":["steamcdn-a.akamaihd.net"],"route":"Game","suffix":["steampowered.com","steamcommunity.com","steamstatic.com","steamcontent.com","steamgames.com"]},"Telegram":{"ip":["91.108.4.0/22","91.108.8.0/22","91.108.12.0/22","91.108.16.0/22","91.108.20.0/22","91.108.56.0/22","149.154.160.0/20","185.76.151.0/24"],"route":"Proxy","suffix":["telegram.org","t.me","telegram.me","telesco.pe"]},"TikTok":{"route":"Proxy","suffix":["tiktok.com","tiktokcdn.com","tiktokv.com","musical.ly"]},"Twitch":{"route":"Streaming","suffix":["twitch.tv","twitchcdn.net","jtvnw.net"]},"Twitter":{"route":"Proxy","suffix":["x.com","twitter.com","twimg.com","t.co"]},"WhatsApp":{"route":"Proxy","suffix":["whatsapp.com","whatsapp.net"]},"_comment":"Hand-curated seed categories: root-domain suffixes only. Verify against your own logs and prune/extend. route is a placeholder policy-group name."}
+{
+  "AI": {
+    "domain": [
+      "gemini.google.com",
+      "aistudio.google.com",
+      "copilot.microsoft.com"
+    ],
+    "route": "AI",
+    "suffix": [
+      "aihero.dev",
+      "character.ai",
+      "elevenlabs.io",
+      "githubcopilot.com",
+      "grok.com",
+      "huggingface.co",
+      "jina.ai",
+      "metaaivm.com",
+      "midjourney.com",
+      "models.dev",
+      "muse.ai",
+      "nousresearch.com",
+      "ollama.ai",
+      "ollama.com",
+      "openrouter.ai",
+      "perplexity.ai",
+      "poe.com",
+      "runwayml.com",
+      "x.ai"
+    ]
+  },
+  "Advertising": {
+    "route": "REJECT",
+    "suffix": [
+      "3lift.com",
+      "adform.net",
+      "adnxs.com",
+      "adsafeprotected.com",
+      "adsrvr.org",
+      "amazon-adsystem.com",
+      "bidswitch.net",
+      "casalemedia.com",
+      "cloudflareinsights.com",
+      "criteo.com",
+      "doubleclick.net",
+      "fbthirdpartypixel.com",
+      "google-analytics.com",
+      "googleadservices.com",
+      "googlesyndication.com",
+      "googletagmanager.com",
+      "moatads.com",
+      "openx.net",
+      "outbrain.com",
+      "pubmatic.com",
+      "quantserve.com",
+      "rubiconproject.com",
+      "scorecardresearch.com",
+      "smartadserver.com",
+      "taboola.com"
+    ]
+  },
+  "Anthropic": {
+    "route": "AI",
+    "suffix": [
+      "anthropic.com",
+      "claude.ai",
+      "claude.com"
+    ]
+  },
+  "Apple": {
+    "route": "DIRECT",
+    "suffix": [
+      "apple.com",
+      "icloud.com",
+      "mzstatic.com",
+      "aaplimg.com",
+      "apple-cloudkit.com",
+      "cdn-apple.com",
+      "appstore.com",
+      "itunes.com",
+      "apple-dns.net",
+      "icloud-content.com"
+    ]
+  },
+  "Bahamut": {
+    "route": "Streaming",
+    "suffix": [
+      "gamer.com.tw",
+      "bahamut.com.tw"
+    ]
+  },
+  "ChinaDirect": {
+    "route": "DIRECT",
+    "suffix": [
+      "12306.cn",
+      "126.com",
+      "126.net",
+      "163.com",
+      "360.cn",
+      "360buyimg.com",
+      "58.com",
+      "abchina.com",
+      "acfun.cn",
+      "alibaba.com",
+      "alicdn.com",
+      "alidns.com",
+      "alipay.com",
+      "aliyun.com",
+      "aliyuncs.com",
+      "alyasset.com",
+      "amap.com",
+      "applogcdn.com",
+      "azure.cn",
+      "baidu.com",
+      "bankofchina.com",
+      "bcebos.com",
+      "bdstatic.com",
+      "bigmodel.cn",
+      "biliapi.net",
+      "bilibili.com",
+      "biligame.com",
+      "bilivideo.cn",
+      "bilivideo.com",
+      "byted-static.com",
+      "bytedance.com",
+      "bytegecko.com",
+      "bytegoofy.com",
+      "byteimg.com",
+      "bytescm.com",
+      "bytetcc.com",
+      "bytetos.com",
+      "ccb.com",
+      "cmbchina.com",
+      "codebuddy.cn",
+      "cravatar.cn",
+      "csdn.net",
+      "ctrip.com",
+      "deepseek.com",
+      "dianping.com",
+      "digicert.cn",
+      "dingtalk.com",
+      "dns.pub",
+      "douban.com",
+      "doubanic.com",
+      "doubanio.com",
+      "douyin.com",
+      "douyincdn.com",
+      "douyinpic.com",
+      "douyinstatic.com",
+      "douyinvod.com",
+      "edu.cn",
+      "fanruan.com",
+      "feishu.cn",
+      "feishucdn.com",
+      "geforce.cn",
+      "gifshow.com",
+      "gitee.com",
+      "gov.cn",
+      "gstatic.cn",
+      "gtimg.cn",
+      "hdslb.com",
+      "huaban.com",
+      "huawei.com",
+      "ibytedapm.com",
+      "icbc.com.cn",
+      "iesdouyin.com",
+      "ifeng.com",
+      "iqiyi.com",
+      "iqiyipic.com",
+      "jd.com",
+      "jdcdn.com",
+      "kaspersky.com.cn",
+      "ksosoft.com",
+      "kuaishou.com",
+      "maoyan.com",
+      "meituan.com",
+      "mi.com",
+      "miui.com",
+      "mmstat.com",
+      "msn.cn",
+      "myqcloud.com",
+      "netease.com",
+      "nvidia.cn",
+      "oppo.com",
+      "pinduoduo.com",
+      "pipi.cn",
+      "qhimg.com",
+      "qihu.com",
+      "qiqiv.cn",
+      "qoder.com.cn",
+      "qpic.cn",
+      "qq.com",
+      "quark.cn",
+      "qunar.com",
+      "shuzilm.cn",
+      "sina.com.cn",
+      "skillhub.cn",
+      "snssdk.com",
+      "so.com",
+      "sogou.com",
+      "sohu.com",
+      "solseed.cn",
+      "taobao.com",
+      "tencent-cloud.cn",
+      "tencent-cloud.com",
+      "tencent.com",
+      "tencentbuddy.com",
+      "tmall.com",
+      "toutiao.com",
+      "uc.cn",
+      "vivo.com.cn",
+      "weibo.com",
+      "weixin.com",
+      "workbuddy.cn",
+      "wps.cn",
+      "wpscdn.cn",
+      "xhscdn.com",
+      "xiaohongshu.com",
+      "xiaomi.com",
+      "xiaomi.net",
+      "ximalaya.com",
+      "yhgfb-cn-static.com",
+      "youku.com",
+      "zhihu.com",
+      "zhimg.com",
+      "zijieapi.com",
+      "zstatic.net"
+    ]
+  },
+  "Crypto": {
+    "route": "Proxy",
+    "suffix": [
+      "binance.com",
+      "okx.com",
+      "coinbase.com",
+      "kraken.com",
+      "bybit.com"
+    ]
+  },
+  "Developer": {
+    "route": "Proxy",
+    "suffix": [
+      "1password.com",
+      "apache.org",
+      "archlinux.org",
+      "browser-intake-us5-datadoghq.com",
+      "clerk.com",
+      "cloudflare.com",
+      "cloudflarestorage.com",
+      "cloudinary.com",
+      "composio.dev",
+      "crates.io",
+      "ctfassets.net",
+      "debian.org",
+      "docker.com",
+      "docker.io",
+      "gitlab.com",
+      "golang.org",
+      "grep.app",
+      "hashicorp.com",
+      "hcaptcha.com",
+      "jetbrains.com",
+      "jsdelivr.com",
+      "jsdelivr.net",
+      "kameleoon.io",
+      "kubernetes.io",
+      "mintcdn.com",
+      "mixpanel.com",
+      "mozilla.org",
+      "netlify.app",
+      "nodejs.org",
+      "npmjs.com",
+      "npmjs.org",
+      "publicsuffix.org",
+      "pypi.org",
+      "python.org",
+      "rust-lang.org",
+      "sentry.io",
+      "split.io",
+      "stackoverflow.com",
+      "stripe.com",
+      "stripe.network",
+      "stripecdn.com",
+      "tampermonkey.net",
+      "termius.com",
+      "ubuntu.com",
+      "vercel.app",
+      "wikimedia.org",
+      "wikipedia.org"
+    ]
+  },
+  "Discord": {
+    "route": "Proxy",
+    "suffix": [
+      "discord.com",
+      "discord.gg",
+      "discordapp.com",
+      "discordapp.net",
+      "discord.media",
+      "discordcdn.com"
+    ]
+  },
+  "Disney": {
+    "route": "Streaming",
+    "suffix": [
+      "disneyplus.com",
+      "disney-plus.net",
+      "dssott.com",
+      "bamgrid.com",
+      "disney.com"
+    ]
+  },
+  "Game": {
+    "route": "Game",
+    "suffix": [
+      "epicgames.com",
+      "playstation.com",
+      "playstation.net",
+      "xbox.com",
+      "xboxlive.com",
+      "nintendo.com",
+      "nintendo.net",
+      "battle.net",
+      "blizzard.com",
+      "riotgames.com",
+      "leagueoflegends.com",
+      "ea.com",
+      "ubisoft.com",
+      "supercell.com",
+      "hoyoverse.com",
+      "mihoyo.com",
+      "hoyolab.com",
+      "roblox.com",
+      "minecraft.net",
+      "mojang.com"
+    ]
+  },
+  "GitHub": {
+    "route": "Proxy",
+    "suffix": [
+      "github.com",
+      "githubusercontent.com",
+      "githubassets.com",
+      "github.io",
+      "github.dev",
+      "github.blog"
+    ]
+  },
+  "GlobalMedia": {
+    "route": "Proxy",
+    "suffix": [
+      "bbc.co.uk",
+      "bbc.com",
+      "bgm.tv",
+      "bloomberg.com",
+      "cnn.com",
+      "ddys.app",
+      "ddys.io",
+      "ddys.lat",
+      "emby.moe",
+      "ft.com",
+      "jianpian.tv",
+      "jianpian25.com",
+      "media-imdb.com",
+      "ncat22.com",
+      "ncat3.com",
+      "nytimes.com",
+      "reuters.com",
+      "strem.io",
+      "theguardian.com",
+      "tmdb.org",
+      "wsj.com"
+    ]
+  },
+  "Google": {
+    "route": "Proxy",
+    "suffix": [
+      "google.com",
+      "googleapis.com",
+      "gstatic.com",
+      "googleusercontent.com",
+      "youtube.com",
+      "ytimg.com",
+      "ggpht.com",
+      "googlevideo.com",
+      "gvt1.com",
+      "gvt2.com",
+      "android.com",
+      "google.dev",
+      "withgoogle.com"
+    ]
+  },
+  "Hulu": {
+    "route": "Streaming",
+    "suffix": [
+      "hulu.com",
+      "hulustream.com"
+    ]
+  },
+  "LAN": {
+    "ip": [
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "127.0.0.0/8",
+      "100.64.0.0/10"
+    ],
+    "route": "DIRECT",
+    "suffix": [
+      "local",
+      "home.arpa",
+      "lan"
+    ]
+  },
+  "Line": {
+    "route": "Proxy",
+    "suffix": [
+      "line.me",
+      "line-apps.com",
+      "line-scdn.net",
+      "lin.ee"
+    ]
+  },
+  "Max": {
+    "route": "Streaming",
+    "suffix": [
+      "max.com",
+      "hbomax.com",
+      "hbo.com"
+    ]
+  },
+  "Meta": {
+    "route": "Proxy",
+    "suffix": [
+      "facebook.com",
+      "fbcdn.net",
+      "instagram.com",
+      "cdninstagram.com",
+      "threads.net",
+      "meta.com",
+      "messenger.com",
+      "oculus.com"
+    ]
+  },
+  "Microsoft": {
+    "route": "Proxy",
+    "suffix": [
+      "aka.ms",
+      "azure.com",
+      "azurefd.net",
+      "bing.com",
+      "bingapis.com",
+      "cloud.microsoft",
+      "hotmail.com",
+      "live.com",
+      "live.net",
+      "microsoft.com",
+      "microsoftonline.com",
+      "microsoftpersonalcontent.com",
+      "msauth.net",
+      "msedge.net",
+      "msftauth.net",
+      "msftconnecttest.com",
+      "msftncsi.com",
+      "msn.com",
+      "nelreports.net",
+      "office.com",
+      "office.net",
+      "office365.com",
+      "onedrive.com",
+      "outlook.com",
+      "s-microsoft.com",
+      "sfx.ms",
+      "sharepoint.com",
+      "signalr.net",
+      "skype.com",
+      "static.microsoft",
+      "teams.microsoft.com",
+      "trafficmanager.net",
+      "virtualearth.net",
+      "visualstudio.com",
+      "vsassets.io",
+      "vscode-cdn.net",
+      "windows.com",
+      "windows.net",
+      "windowsupdate.com",
+      "xboxservices.com"
+    ],
+    "domain": [
+      "edge-consumer-static.azureedge.net"
+    ]
+  },
+  "Netflix": {
+    "route": "Streaming",
+    "suffix": [
+      "netflix.com",
+      "nflxvideo.net",
+      "nflximg.net",
+      "nflxext.com",
+      "nflxso.net"
+    ]
+  },
+  "OpenAI": {
+    "route": "AI",
+    "suffix": [
+      "openai.com",
+      "chatgpt.com",
+      "oaistatic.com",
+      "oaiusercontent.com"
+    ]
+  },
+  "PayPal": {
+    "route": "Proxy",
+    "suffix": [
+      "paypal.com",
+      "paypalobjects.com"
+    ]
+  },
+  "PrimeVideo": {
+    "route": "Streaming",
+    "suffix": [
+      "primevideo.com",
+      "aiv-cdn.net",
+      "aiv-delivery.net"
+    ]
+  },
+  "Reddit": {
+    "route": "Proxy",
+    "suffix": [
+      "reddit.com",
+      "redditmedia.com",
+      "redd.it",
+      "redditstatic.com"
+    ]
+  },
+  "Signal": {
+    "route": "Proxy",
+    "suffix": [
+      "signal.org",
+      "signal.art"
+    ]
+  },
+  "Speedtest": {
+    "route": "Proxy",
+    "suffix": [
+      "speedtest.net",
+      "ookla.com",
+      "fast.com"
+    ]
+  },
+  "Spotify": {
+    "route": "Streaming",
+    "suffix": [
+      "spotify.com",
+      "scdn.co",
+      "spotifycdn.com"
+    ]
+  },
+  "Steam": {
+    "domain": [
+      "steamcdn-a.akamaihd.net"
+    ],
+    "route": "Game",
+    "suffix": [
+      "steampowered.com",
+      "steamcommunity.com",
+      "steamstatic.com",
+      "steamcontent.com",
+      "steamgames.com"
+    ]
+  },
+  "Telegram": {
+    "ip": [
+      "91.108.4.0/22",
+      "91.108.8.0/22",
+      "91.108.12.0/22",
+      "91.108.16.0/22",
+      "91.108.20.0/22",
+      "91.108.56.0/22",
+      "149.154.160.0/20",
+      "185.76.151.0/24"
+    ],
+    "route": "Proxy",
+    "suffix": [
+      "telegram.org",
+      "t.me",
+      "telegram.me",
+      "telesco.pe"
+    ]
+  },
+  "TikTok": {
+    "route": "Proxy",
+    "suffix": [
+      "tiktok.com",
+      "tiktokcdn.com",
+      "tiktokv.com",
+      "musical.ly"
+    ]
+  },
+  "Twitch": {
+    "route": "Streaming",
+    "suffix": [
+      "twitch.tv",
+      "twitchcdn.net",
+      "jtvnw.net"
+    ]
+  },
+  "Twitter": {
+    "route": "Proxy",
+    "suffix": [
+      "x.com",
+      "twitter.com",
+      "twimg.com",
+      "t.co"
+    ]
+  },
+  "WhatsApp": {
+    "route": "Proxy",
+    "suffix": [
+      "whatsapp.com",
+      "whatsapp.net"
+    ]
+  },
+  "_comment": "Hand-curated seed categories: root-domain suffixes only. Verify against your own logs and prune/extend. route is a placeholder policy-group name.",
+  "ProxyMisc": {
+    "route": "Proxy",
+    "suffix": [
+      "allorigins.win",
+      "asus.com",
+      "cloudflare-dns.com",
+      "digicert.com",
+      "dns.google",
+      "engclaw.org",
+      "geforce.com",
+      "gh-proxy.net",
+      "globalsign.com",
+      "kaspersky-labs.com",
+      "kaspersky.com",
+      "kaspersky.de",
+      "ksord.com",
+      "lencr.org",
+      "nvidia.com",
+      "pki.goog",
+      "quad9.net",
+      "sectigo.com",
+      "splashtop.com",
+      "ssl.com",
+      "wooyun.cc"
+    ]
+  }
+}
