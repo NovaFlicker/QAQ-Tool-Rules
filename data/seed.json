@@ -67,18 +67,18 @@
     ]
   },
   "Apple": {
-    "route": "DIRECT",
+    "route": "Apple",
     "suffix": [
-      "apple.com",
-      "icloud.com",
-      "mzstatic.com",
       "aaplimg.com",
       "apple-cloudkit.com",
-      "cdn-apple.com",
-      "appstore.com",
-      "itunes.com",
       "apple-dns.net",
-      "icloud-content.com"
+      "apple.com",
+      "appstore.com",
+      "cdn-apple.com",
+      "icloud-content.com",
+      "icloud.com",
+      "itunes.com",
+      "mzstatic.com"
     ]
   },
   "Bahamut": {
@@ -109,7 +109,6 @@
       "alyasset.com",
       "amap.com",
       "applogcdn.com",
-      "azure.cn",
       "baidu.com",
       "bankofchina.com",
       "bcebos.com",
@@ -151,11 +150,9 @@
       "fanruan.com",
       "feishu.cn",
       "feishucdn.com",
-      "geforce.cn",
       "gifshow.com",
       "gitee.com",
       "gov.cn",
-      "gstatic.cn",
       "gtimg.cn",
       "hdslb.com",
       "huaban.com",
@@ -168,7 +165,6 @@
       "iqiyipic.com",
       "jd.com",
       "jdcdn.com",
-      "kaspersky.com.cn",
       "ksosoft.com",
       "kuaishou.com",
       "maoyan.com",
@@ -176,10 +172,8 @@
       "mi.com",
       "miui.com",
       "mmstat.com",
-      "msn.cn",
       "myqcloud.com",
       "netease.com",
-      "nvidia.cn",
       "oppo.com",
       "pinduoduo.com",
       "pipi.cn",
@@ -327,7 +321,6 @@
       "ubisoft.com",
       "supercell.com",
       "hoyoverse.com",
-      "mihoyo.com",
       "hoyolab.com",
       "roblox.com",
       "minecraft.net",
@@ -406,9 +399,11 @@
     ],
     "route": "DIRECT",
     "suffix": [
-      "local",
       "home.arpa",
-      "lan"
+      "lan",
+      "local",
+      "miwifi.com",
+      "router.com"
     ]
   },
   "Line": {
@@ -624,27 +619,77 @@
   "ProxyMisc": {
     "route": "Proxy",
     "suffix": [
+      "adguard-dns.com",
       "allorigins.win",
       "asus.com",
       "cloudflare-dns.com",
       "digicert.com",
       "dns.google",
       "engclaw.org",
-      "geforce.com",
       "gh-proxy.net",
       "globalsign.com",
-      "kaspersky-labs.com",
-      "kaspersky.com",
-      "kaspersky.de",
-      "ksord.com",
       "lencr.org",
-      "nvidia.com",
       "pki.goog",
       "quad9.net",
       "sectigo.com",
       "splashtop.com",
       "ssl.com",
+      "ts.net",
       "wooyun.cc"
+    ]
+  },
+  "AppleCN": {
+    "route": "DIRECT",
+    "suffix": [
+      "apple.cn"
+    ]
+  },
+  "MicrosoftCN": {
+    "route": "DIRECT",
+    "suffix": [
+      "azure.cn",
+      "msn.cn"
+    ]
+  },
+  "GoogleCN": {
+    "route": "DIRECT",
+    "suffix": [
+      "gstatic.cn"
+    ]
+  },
+  "Nvidia": {
+    "route": "Proxy",
+    "suffix": [
+      "geforce.com",
+      "nvidia.com"
+    ]
+  },
+  "NvidiaCN": {
+    "route": "DIRECT",
+    "suffix": [
+      "geforce.cn",
+      "nvidia.cn"
+    ]
+  },
+  "Kaspersky": {
+    "route": "Proxy",
+    "suffix": [
+      "kaspersky-labs.com",
+      "kaspersky.com",
+      "kaspersky.de",
+      "ksord.com"
+    ]
+  },
+  "KasperskyCN": {
+    "route": "DIRECT",
+    "suffix": [
+      "kaspersky.com.cn"
+    ]
+  },
+  "GameCN": {
+    "route": "DIRECT",
+    "suffix": [
+      "mihoyo.com"
     ]
   }
 }
