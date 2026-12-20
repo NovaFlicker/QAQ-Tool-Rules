@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "adobe.com",
+        "adobe.io",
+        "adobecc.com",
+        "adobelogin.com",
+        "typekit.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ebay.ca",
+        "ebay.co.uk",
+        "ebay.com",
+        "ebay.com.au",
+        "ebay.de",
+        "ebayimg.com",
+        "ebayinc.com",
+        "ebaystatic.com"
+      ]
+    }
+  ]
+}

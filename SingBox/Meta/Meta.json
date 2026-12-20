@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cdninstagram.com",
+        "facebook.com",
+        "fbcdn.net",
+        "instagram.com",
+        "messenger.com",
+        "meta.com",
+        "oculus.com",
+        "threads.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "hbo.com",
+        "hbomax.com",
+        "max.com"
+      ]
+    }
+  ]
+}

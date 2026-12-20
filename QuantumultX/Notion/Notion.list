@@ -1,0 +1,11 @@
+# NAME: Notion
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 7
+host-suffix,notion-static.com,Notion
+host-suffix,notion-status.com,Notion
+host-suffix,notion.com,Notion
+host-suffix,notion.new,Notion
+host-suffix,notion.site,Notion
+host-suffix,notion.so,Notion
+host-suffix,notionusercontent.com,Notion

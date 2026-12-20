@@ -1,0 +1,12 @@
+# NAME: Signal
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+.signal.art
+.signal.group
+.signal.link
+.signal.me
+.signal.org
+.signal.tube
+.signalusers.org
+.whispersystems.org

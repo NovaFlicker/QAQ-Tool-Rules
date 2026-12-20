@@ -1,0 +1,22 @@
+# NAME: Wikipedia
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 18
+host-suffix,mediawiki.org,Wikipedia
+host-suffix,toolforge.org,Wikipedia
+host-suffix,w.wiki,Wikipedia
+host-suffix,wikibooks.org,Wikipedia
+host-suffix,wikidata.org,Wikipedia
+host-suffix,wikimedia.org,Wikipedia
+host-suffix,wikimediacloud.org,Wikipedia
+host-suffix,wikimediafoundation.org,Wikipedia
+host-suffix,wikinews.org,Wikipedia
+host-suffix,wikipedia.org,Wikipedia
+host-suffix,wikiquote.org,Wikipedia
+host-suffix,wikisource.org,Wikipedia
+host-suffix,wikiversity.org,Wikipedia
+host-suffix,wikivoyage.org,Wikipedia
+host-suffix,wiktionary.org,Wikipedia
+host-suffix,wmcloud.org,Wikipedia
+host-suffix,wmflabs.org,Wikipedia
+host-suffix,wmfusercontent.org,Wikipedia

@@ -1,0 +1,13 @@
+# NAME: Snapchat
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+payload:
+  - 'impala-media-production.s3.amazonaws.com'
+  - '.sc-cdn.net'
+  - '.sc-gw.com'
+  - '.sc-static.net'
+  - '.snap-dev.net'
+  - '.snap.com'
+  - '.snapchat.com'
+  - '.snapkit.co'

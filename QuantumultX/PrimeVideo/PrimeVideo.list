@@ -1,0 +1,27 @@
+# NAME: PrimeVideo
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 23
+host,d1v5ir2lpwr8os.cloudfront.net,PrimeVideo
+host,d22qjgkvxw22r6.cloudfront.net,PrimeVideo
+host,d25xi40x97liuc.cloudfront.net,PrimeVideo
+host,d27xxe7juh1us6.cloudfront.net,PrimeVideo
+host,dmqdd6hw24ucf.cloudfront.net,PrimeVideo
+host,images-eu.ssl-images-amazon.com,PrimeVideo
+host,images-fe.ssl-images-amazon.com,PrimeVideo
+host,images-na.ssl-images-amazon.com,PrimeVideo
+host,msh.amazon.co.uk,PrimeVideo
+host,static.siege-amazon.com,PrimeVideo
+host-suffix,aiv-cdn.net,PrimeVideo
+host-suffix,aiv-delivery.net,PrimeVideo
+host-suffix,amazonprimevideos.com,PrimeVideo
+host-suffix,amazonvideo.cc,PrimeVideo
+host-suffix,amazonvideo.com,PrimeVideo
+host-suffix,prime-video.com,PrimeVideo
+host-suffix,primevideo.cc,PrimeVideo
+host-suffix,primevideo.com,PrimeVideo
+host-suffix,primevideo.info,PrimeVideo
+host-suffix,primevideo.org,PrimeVideo
+host-suffix,primevideo.tv,PrimeVideo
+host-suffix,prod.service.minerva.devices.a2z.com,PrimeVideo
+host-suffix,pv-cdn.net,PrimeVideo

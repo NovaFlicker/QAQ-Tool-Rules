@@ -1,0 +1,13 @@
+# NAME: DAZN
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+payload:
+  - '.dazn-api.com'
+  - '.dazn.com'
+  - '.dazndn.com'
+  - '.daznfeeds.com'
+  - '.daznplayer.com'
+  - '.daznservices.com'
+  - '.indazn.com'
+  - '.indaznlab.com'

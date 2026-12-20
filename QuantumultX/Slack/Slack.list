@@ -1,0 +1,15 @@
+# NAME: Slack
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 11
+host-suffix,slack-core.com,Slack
+host-suffix,slack-edge.com,Slack
+host-suffix,slack-files.com,Slack
+host-suffix,slack-imgs.com,Slack
+host-suffix,slack-msgs.com,Slack
+host-suffix,slack-redir.net,Slack
+host-suffix,slack.com,Slack
+host-suffix,slackb.com,Slack
+host-suffix,slackcertified.com,Slack
+host-suffix,slackdemo.com,Slack
+host-suffix,slackhq.com,Slack

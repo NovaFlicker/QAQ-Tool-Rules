@@ -1,0 +1,12 @@
+# NAME: Signal
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+host-suffix,signal.art,Signal
+host-suffix,signal.group,Signal
+host-suffix,signal.link,Signal
+host-suffix,signal.me,Signal
+host-suffix,signal.org,Signal
+host-suffix,signal.tube,Signal
+host-suffix,signalusers.org,Signal
+host-suffix,whispersystems.org,Signal

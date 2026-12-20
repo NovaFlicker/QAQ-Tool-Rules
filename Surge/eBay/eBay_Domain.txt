@@ -1,0 +1,12 @@
+# NAME: eBay
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+.ebay.ca
+.ebay.co.uk
+.ebay.com
+.ebay.com.au
+.ebay.de
+.ebayimg.com
+.ebayinc.com
+.ebaystatic.com

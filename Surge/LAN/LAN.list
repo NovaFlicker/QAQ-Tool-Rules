@@ -1,0 +1,24 @@
+# NAME: LAN
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 20
+DOMAIN,falogin.cn
+DOMAIN,melogin.cn
+DOMAIN,orbilogin.com
+DOMAIN,router.asus.com
+DOMAIN,router.mi.com
+DOMAIN,routerlogin.com
+DOMAIN,routerlogin.net
+DOMAIN,tendawifi.com
+DOMAIN,tplinklogin.net
+DOMAIN,tplinkwifi.net
+DOMAIN-SUFFIX,home.arpa
+DOMAIN-SUFFIX,lan
+DOMAIN-SUFFIX,local
+DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,router.com
+IP-CIDR,10.0.0.0/8,no-resolve
+IP-CIDR,100.64.0.0/10,no-resolve
+IP-CIDR,127.0.0.0/8,no-resolve
+IP-CIDR,172.16.0.0/12,no-resolve
+IP-CIDR,192.168.0.0/16,no-resolve

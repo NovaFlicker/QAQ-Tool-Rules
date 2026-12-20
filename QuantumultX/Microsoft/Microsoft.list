@@ -1,0 +1,44 @@
+# NAME: Microsoft
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 40
+host,edge-consumer-static.azureedge.net,Microsoft
+host-suffix,aka.ms,Microsoft
+host-suffix,azure.com,Microsoft
+host-suffix,azurefd.net,Microsoft
+host-suffix,bing.com,Microsoft
+host-suffix,bingapis.com,Microsoft
+host-suffix,cloud.microsoft,Microsoft
+host-suffix,hotmail.com,Microsoft
+host-suffix,live.com,Microsoft
+host-suffix,live.net,Microsoft
+host-suffix,microsoft.com,Microsoft
+host-suffix,microsoftonline.com,Microsoft
+host-suffix,microsoftpersonalcontent.com,Microsoft
+host-suffix,msauth.net,Microsoft
+host-suffix,msedge.net,Microsoft
+host-suffix,msftauth.net,Microsoft
+host-suffix,msftconnecttest.com,Microsoft
+host-suffix,msftncsi.com,Microsoft
+host-suffix,msn.com,Microsoft
+host-suffix,nelreports.net,Microsoft
+host-suffix,office.com,Microsoft
+host-suffix,office.net,Microsoft
+host-suffix,office365.com,Microsoft
+host-suffix,onedrive.com,Microsoft
+host-suffix,outlook.com,Microsoft
+host-suffix,s-microsoft.com,Microsoft
+host-suffix,sfx.ms,Microsoft
+host-suffix,sharepoint.com,Microsoft
+host-suffix,signalr.net,Microsoft
+host-suffix,skype.com,Microsoft
+host-suffix,static.microsoft,Microsoft
+host-suffix,trafficmanager.net,Microsoft
+host-suffix,virtualearth.net,Microsoft
+host-suffix,visualstudio.com,Microsoft
+host-suffix,vsassets.io,Microsoft
+host-suffix,vscode-cdn.net,Microsoft
+host-suffix,windows.com,Microsoft
+host-suffix,windows.net,Microsoft
+host-suffix,windowsupdate.com,Microsoft
+host-suffix,xboxservices.com,Microsoft

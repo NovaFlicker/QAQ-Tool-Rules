@@ -1,0 +1,7 @@
+# NAME: Peacock
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+host-suffix,nbc.com,Peacock
+host-suffix,peacock.com,Peacock
+host-suffix,peacocktv.com,Peacock

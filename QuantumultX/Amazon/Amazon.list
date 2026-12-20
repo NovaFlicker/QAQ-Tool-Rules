@@ -1,0 +1,15 @@
+# NAME: Amazon
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 11
+host-suffix,a.co,Amazon
+host-suffix,amazon.ca,Amazon
+host-suffix,amazon.co.jp,Amazon
+host-suffix,amazon.co.uk,Amazon
+host-suffix,amazon.com,Amazon
+host-suffix,amazon.com.au,Amazon
+host-suffix,amazon.de,Amazon
+host-suffix,amazon.in,Amazon
+host-suffix,amazon.sg,Amazon
+host-suffix,images-amazon.com,Amazon
+host-suffix,media-amazon.com,Amazon

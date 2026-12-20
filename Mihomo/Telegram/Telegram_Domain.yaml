@@ -1,0 +1,26 @@
+# NAME: Telegram
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 21
+payload:
+  - '.cdn-telegram.org'
+  - '.comments.app'
+  - '.contest.com'
+  - '.fragment.com'
+  - '.graph.org'
+  - '.quiz.directory'
+  - '.t.me'
+  - '.tdesktop.com'
+  - '.telega.one'
+  - '.telegra.ph'
+  - '.telegram-cdn.org'
+  - '.telegram.dog'
+  - '.telegram.me'
+  - '.telegram.org'
+  - '.telegram.space'
+  - '.telesco.pe'
+  - '.tg.dev'
+  - '.ton.org'
+  - '.toncenter.com'
+  - '.tx.me'
+  - '.usercontent.dev'

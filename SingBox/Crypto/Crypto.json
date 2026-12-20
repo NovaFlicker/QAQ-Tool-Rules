@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "binance.com",
+        "bybit.com",
+        "coinbase.com",
+        "kraken.com",
+        "okx.com"
+      ]
+    }
+  ]
+}

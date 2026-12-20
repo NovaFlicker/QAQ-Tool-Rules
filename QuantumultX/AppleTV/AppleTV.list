@@ -1,0 +1,12 @@
+# NAME: AppleTV
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+host,apple-tv-plus-press.apple.com,AppleTV
+host,hls-amt.itunes.apple.com,AppleTV
+host,hls.itunes.apple.com,AppleTV
+host,np-edge.itunes.apple.com,AppleTV
+host,play-edge.itunes.apple.com,AppleTV
+host,tv.applemusic.com,AppleTV
+host,uts-api.itunes.apple.com,AppleTV
+host-suffix,tv.apple.com,AppleTV

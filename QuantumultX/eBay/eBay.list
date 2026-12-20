@@ -1,0 +1,12 @@
+# NAME: eBay
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+host-suffix,ebay.ca,eBay
+host-suffix,ebay.co.uk,eBay
+host-suffix,ebay.com,eBay
+host-suffix,ebay.com.au,eBay
+host-suffix,ebay.de,eBay
+host-suffix,ebayimg.com,eBay
+host-suffix,ebayinc.com,eBay
+host-suffix,ebaystatic.com,eBay

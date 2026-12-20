@@ -1,0 +1,46 @@
+# NAME: Steam
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 42
+host,a4e8s8k3.map2.ssl.hwcdn.net,Steam
+host,f3b7q2p3.ssl.hwcdn.net,Steam
+host,steambroadcast.akamaized.net,Steam
+host,steamcdn-a.akamaihd.net,Steam
+host,steamcommunity-a.akamaihd.net,Steam
+host,steamcommunity-a.akamaihd.net.edgesuite.net,Steam
+host,steammobile.akamaized.net,Steam
+host,steampipe-kr.akamaized.net,Steam
+host,steampipe-partner.akamaized.net,Steam
+host,steampipe.akamaized.net,Steam
+host,steamstore-a.akamaihd.net,Steam
+host,steamusercontent-a.akamaihd.net,Steam
+host,steamuserimages-a.akamaihd.net,Steam
+host,steamvideo-a.akamaihd.net,Steam
+host-suffix,dota2.com,Steam
+host-suffix,edge.steam-dns.top.comcast.net,Steam
+host-suffix,playartifact.com,Steam
+host-suffix,s.team,Steam
+host-suffix,steam-api.com,Steam
+host-suffix,steam-chat.com,Steam
+host-suffix,steam.apac.qtlglb.com,Steam
+host-suffix,steam.cdn.on.net,Steam
+host-suffix,steam.cdn.orcon.net.nz,Steam
+host-suffix,steam.cdn.slingshot.co.nz,Steam
+host-suffix,steam.cdn.webra.ru,Steam
+host-suffix,steam.eca.qtlglb.com,Steam
+host-suffix,steam.naeu.qtlglb.com,Steam
+host-suffix,steam.ru.qtlglb.com,Steam
+host-suffix,steam.tv,Steam
+host-suffix,steamcommunity.com,Steam
+host-suffix,steamconnecttest.com,Steam
+host-suffix,steamcontent.com,Steam
+host-suffix,steamdeck.com,Steam
+host-suffix,steamgames.com,Steam
+host-suffix,steamos.cloud,Steam
+host-suffix,steampowered.com,Steam
+host-suffix,steamserver.net,Steam
+host-suffix,steamstatic.com,Steam
+host-suffix,steamusercontent.com,Steam
+host-suffix,underlords.com,Steam
+host-suffix,valve.net,Steam
+host-suffix,valvesoftware.com,Steam

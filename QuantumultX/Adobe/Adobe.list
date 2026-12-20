@@ -1,0 +1,9 @@
+# NAME: Adobe
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 5
+host-suffix,adobe.com,Adobe
+host-suffix,adobe.io,Adobe
+host-suffix,adobecc.com,Adobe
+host-suffix,adobelogin.com,Adobe
+host-suffix,typekit.net,Adobe

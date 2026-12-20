@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "aaplimg.com",
+        "apple-cloudkit.com",
+        "apple-dns.net",
+        "apple.com",
+        "appstore.com",
+        "cdn-apple.com",
+        "icloud-content.com",
+        "icloud.com",
+        "itunes.com",
+        "mzstatic.com"
+      ]
+    }
+  ]
+}

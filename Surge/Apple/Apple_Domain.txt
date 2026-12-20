@@ -1,0 +1,14 @@
+# NAME: Apple
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 10
+.aaplimg.com
+.apple-cloudkit.com
+.apple-dns.net
+.apple.com
+.appstore.com
+.cdn-apple.com
+.icloud-content.com
+.icloud.com
+.itunes.com
+.mzstatic.com

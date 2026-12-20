@@ -1,0 +1,484 @@
+# rule-providers + rules snippet (Mihomo)
+  LAN:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/LAN/LAN.yaml
+    path: ./rules/LAN.yaml
+    interval: 86400
+  Advertising:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Advertising/Advertising.yaml
+    path: ./rules/Advertising.yaml
+    interval: 86400
+  OpenAI:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/OpenAI/OpenAI.yaml
+    path: ./rules/OpenAI.yaml
+    interval: 86400
+  Anthropic:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Anthropic/Anthropic.yaml
+    path: ./rules/Anthropic.yaml
+    interval: 86400
+  AI:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/AI/AI.yaml
+    path: ./rules/AI.yaml
+    interval: 86400
+  Netflix:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Netflix/Netflix.yaml
+    path: ./rules/Netflix.yaml
+    interval: 86400
+  Disney:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Disney/Disney.yaml
+    path: ./rules/Disney.yaml
+    interval: 86400
+  Max:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Max/Max.yaml
+    path: ./rules/Max.yaml
+    interval: 86400
+  Hulu:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Hulu/Hulu.yaml
+    path: ./rules/Hulu.yaml
+    interval: 86400
+  Bahamut:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Bahamut/Bahamut.yaml
+    path: ./rules/Bahamut.yaml
+    interval: 86400
+  PrimeVideo:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/PrimeVideo/PrimeVideo.yaml
+    path: ./rules/PrimeVideo.yaml
+    interval: 86400
+  Spotify:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Spotify/Spotify.yaml
+    path: ./rules/Spotify.yaml
+    interval: 86400
+  Twitch:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Twitch/Twitch.yaml
+    path: ./rules/Twitch.yaml
+    interval: 86400
+  YouTube:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/YouTube/YouTube.yaml
+    path: ./rules/YouTube.yaml
+    interval: 86400
+  AppleTV:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/AppleTV/AppleTV.yaml
+    path: ./rules/AppleTV.yaml
+    interval: 86400
+  Crunchyroll:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Crunchyroll/Crunchyroll.yaml
+    path: ./rules/Crunchyroll.yaml
+    interval: 86400
+  Viki:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Viki/Viki.yaml
+    path: ./rules/Viki.yaml
+    interval: 86400
+  BBC:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/BBC/BBC.yaml
+    path: ./rules/BBC.yaml
+    interval: 86400
+  Vimeo:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Vimeo/Vimeo.yaml
+    path: ./rules/Vimeo.yaml
+    interval: 86400
+  SoundCloud:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/SoundCloud/SoundCloud.yaml
+    path: ./rules/SoundCloud.yaml
+    interval: 86400
+  Dailymotion:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Dailymotion/Dailymotion.yaml
+    path: ./rules/Dailymotion.yaml
+    interval: 86400
+  ParamountPlus:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/ParamountPlus/ParamountPlus.yaml
+    path: ./rules/ParamountPlus.yaml
+    interval: 86400
+  Peacock:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Peacock/Peacock.yaml
+    path: ./rules/Peacock.yaml
+    interval: 86400
+  DAZN:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/DAZN/DAZN.yaml
+    path: ./rules/DAZN.yaml
+    interval: 86400
+  AbemaTV:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/AbemaTV/AbemaTV.yaml
+    path: ./rules/AbemaTV.yaml
+    interval: 86400
+  Viu:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Viu/Viu.yaml
+    path: ./rules/Viu.yaml
+    interval: 86400
+  WeTV:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/WeTV/WeTV.yaml
+    path: ./rules/WeTV.yaml
+    interval: 86400
+  BilibiliIntl:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/BilibiliIntl/BilibiliIntl.yaml
+    path: ./rules/BilibiliIntl.yaml
+    interval: 86400
+  GlobalMedia:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/GlobalMedia/GlobalMedia.yaml
+    path: ./rules/GlobalMedia.yaml
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Telegram/Telegram.yaml
+    path: ./rules/Telegram.yaml
+    interval: 86400
+  Steam:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Steam/Steam.yaml
+    path: ./rules/Steam.yaml
+    interval: 86400
+  Game:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Game/Game.yaml
+    path: ./rules/Game.yaml
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Apple/Apple.yaml
+    path: ./rules/Apple.yaml
+    interval: 86400
+  Adobe:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Adobe/Adobe.yaml
+    path: ./rules/Adobe.yaml
+    interval: 86400
+  Amazon:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Amazon/Amazon.yaml
+    path: ./rules/Amazon.yaml
+    interval: 86400
+  Crypto:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Crypto/Crypto.yaml
+    path: ./rules/Crypto.yaml
+    interval: 86400
+  Discord:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Discord/Discord.yaml
+    path: ./rules/Discord.yaml
+    interval: 86400
+  Dropbox:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Dropbox/Dropbox.yaml
+    path: ./rules/Dropbox.yaml
+    interval: 86400
+  GitHub:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/GitHub/GitHub.yaml
+    path: ./rules/GitHub.yaml
+    interval: 86400
+  Google:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Google/Google.yaml
+    path: ./rules/Google.yaml
+    interval: 86400
+  Kaspersky:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Kaspersky/Kaspersky.yaml
+    path: ./rules/Kaspersky.yaml
+    interval: 86400
+  Line:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Line/Line.yaml
+    path: ./rules/Line.yaml
+    interval: 86400
+  LinkedIn:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/LinkedIn/LinkedIn.yaml
+    path: ./rules/LinkedIn.yaml
+    interval: 86400
+  Meta:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Meta/Meta.yaml
+    path: ./rules/Meta.yaml
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Microsoft/Microsoft.yaml
+    path: ./rules/Microsoft.yaml
+    interval: 86400
+  Notion:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Notion/Notion.yaml
+    path: ./rules/Notion.yaml
+    interval: 86400
+  Nvidia:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Nvidia/Nvidia.yaml
+    path: ./rules/Nvidia.yaml
+    interval: 86400
+  PayPal:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/PayPal/PayPal.yaml
+    path: ./rules/PayPal.yaml
+    interval: 86400
+  Pinterest:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Pinterest/Pinterest.yaml
+    path: ./rules/Pinterest.yaml
+    interval: 86400
+  Reddit:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Reddit/Reddit.yaml
+    path: ./rules/Reddit.yaml
+    interval: 86400
+  Signal:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Signal/Signal.yaml
+    path: ./rules/Signal.yaml
+    interval: 86400
+  Slack:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Slack/Slack.yaml
+    path: ./rules/Slack.yaml
+    interval: 86400
+  Snapchat:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Snapchat/Snapchat.yaml
+    path: ./rules/Snapchat.yaml
+    interval: 86400
+  Speedtest:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Speedtest/Speedtest.yaml
+    path: ./rules/Speedtest.yaml
+    interval: 86400
+  TikTok:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/TikTok/TikTok.yaml
+    path: ./rules/TikTok.yaml
+    interval: 86400
+  Twitter:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Twitter/Twitter.yaml
+    path: ./rules/Twitter.yaml
+    interval: 86400
+  WhatsApp:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/WhatsApp/WhatsApp.yaml
+    path: ./rules/WhatsApp.yaml
+    interval: 86400
+  Wikipedia:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Wikipedia/Wikipedia.yaml
+    path: ./rules/Wikipedia.yaml
+    interval: 86400
+  Zoom:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/Zoom/Zoom.yaml
+    path: ./rules/Zoom.yaml
+    interval: 86400
+  eBay:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/Mihomo/eBay/eBay.yaml
+    path: ./rules/eBay.yaml
+    interval: 86400
+# rules:
+#   - RULE-SET,LAN,DIRECT
+#   - RULE-SET,Advertising,REJECT
+#   - RULE-SET,OpenAI,AI
+#   - RULE-SET,Anthropic,AI
+#   - RULE-SET,AI,AI
+#   - RULE-SET,Netflix,Streaming
+#   - RULE-SET,Disney,Streaming
+#   - RULE-SET,Max,Streaming
+#   - RULE-SET,Hulu,Streaming
+#   - RULE-SET,Bahamut,Streaming
+#   - RULE-SET,PrimeVideo,Streaming
+#   - RULE-SET,Spotify,Streaming
+#   - RULE-SET,Twitch,Streaming
+#   - RULE-SET,YouTube,Streaming
+#   - RULE-SET,AppleTV,Streaming
+#   - RULE-SET,Crunchyroll,Streaming
+#   - RULE-SET,Viki,Streaming
+#   - RULE-SET,BBC,Streaming
+#   - RULE-SET,Vimeo,Streaming
+#   - RULE-SET,SoundCloud,Streaming
+#   - RULE-SET,Dailymotion,Streaming
+#   - RULE-SET,ParamountPlus,Streaming
+#   - RULE-SET,Peacock,Streaming
+#   - RULE-SET,DAZN,Streaming
+#   - RULE-SET,AbemaTV,Streaming
+#   - RULE-SET,Viu,Streaming
+#   - RULE-SET,WeTV,Streaming
+#   - RULE-SET,BilibiliIntl,Streaming
+#   - RULE-SET,GlobalMedia,Proxy
+#   - RULE-SET,Telegram,Proxy
+#   - RULE-SET,Steam,Game
+#   - RULE-SET,Game,Game
+#   - RULE-SET,Apple,Apple
+#   - RULE-SET,Adobe,Proxy
+#   - RULE-SET,Amazon,Proxy
+#   - RULE-SET,Crypto,Proxy
+#   - RULE-SET,Discord,Proxy
+#   - RULE-SET,Dropbox,Proxy
+#   - RULE-SET,GitHub,Proxy
+#   - RULE-SET,Google,Proxy
+#   - RULE-SET,Kaspersky,Proxy
+#   - RULE-SET,Line,Proxy
+#   - RULE-SET,LinkedIn,Proxy
+#   - RULE-SET,Meta,Proxy
+#   - RULE-SET,Microsoft,Proxy
+#   - RULE-SET,Notion,Proxy
+#   - RULE-SET,Nvidia,Proxy
+#   - RULE-SET,PayPal,Proxy
+#   - RULE-SET,Pinterest,Proxy
+#   - RULE-SET,Reddit,Proxy
+#   - RULE-SET,Signal,Proxy
+#   - RULE-SET,Slack,Proxy
+#   - RULE-SET,Snapchat,Proxy
+#   - RULE-SET,Speedtest,Proxy
+#   - RULE-SET,TikTok,Proxy
+#   - RULE-SET,Twitter,Proxy
+#   - RULE-SET,WhatsApp,Proxy
+#   - RULE-SET,Wikipedia,Proxy
+#   - RULE-SET,Zoom,Proxy
+#   - RULE-SET,eBay,Proxy
+#   - GEOIP,CN,DIRECT  # mainland fallback (no mainland categories collected)
+#   - MATCH,Proxy

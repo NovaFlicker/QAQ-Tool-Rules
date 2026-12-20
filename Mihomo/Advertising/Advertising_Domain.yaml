@@ -1,0 +1,30 @@
+# NAME: Advertising
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 25
+payload:
+  - '.3lift.com'
+  - '.adform.net'
+  - '.adnxs.com'
+  - '.adsafeprotected.com'
+  - '.adsrvr.org'
+  - '.amazon-adsystem.com'
+  - '.bidswitch.net'
+  - '.casalemedia.com'
+  - '.cloudflareinsights.com'
+  - '.criteo.com'
+  - '.doubleclick.net'
+  - '.fbthirdpartypixel.com'
+  - '.google-analytics.com'
+  - '.googleadservices.com'
+  - '.googlesyndication.com'
+  - '.googletagmanager.com'
+  - '.moatads.com'
+  - '.openx.net'
+  - '.outbrain.com'
+  - '.pubmatic.com'
+  - '.quantserve.com'
+  - '.rubiconproject.com'
+  - '.scorecardresearch.com'
+  - '.smartadserver.com'
+  - '.taboola.com'

@@ -1,0 +1,16 @@
+# NAME: WhatsApp
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 11
+payload:
+  - '.wa.me'
+  - '.whatsapp-plus.info'
+  - '.whatsapp-plus.me'
+  - '.whatsapp-plus.net'
+  - '.whatsapp.cc'
+  - '.whatsapp.com'
+  - '.whatsapp.info'
+  - '.whatsapp.net'
+  - '.whatsapp.org'
+  - '.whatsapp.tv'
+  - '.whatsappbrand.com'

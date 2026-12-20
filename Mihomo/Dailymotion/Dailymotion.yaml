@@ -1,0 +1,8 @@
+# NAME: Dailymotion
+# CLIENT: Mihomo
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+payload:
+  - DOMAIN-SUFFIX,dailymotion.com
+  - DOMAIN-SUFFIX,dm-event.net
+  - DOMAIN-SUFFIX,dmcdn.net

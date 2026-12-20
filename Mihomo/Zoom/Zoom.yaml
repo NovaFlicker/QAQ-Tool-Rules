@@ -1,0 +1,7 @@
+# NAME: Zoom
+# CLIENT: Mihomo
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 2
+payload:
+  - DOMAIN-SUFFIX,zoom.com
+  - DOMAIN-SUFFIX,zoom.us

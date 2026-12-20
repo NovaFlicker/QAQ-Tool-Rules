@@ -1,0 +1,7 @@
+# NAME: Dailymotion
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+host-suffix,dailymotion.com,Dailymotion
+host-suffix,dm-event.net,Dailymotion
+host-suffix,dmcdn.net,Dailymotion

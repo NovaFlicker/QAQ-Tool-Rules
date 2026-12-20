@@ -1,0 +1,18 @@
+# 原始日志与审核候选只留在本地，绝不进仓库（访问记录）
+*.log
+unknown-domains.md
+candidates.json
+review.csv
+review-upstream.csv
+data/seed.json.bak*
+# seed 只在 generator 分支，main 不放
+data/seed.json
+# 个人私有数据永不进 Git（与公开 seed 分开，本地合并）
+*.local.txt
+*.local.json
+data/seed.local.json
+data/sensitive.local.txt
+rejected.local.txt
+.cache/
+local/
+__pycache__/

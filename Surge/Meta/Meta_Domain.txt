@@ -1,0 +1,12 @@
+# NAME: Meta
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+.cdninstagram.com
+.facebook.com
+.fbcdn.net
+.instagram.com
+.messenger.com
+.meta.com
+.oculus.com
+.threads.net

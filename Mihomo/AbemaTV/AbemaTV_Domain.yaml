@@ -1,0 +1,26 @@
+# NAME: AbemaTV
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 21
+payload:
+  - 'abematv.akamaized.net'
+  - 'ds-linear-abematv.akamaized.net'
+  - 'ds-vod-abematv.akamaized.net'
+  - 'linear-abematv.akamaized.net'
+  - 'vod-abematv.akamaized.net'
+  - '.abema-tv.com'
+  - '.abema.io'
+  - '.abema.tv'
+  - '.abematv.co.jp'
+  - '.adx.promo'
+  - '.ameba.jp'
+  - '.amebame.com'
+  - '.amebaownd.com'
+  - '.amebaowndme.com'
+  - '.ameblo.jp'
+  - '.bucketeer.jp'
+  - '.dokusho-ojikan.jp'
+  - '.hayabusa.dev'
+  - '.hayabusa.io'
+  - '.hayabusa.media'
+  - '.winticket.jp'

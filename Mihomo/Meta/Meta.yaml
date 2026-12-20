@@ -1,0 +1,13 @@
+# NAME: Meta
+# CLIENT: Mihomo
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+payload:
+  - DOMAIN-SUFFIX,cdninstagram.com
+  - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,fbcdn.net
+  - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,messenger.com
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,oculus.com
+  - DOMAIN-SUFFIX,threads.net

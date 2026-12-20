@@ -1,0 +1,12 @@
+# NAME: Snapchat
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+impala-media-production.s3.amazonaws.com
+.sc-cdn.net
+.sc-gw.com
+.sc-static.net
+.snap-dev.net
+.snap.com
+.snapchat.com
+.snapkit.co

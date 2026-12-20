@@ -1,0 +1,31 @@
+# NAME: Discord
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 27
+host,hammerandchisel.ssl.zendesk.com,Discord
+host-suffix,airhorn.solutions,Discord
+host-suffix,airhornbot.com,Discord
+host-suffix,bigbeans.solutions,Discord
+host-suffix,dis.gd,Discord
+host-suffix,discord-activities.com,Discord
+host-suffix,discord.co,Discord
+host-suffix,discord.com,Discord
+host-suffix,discord.design,Discord
+host-suffix,discord.dev,Discord
+host-suffix,discord.gg,Discord
+host-suffix,discord.gift,Discord
+host-suffix,discord.gifts,Discord
+host-suffix,discord.media,Discord
+host-suffix,discord.new,Discord
+host-suffix,discord.store,Discord
+host-suffix,discord.tools,Discord
+host-suffix,discordactivities.com,Discord
+host-suffix,discordapp.com,Discord
+host-suffix,discordapp.io,Discord
+host-suffix,discordapp.net,Discord
+host-suffix,discordcdn.com,Discord
+host-suffix,discordmerch.com,Discord
+host-suffix,discordpartygames.com,Discord
+host-suffix,discordsays.com,Discord
+host-suffix,discordstatus.com,Discord
+host-suffix,watchanimeattheoffice.com,Discord

@@ -1,0 +1,25 @@
+# NAME: AbemaTV
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 21
+host,abematv.akamaized.net,AbemaTV
+host,ds-linear-abematv.akamaized.net,AbemaTV
+host,ds-vod-abematv.akamaized.net,AbemaTV
+host,linear-abematv.akamaized.net,AbemaTV
+host,vod-abematv.akamaized.net,AbemaTV
+host-suffix,abema-tv.com,AbemaTV
+host-suffix,abema.io,AbemaTV
+host-suffix,abema.tv,AbemaTV
+host-suffix,abematv.co.jp,AbemaTV
+host-suffix,adx.promo,AbemaTV
+host-suffix,ameba.jp,AbemaTV
+host-suffix,amebame.com,AbemaTV
+host-suffix,amebaownd.com,AbemaTV
+host-suffix,amebaowndme.com,AbemaTV
+host-suffix,ameblo.jp,AbemaTV
+host-suffix,bucketeer.jp,AbemaTV
+host-suffix,dokusho-ojikan.jp,AbemaTV
+host-suffix,hayabusa.dev,AbemaTV
+host-suffix,hayabusa.io,AbemaTV
+host-suffix,hayabusa.media,AbemaTV
+host-suffix,winticket.jp,AbemaTV

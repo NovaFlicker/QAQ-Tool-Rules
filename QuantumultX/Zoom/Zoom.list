@@ -1,0 +1,6 @@
+# NAME: Zoom
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 2
+host-suffix,zoom.com,Zoom
+host-suffix,zoom.us,Zoom

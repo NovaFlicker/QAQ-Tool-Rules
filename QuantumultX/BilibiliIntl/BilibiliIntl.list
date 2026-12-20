@@ -1,0 +1,7 @@
+# NAME: BilibiliIntl
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+host,upos-hz-mirrorakam.akamaized.net,BilibiliIntl
+host-suffix,bilibili.tv,BilibiliIntl
+host-suffix,biliintl.com,BilibiliIntl

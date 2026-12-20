@@ -1,0 +1,12 @@
+# NAME: YouTube
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+.googlevideo.com
+.withyoutube.com
+.youtu.be
+.youtube-nocookie.com
+.youtube.com
+.youtubei.googleapis.com
+.youtubekids.com
+.ytimg.com

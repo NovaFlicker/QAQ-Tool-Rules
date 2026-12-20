@@ -1,0 +1,20 @@
+# NAME: Vimeo
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 16
+host-suffix,livestream.com,Vimeo
+host-suffix,vhx.tv,Vimeo
+host-suffix,vhxqa1.com,Vimeo
+host-suffix,vhxqa2.com,Vimeo
+host-suffix,vhxqa3.com,Vimeo
+host-suffix,vhxqa4.com,Vimeo
+host-suffix,vhxqa6.com,Vimeo
+host-suffix,vimeo-staging.com,Vimeo
+host-suffix,vimeo-staging2.com,Vimeo
+host-suffix,vimeo.com,Vimeo
+host-suffix,vimeo.fr,Vimeo
+host-suffix,vimeobusiness.com,Vimeo
+host-suffix,vimeocdn.com,Vimeo
+host-suffix,vimeogoods.com,Vimeo
+host-suffix,vimeoondemand.com,Vimeo
+host-suffix,vimeostatus.com,Vimeo

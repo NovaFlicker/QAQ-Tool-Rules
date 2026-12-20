@@ -1,0 +1,39 @@
+# NAME: Twitch
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 35
+host,d1g1f25tn8m2e6.cloudfront.net,Twitch
+host,d1m7jfoe9zdc1j.cloudfront.net,Twitch
+host,d1mhjrowxxagfy.cloudfront.net,Twitch
+host,d1ndex63qxojbr.cloudfront.net,Twitch
+host,d1oca24q5dwo6d.cloudfront.net,Twitch
+host,d1w2poirtb3as9.cloudfront.net,Twitch
+host,d1xhnb4ptk05mw.cloudfront.net,Twitch
+host,d1ymi26ma8va5x.cloudfront.net,Twitch
+host,d2aba1wr3818hz.cloudfront.net,Twitch
+host,d2dylwb3shzel1.cloudfront.net,Twitch
+host,d2e2de1etea730.cloudfront.net,Twitch
+host,d2nvs31859zcd8.cloudfront.net,Twitch
+host,d2um2qdswy1tb0.cloudfront.net,Twitch
+host,d2vjef5jvl6bfs.cloudfront.net,Twitch
+host,d2xmjdvx03ij56.cloudfront.net,Twitch
+host,d36nr0u3xmc4mm.cloudfront.net,Twitch
+host,d3aqoihi2n8ty8.cloudfront.net,Twitch
+host,d3c27h4odz752x.cloudfront.net,Twitch
+host,d3stzm2eumvgb4.cloudfront.net,Twitch
+host,d3vd9lfkzbru3h.cloudfront.net,Twitch
+host,d6d4ismr40iw.cloudfront.net,Twitch
+host,d6tizftlrpuof.cloudfront.net,Twitch
+host,ddacn6pr5v0tl.cloudfront.net,Twitch
+host,dgeft87wbj63p.cloudfront.net,Twitch
+host,dqrpb9wgowsf5.cloudfront.net,Twitch
+host,ds0h3roq6wcgc.cloudfront.net,Twitch
+host,dykkng5hnh52u.cloudfront.net,Twitch
+host-suffix,ext-twitch.tv,Twitch
+host-suffix,jtvnw.net,Twitch
+host-suffix,live-video.net,Twitch
+host-suffix,ttvnw.net,Twitch
+host-suffix,twitch.tv,Twitch
+host-suffix,twitchcdn.net,Twitch
+host-suffix,twitchcon.com,Twitch
+host-suffix,twitchsvc.net,Twitch

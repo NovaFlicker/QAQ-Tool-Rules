@@ -1,0 +1,27 @@
+# NAME: Netflix
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 23
+host-suffix,netflix.ca,Netflix
+host-suffix,netflix.com,Netflix
+host-suffix,netflix.com.edgesuite.net,Netflix
+host-suffix,netflix.net,Netflix
+host-suffix,netflixdnstest0.com,Netflix
+host-suffix,netflixdnstest1.com,Netflix
+host-suffix,netflixdnstest10.com,Netflix
+host-suffix,netflixdnstest2.com,Netflix
+host-suffix,netflixdnstest3.com,Netflix
+host-suffix,netflixdnstest4.com,Netflix
+host-suffix,netflixdnstest5.com,Netflix
+host-suffix,netflixdnstest6.com,Netflix
+host-suffix,netflixdnstest7.com,Netflix
+host-suffix,netflixdnstest8.com,Netflix
+host-suffix,netflixdnstest9.com,Netflix
+host-suffix,netflixinvestor.com,Netflix
+host-suffix,netflixtechblog.com,Netflix
+host-suffix,nflxext.com,Netflix
+host-suffix,nflximg.com,Netflix
+host-suffix,nflximg.net,Netflix
+host-suffix,nflxsearch.net,Netflix
+host-suffix,nflxso.net,Netflix
+host-suffix,nflxvideo.net,Netflix

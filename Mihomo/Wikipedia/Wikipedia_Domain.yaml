@@ -1,0 +1,23 @@
+# NAME: Wikipedia
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 18
+payload:
+  - '.mediawiki.org'
+  - '.toolforge.org'
+  - '.w.wiki'
+  - '.wikibooks.org'
+  - '.wikidata.org'
+  - '.wikimedia.org'
+  - '.wikimediacloud.org'
+  - '.wikimediafoundation.org'
+  - '.wikinews.org'
+  - '.wikipedia.org'
+  - '.wikiquote.org'
+  - '.wikisource.org'
+  - '.wikiversity.org'
+  - '.wikivoyage.org'
+  - '.wiktionary.org'
+  - '.wmcloud.org'
+  - '.wmflabs.org'
+  - '.wmfusercontent.org'

@@ -1,0 +1,40 @@
+# NAME: Kaspersky
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 36
+host-suffix,kaspersky-labs.com,Kaspersky
+host-suffix,kaspersky.be,Kaspersky
+host-suffix,kaspersky.ca,Kaspersky
+host-suffix,kaspersky.co.in,Kaspersky
+host-suffix,kaspersky.co.jp,Kaspersky
+host-suffix,kaspersky.co.kr,Kaspersky
+host-suffix,kaspersky.co.th,Kaspersky
+host-suffix,kaspersky.co.uk,Kaspersky
+host-suffix,kaspersky.co.za,Kaspersky
+host-suffix,kaspersky.com,Kaspersky
+host-suffix,kaspersky.com.au,Kaspersky
+host-suffix,kaspersky.com.br,Kaspersky
+host-suffix,kaspersky.com.hk,Kaspersky
+host-suffix,kaspersky.com.pl,Kaspersky
+host-suffix,kaspersky.com.tr,Kaspersky
+host-suffix,kaspersky.com.tw,Kaspersky
+host-suffix,kaspersky.com.vn,Kaspersky
+host-suffix,kaspersky.cz,Kaspersky
+host-suffix,kaspersky.de,Kaspersky
+host-suffix,kaspersky.dk,Kaspersky
+host-suffix,kaspersky.dz,Kaspersky
+host-suffix,kaspersky.es,Kaspersky
+host-suffix,kaspersky.fi,Kaspersky
+host-suffix,kaspersky.fr,Kaspersky
+host-suffix,kaspersky.gr,Kaspersky
+host-suffix,kaspersky.it,Kaspersky
+host-suffix,kaspersky.kz,Kaspersky
+host-suffix,kaspersky.ma,Kaspersky
+host-suffix,kaspersky.my,Kaspersky
+host-suffix,kaspersky.nl,Kaspersky
+host-suffix,kaspersky.pt,Kaspersky
+host-suffix,kaspersky.ro,Kaspersky
+host-suffix,kaspersky.rs,Kaspersky
+host-suffix,kaspersky.ru,Kaspersky
+host-suffix,kaspersky.se,Kaspersky
+host-suffix,ksord.com,Kaspersky

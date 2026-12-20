@@ -1,0 +1,24 @@
+# NAME: LAN
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 20
+host,falogin.cn,LAN
+host,melogin.cn,LAN
+host,orbilogin.com,LAN
+host,router.asus.com,LAN
+host,router.mi.com,LAN
+host,routerlogin.com,LAN
+host,routerlogin.net,LAN
+host,tendawifi.com,LAN
+host,tplinklogin.net,LAN
+host,tplinkwifi.net,LAN
+host-suffix,home.arpa,LAN
+host-suffix,lan,LAN
+host-suffix,local,LAN
+host-suffix,miwifi.com,LAN
+host-suffix,router.com,LAN
+ip-cidr,10.0.0.0/8,LAN,no-resolve
+ip-cidr,100.64.0.0/10,LAN,no-resolve
+ip-cidr,127.0.0.0/8,LAN,no-resolve
+ip-cidr,172.16.0.0/12,LAN,no-resolve
+ip-cidr,192.168.0.0/16,LAN,no-resolve

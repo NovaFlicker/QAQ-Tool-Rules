@@ -1,0 +1,9 @@
+# NAME: Bahamut
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 5
+host,gamer-cds.cdn.hinet.net,Bahamut
+host,gamer2-cds.cdn.hinet.net,Bahamut
+host-suffix,bahamut.akamaized.net,Bahamut
+host-suffix,bahamut.com.tw,Bahamut
+host-suffix,gamer.com.tw,Bahamut

@@ -1,0 +1,26 @@
+# NAME: OpenAI
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 22
+host,browser-intake-datadoghq.com,OpenAI
+host,openai.qualtrics.com,OpenAI
+host,openaiapi-site.azureedge.net,OpenAI
+host,openaicom.imgix.net,OpenAI
+host,production-openaicom-storage.azureedge.net,OpenAI
+host-suffix,chat.com,OpenAI
+host-suffix,chatgpt.com,OpenAI
+host-suffix,chatgpt.livekit.cloud,OpenAI
+host-suffix,chatgpt.site,OpenAI
+host-suffix,crixet.com,OpenAI
+host-suffix,host.livekit.cloud,OpenAI
+host-suffix,oaistatic.com,OpenAI
+host-suffix,oaistatsig.com,OpenAI
+host-suffix,oaiusercontent.com,OpenAI
+host-suffix,openai.com,OpenAI
+host-suffix,openai.com.cdn.cloudflare.net,OpenAI
+host-suffix,openai.org,OpenAI
+host-suffix,openaifoundation.org,OpenAI
+host-suffix,openaimerge.com,OpenAI
+host-suffix,searchgpt.com,OpenAI
+host-suffix,sora.com,OpenAI
+host-suffix,turn.livekit.cloud,OpenAI

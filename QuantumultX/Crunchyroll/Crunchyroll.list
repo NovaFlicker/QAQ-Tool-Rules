@@ -1,0 +1,7 @@
+# NAME: Crunchyroll
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+host-suffix,crunchyroll.com,Crunchyroll
+host-suffix,funimation.com,Crunchyroll
+host-suffix,vrv.co,Crunchyroll

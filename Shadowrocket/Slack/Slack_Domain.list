@@ -1,0 +1,15 @@
+# NAME: Slack
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 11
+.slack-core.com
+.slack-edge.com
+.slack-files.com
+.slack-imgs.com
+.slack-msgs.com
+.slack-redir.net
+.slack.com
+.slackb.com
+.slackcertified.com
+.slackdemo.com
+.slackhq.com

@@ -1,0 +1,15 @@
+# NAME: Amazon
+# CLIENT: Loon
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 11
+DOMAIN-SUFFIX,a.co
+DOMAIN-SUFFIX,amazon.ca
+DOMAIN-SUFFIX,amazon.co.jp
+DOMAIN-SUFFIX,amazon.co.uk
+DOMAIN-SUFFIX,amazon.com
+DOMAIN-SUFFIX,amazon.com.au
+DOMAIN-SUFFIX,amazon.de
+DOMAIN-SUFFIX,amazon.in
+DOMAIN-SUFFIX,amazon.sg
+DOMAIN-SUFFIX,images-amazon.com
+DOMAIN-SUFFIX,media-amazon.com

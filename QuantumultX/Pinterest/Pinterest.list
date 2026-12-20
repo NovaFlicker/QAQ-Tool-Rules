@@ -1,0 +1,56 @@
+# NAME: Pinterest
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 52
+host-suffix,pin.it,Pinterest
+host-suffix,pinimg.com,Pinterest
+host-suffix,pinimg.com.cdn.cloudflare.net,Pinterest
+host-suffix,pinterest.at,Pinterest
+host-suffix,pinterest.be,Pinterest
+host-suffix,pinterest.ca,Pinterest
+host-suffix,pinterest.ch,Pinterest
+host-suffix,pinterest.cl,Pinterest
+host-suffix,pinterest.co,Pinterest
+host-suffix,pinterest.co.at,Pinterest
+host-suffix,pinterest.co.in,Pinterest
+host-suffix,pinterest.co.kr,Pinterest
+host-suffix,pinterest.co.nz,Pinterest
+host-suffix,pinterest.co.uk,Pinterest
+host-suffix,pinterest.com,Pinterest
+host-suffix,pinterest.com.au,Pinterest
+host-suffix,pinterest.com.bo,Pinterest
+host-suffix,pinterest.com.ec,Pinterest
+host-suffix,pinterest.com.mx,Pinterest
+host-suffix,pinterest.com.pe,Pinterest
+host-suffix,pinterest.com.py,Pinterest
+host-suffix,pinterest.com.uy,Pinterest
+host-suffix,pinterest.com.vn,Pinterest
+host-suffix,pinterest.de,Pinterest
+host-suffix,pinterest.dk,Pinterest
+host-suffix,pinterest.ec,Pinterest
+host-suffix,pinterest.engineering,Pinterest
+host-suffix,pinterest.es,Pinterest
+host-suffix,pinterest.fr,Pinterest
+host-suffix,pinterest.hu,Pinterest
+host-suffix,pinterest.id,Pinterest
+host-suffix,pinterest.ie,Pinterest
+host-suffix,pinterest.in,Pinterest
+host-suffix,pinterest.info,Pinterest
+host-suffix,pinterest.it,Pinterest
+host-suffix,pinterest.jp,Pinterest
+host-suffix,pinterest.kr,Pinterest
+host-suffix,pinterest.map.fastly.net,Pinterest
+host-suffix,pinterest.mx,Pinterest
+host-suffix,pinterest.net,Pinterest
+host-suffix,pinterest.nl,Pinterest
+host-suffix,pinterest.nz,Pinterest
+host-suffix,pinterest.pe,Pinterest
+host-suffix,pinterest.ph,Pinterest
+host-suffix,pinterest.pt,Pinterest
+host-suffix,pinterest.ru,Pinterest
+host-suffix,pinterest.se,Pinterest
+host-suffix,pinterest.th,Pinterest
+host-suffix,pinterest.tw,Pinterest
+host-suffix,pinterest.uk,Pinterest
+host-suffix,pinterest.vn,Pinterest
+host-suffix,pinterestmail.com,Pinterest

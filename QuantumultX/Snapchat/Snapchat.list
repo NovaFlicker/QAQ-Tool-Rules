@@ -1,0 +1,12 @@
+# NAME: Snapchat
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+host,impala-media-production.s3.amazonaws.com,Snapchat
+host-suffix,sc-cdn.net,Snapchat
+host-suffix,sc-gw.com,Snapchat
+host-suffix,sc-static.net,Snapchat
+host-suffix,snap-dev.net,Snapchat
+host-suffix,snap.com,Snapchat
+host-suffix,snapchat.com,Snapchat
+host-suffix,snapkit.co,Snapchat

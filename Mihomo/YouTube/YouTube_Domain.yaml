@@ -1,0 +1,13 @@
+# NAME: YouTube
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 8
+payload:
+  - '.googlevideo.com'
+  - '.withyoutube.com'
+  - '.youtu.be'
+  - '.youtube-nocookie.com'
+  - '.youtube.com'
+  - '.youtubei.googleapis.com'
+  - '.youtubekids.com'
+  - '.ytimg.com'

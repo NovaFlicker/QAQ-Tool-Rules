@@ -1,0 +1,15 @@
+# NAME: WhatsApp
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 11
+host-suffix,wa.me,WhatsApp
+host-suffix,whatsapp-plus.info,WhatsApp
+host-suffix,whatsapp-plus.me,WhatsApp
+host-suffix,whatsapp-plus.net,WhatsApp
+host-suffix,whatsapp.cc,WhatsApp
+host-suffix,whatsapp.com,WhatsApp
+host-suffix,whatsapp.info,WhatsApp
+host-suffix,whatsapp.net,WhatsApp
+host-suffix,whatsapp.org,WhatsApp
+host-suffix,whatsapp.tv,WhatsApp
+host-suffix,whatsappbrand.com,WhatsApp

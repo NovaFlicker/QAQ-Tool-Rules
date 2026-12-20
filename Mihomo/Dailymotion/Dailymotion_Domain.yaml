@@ -1,0 +1,8 @@
+# NAME: Dailymotion
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+payload:
+  - '.dailymotion.com'
+  - '.dm-event.net'
+  - '.dmcdn.net'

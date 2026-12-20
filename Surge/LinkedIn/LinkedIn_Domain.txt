@@ -1,0 +1,13 @@
+# NAME: LinkedIn
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 9
+e122475.dscg.akamaiedge.net
+linkedin.sc.omtrdc.net
+.bizographics.com
+.l-0005.dc-msedge.net
+.l-0005.l-msedge.net
+.licdn.com
+.linkedin.at
+.linkedin.com
+.lnkd.in

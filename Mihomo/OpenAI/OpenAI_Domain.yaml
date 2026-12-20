@@ -1,0 +1,27 @@
+# NAME: OpenAI
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 22
+payload:
+  - 'browser-intake-datadoghq.com'
+  - 'openai.qualtrics.com'
+  - 'openaiapi-site.azureedge.net'
+  - 'openaicom.imgix.net'
+  - 'production-openaicom-storage.azureedge.net'
+  - '.chat.com'
+  - '.chatgpt.com'
+  - '.chatgpt.livekit.cloud'
+  - '.chatgpt.site'
+  - '.crixet.com'
+  - '.host.livekit.cloud'
+  - '.oaistatic.com'
+  - '.oaistatsig.com'
+  - '.oaiusercontent.com'
+  - '.openai.com'
+  - '.openai.com.cdn.cloudflare.net'
+  - '.openai.org'
+  - '.openaifoundation.org'
+  - '.openaimerge.com'
+  - '.searchgpt.com'
+  - '.sora.com'
+  - '.turn.livekit.cloud'

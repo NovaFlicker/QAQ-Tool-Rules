@@ -1,0 +1,39 @@
+# NAME: GitHub
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 35
+host,github-api.arkoselabs.com,GitHub
+host,github-cloud.s3.amazonaws.com,GitHub
+host,github-production-release-asset-2e65be.s3.amazonaws.com,GitHub
+host,github-production-repository-file-5c1aeb.s3.amazonaws.com,GitHub
+host,github-production-repository-image-32fea6.s3.amazonaws.com,GitHub
+host,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,GitHub
+host,github-production-user-asset-6210df.s3.amazonaws.com,GitHub
+host-suffix,atom.io,GitHub
+host-suffix,dependabot.com,GitHub
+host-suffix,gh.io,GitHub
+host-suffix,ghcr.io,GitHub
+host-suffix,ghe.com,GitHub
+host-suffix,git.io,GitHub
+host-suffix,github.ai,GitHub
+host-suffix,github.blog,GitHub
+host-suffix,github.career,GitHub
+host-suffix,github.com,GitHub
+host-suffix,github.community,GitHub
+host-suffix,github.dev,GitHub
+host-suffix,github.io,GitHub
+host-suffix,githubapp.com,GitHub
+host-suffix,githubassets.com,GitHub
+host-suffix,githubhackathon.com,GitHub
+host-suffix,githubnext.com,GitHub
+host-suffix,githubpreview.dev,GitHub
+host-suffix,githubstatus.com,GitHub
+host-suffix,githubsupport.com,GitHub
+host-suffix,githubuniverse.com,GitHub
+host-suffix,githubusercontent.com,GitHub
+host-suffix,myoctocat.com,GitHub
+host-suffix,npm.community,GitHub
+host-suffix,octocaptcha.com,GitHub
+host-suffix,opensource.guide,GitHub
+host-suffix,repo.new,GitHub
+host-suffix,thegithubshop.com,GitHub

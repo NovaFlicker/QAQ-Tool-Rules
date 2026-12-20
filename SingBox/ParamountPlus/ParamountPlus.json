@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cbs.com",
+        "cbsi.com",
+        "cbsinteractive.com",
+        "paramount.com",
+        "paramountplus.com"
+      ]
+    }
+  ]
+}

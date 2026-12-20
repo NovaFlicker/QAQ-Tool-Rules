@@ -1,0 +1,9 @@
+# NAME: Crypto
+# CLIENT: Surge
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 5
+.binance.com
+.bybit.com
+.coinbase.com
+.kraken.com
+.okx.com

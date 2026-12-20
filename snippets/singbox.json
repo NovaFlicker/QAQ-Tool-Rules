@@ -1,0 +1,802 @@
+{
+  "route": {
+    "rule_set": [
+      {
+        "type": "remote",
+        "tag": "LAN",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/LAN/LAN.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Advertising",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Advertising/Advertising.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "OpenAI",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/OpenAI/OpenAI.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Anthropic",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Anthropic/Anthropic.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "AI",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/AI/AI.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Netflix",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Netflix/Netflix.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Disney",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Disney/Disney.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Max",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Max/Max.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Hulu",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Hulu/Hulu.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Bahamut",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Bahamut/Bahamut.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "PrimeVideo",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/PrimeVideo/PrimeVideo.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Spotify",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Spotify/Spotify.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Twitch",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Twitch/Twitch.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "YouTube",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/YouTube/YouTube.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "AppleTV",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/AppleTV/AppleTV.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Crunchyroll",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Crunchyroll/Crunchyroll.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Viki",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Viki/Viki.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "BBC",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/BBC/BBC.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Vimeo",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Vimeo/Vimeo.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "SoundCloud",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/SoundCloud/SoundCloud.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Dailymotion",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Dailymotion/Dailymotion.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "ParamountPlus",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/ParamountPlus/ParamountPlus.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Peacock",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Peacock/Peacock.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "DAZN",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/DAZN/DAZN.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "AbemaTV",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/AbemaTV/AbemaTV.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Viu",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Viu/Viu.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "WeTV",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/WeTV/WeTV.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "BilibiliIntl",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/BilibiliIntl/BilibiliIntl.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "GlobalMedia",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/GlobalMedia/GlobalMedia.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Telegram",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Telegram/Telegram.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Steam",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Steam/Steam.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Game",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Game/Game.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Apple",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Apple/Apple.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Adobe",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Adobe/Adobe.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Amazon",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Amazon/Amazon.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Crypto",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Crypto/Crypto.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Discord",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Discord/Discord.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Dropbox",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Dropbox/Dropbox.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "GitHub",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/GitHub/GitHub.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Google",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Google/Google.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Kaspersky",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Kaspersky/Kaspersky.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Line",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Line/Line.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "LinkedIn",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/LinkedIn/LinkedIn.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Meta",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Meta/Meta.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Microsoft",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Microsoft/Microsoft.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Notion",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Notion/Notion.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Nvidia",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Nvidia/Nvidia.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "PayPal",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/PayPal/PayPal.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Pinterest",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Pinterest/Pinterest.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Reddit",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Reddit/Reddit.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Signal",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Signal/Signal.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Slack",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Slack/Slack.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Snapchat",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Snapchat/Snapchat.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Speedtest",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Speedtest/Speedtest.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "TikTok",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/TikTok/TikTok.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Twitter",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Twitter/Twitter.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "WhatsApp",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/WhatsApp/WhatsApp.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Wikipedia",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Wikipedia/Wikipedia.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "Zoom",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/Zoom/Zoom.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "eBay",
+        "format": "source",
+        "url": "https://raw.githubusercontent.com/NovaFlicker/QAQ-Tool-Rules/main/SingBox/eBay/eBay.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "tag": "geoip-cn",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-cn.srs",
+        "update_interval": "1d"
+      }
+    ],
+    "rules": [
+      {
+        "rule_set": [
+          "LAN"
+        ],
+        "outbound": "DIRECT"
+      },
+      {
+        "rule_set": [
+          "Advertising"
+        ],
+        "outbound": "REJECT"
+      },
+      {
+        "rule_set": [
+          "OpenAI"
+        ],
+        "outbound": "AI"
+      },
+      {
+        "rule_set": [
+          "Anthropic"
+        ],
+        "outbound": "AI"
+      },
+      {
+        "rule_set": [
+          "AI"
+        ],
+        "outbound": "AI"
+      },
+      {
+        "rule_set": [
+          "Netflix"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Disney"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Max"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Hulu"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Bahamut"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "PrimeVideo"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Spotify"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Twitch"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "YouTube"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "AppleTV"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Crunchyroll"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Viki"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "BBC"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Vimeo"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "SoundCloud"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Dailymotion"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "ParamountPlus"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Peacock"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "DAZN"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "AbemaTV"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "Viu"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "WeTV"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "BilibiliIntl"
+        ],
+        "outbound": "Streaming"
+      },
+      {
+        "rule_set": [
+          "GlobalMedia"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Telegram"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Steam"
+        ],
+        "outbound": "Game"
+      },
+      {
+        "rule_set": [
+          "Game"
+        ],
+        "outbound": "Game"
+      },
+      {
+        "rule_set": [
+          "Apple"
+        ],
+        "outbound": "Apple"
+      },
+      {
+        "rule_set": [
+          "Adobe"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Amazon"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Crypto"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Discord"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Dropbox"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "GitHub"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Google"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Kaspersky"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Line"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "LinkedIn"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Meta"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Microsoft"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Notion"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Nvidia"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "PayPal"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Pinterest"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Reddit"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Signal"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Slack"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Snapchat"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Speedtest"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "TikTok"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Twitter"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "WhatsApp"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Wikipedia"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "Zoom"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "eBay"
+        ],
+        "outbound": "Proxy"
+      },
+      {
+        "rule_set": [
+          "geoip-cn"
+        ],
+        "outbound": "DIRECT"
+      }
+    ],
+    "final": "Proxy"
+  }
+}

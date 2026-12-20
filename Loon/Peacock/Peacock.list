@@ -1,0 +1,7 @@
+# NAME: Peacock
+# CLIENT: Loon
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 3
+DOMAIN-SUFFIX,nbc.com
+DOMAIN-SUFFIX,peacock.com
+DOMAIN-SUFFIX,peacocktv.com

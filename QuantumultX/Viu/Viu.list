@@ -1,0 +1,10 @@
+# NAME: Viu
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 6
+host,api.viu.now.com,Viu
+host,d1k2us671qcoau.cloudfront.net,Viu
+host,d2anahhhmp1ffz.cloudfront.net,Viu
+host,dfp6rglgjqszk.cloudfront.net,Viu
+host-suffix,viu.com,Viu
+host-suffix,viu.tv,Viu

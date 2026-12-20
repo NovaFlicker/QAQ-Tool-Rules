@@ -1,0 +1,24 @@
+# NAME: Anthropic
+# CLIENT: QuantumultX
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 20
+host,http-intake.logs.us5.datadoghq.com,Anthropic
+host,servd-anthropic-website.b-cdn.net,Anthropic
+host-suffix,ant.dev,Anthropic
+host-suffix,anthropic.com,Anthropic
+host-suffix,anthropic.team,Anthropic
+host-suffix,antspace.dev,Anthropic
+host-suffix,chatbotclaude.com,Anthropic
+host-suffix,clau.de,Anthropic
+host-suffix,claude.ai,Anthropic
+host-suffix,claude.app,Anthropic
+host-suffix,claude.com,Anthropic
+host-suffix,claude.dev,Anthropic
+host-suffix,claude.new,Anthropic
+host-suffix,claude.site,Anthropic
+host-suffix,claudeacademy.com,Anthropic
+host-suffix,claudemcpclient.com,Anthropic
+host-suffix,claudemcpcontent.com,Anthropic
+host-suffix,claudepages.dev,Anthropic
+host-suffix,claudestudio.com,Anthropic
+host-suffix,claudeusercontent.com,Anthropic

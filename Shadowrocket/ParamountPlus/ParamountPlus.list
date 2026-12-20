@@ -1,0 +1,9 @@
+# NAME: ParamountPlus
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 5
+DOMAIN-SUFFIX,cbs.com
+DOMAIN-SUFFIX,cbsi.com
+DOMAIN-SUFFIX,cbsinteractive.com
+DOMAIN-SUFFIX,paramount.com
+DOMAIN-SUFFIX,paramountplus.com

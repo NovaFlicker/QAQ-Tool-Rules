@@ -1,0 +1,6 @@
+# NAME: Viki
+# CLIENT: Mihomo
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 1
+payload:
+  - DOMAIN-SUFFIX,viki.com

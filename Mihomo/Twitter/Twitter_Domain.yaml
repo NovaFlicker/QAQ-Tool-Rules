@@ -1,0 +1,29 @@
+# NAME: Twitter
+# CLIENT: Mihomo domain
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 24
+payload:
+  - '.ads-twitter.com'
+  - '.cms-twdigitalassets.com'
+  - '.periscope.tv'
+  - '.pscp.tv'
+  - '.t.co'
+  - '.tellapart.com'
+  - '.tweetdeck.com'
+  - '.twimg.com'
+  - '.twitpic.com'
+  - '.twitter.biz'
+  - '.twitter.com'
+  - '.twitter.jp'
+  - '.twitter.map.fastly.net'
+  - '.twittercommunity.com'
+  - '.twitterflightschool.com'
+  - '.twitterinc.com'
+  - '.twitteroauth.com'
+  - '.twitterstat.us'
+  - '.twtrdns.net'
+  - '.twttr.com'
+  - '.twttr.net'
+  - '.twvid.com'
+  - '.vine.co'
+  - '.x.com'

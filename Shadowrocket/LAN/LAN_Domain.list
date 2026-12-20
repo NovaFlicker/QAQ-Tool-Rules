@@ -1,0 +1,19 @@
+# NAME: LAN
+# CLIENT: Shadowrocket
+# GENERATED: rule-generator-mvp (canonical source, do not edit)
+# TOTAL: 15
+falogin.cn
+melogin.cn
+orbilogin.com
+router.asus.com
+router.mi.com
+routerlogin.com
+routerlogin.net
+tendawifi.com
+tplinklogin.net
+tplinkwifi.net
+.home.arpa
+.lan
+.local
+.miwifi.com
+.router.com
