@@ -1,0 +1,25 @@
+# 生成产物提交到 main 分支，本分支不提交产物
+dist-example/
+dist/
+__pycache__/
+
+# 原始日志与待确认报告只留在本地，绝不进仓库（里面是你的访问记录）
+*.log
+unknown-domains.md
+candidates.json
+review.csv
+data/seed.json.bak*
+
+# 本地隐私通道：原始日志、候选、个人 seed、敏感/拒绝清单永不进 Git
+*.local.txt
+*.local.json
+data/seed.local.json
+data/sensitive.local.txt
+rejected.local.txt
+review-upstream.csv
+.cache/
+local/
+dist-local/
+
+# 真实 seed 在本分支，经维护者审核后上传；rules.json 为旧格式，不提交
+data/rules.json

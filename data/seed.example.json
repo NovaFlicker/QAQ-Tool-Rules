@@ -1,0 +1,45 @@
+{
+  "ExampleDirect": {
+    "route": "DIRECT",
+    "suffix": [
+      "direct.example.com"
+    ],
+    "ip": [
+      "198.51.100.0/24"
+    ]
+  },
+  "ExampleProxy": {
+    "domain": [
+      "exact.example.org"
+    ],
+    "full": [
+      {
+        "note": "shared-CDN tenant: exact host only, never a suffix",
+        "source": "example",
+        "value": "tenant.azureedge.net"
+      }
+    ],
+    "ip": [
+      "192.0.2.0/24",
+      "2001:db8::/32"
+    ],
+    "keyword": [
+      "example-keyword"
+    ],
+    "route": "Proxy",
+    "suffix": [
+      "example.com",
+      "example.net"
+    ]
+  },
+  "_comment": "SYNTHETIC EXAMPLE ONLY. _comment is a maintainer note: the generator skips underscore keys except _aggregates (aggregate subscription definitions); it produces no rules.",
+  "_aggregates": {
+    "ExampleAll": {
+      "route": "Proxy",
+      "include": [
+        "ExampleDirect",
+        "ExampleProxy"
+      ]
+    }
+  }
+}

@@ -1,0 +1,3661 @@
+{
+  "AI": {
+    "domain": [
+      "aistudio.google.com",
+      "copilot.microsoft.com",
+      "gemini.google.com"
+    ],
+    "route": "AI",
+    "suffix": [
+      "aihero.dev",
+      "character.ai",
+      "elevenlabs.io",
+      "githubcopilot.com",
+      "grok.com",
+      "huggingface.co",
+      "jina.ai",
+      {
+        "value": "meta.ai",
+        "source": "log-extract",
+        "note": "Meta AI; Master 最近一周代理日志提取（121 次），已审核"
+      },
+      "metaaivm.com",
+      "midjourney.com",
+      "models.dev",
+      "muse.ai",
+      "musi.ai",
+      "nousresearch.com",
+      "ollama.ai",
+      "ollama.com",
+      "openrouter.ai",
+      "perplexity.ai",
+      "poe.com",
+      "runwayml.com",
+      "x.ai"
+    ]
+  },
+  "Advertising": {
+    "route": "REJECT",
+    "suffix": [
+      "3lift.com",
+      "adform.net",
+      "adnxs.com",
+      "adsafeprotected.com",
+      "adsrvr.org",
+      "amazon-adsystem.com",
+      "bidswitch.net",
+      "casalemedia.com",
+      "cloudflareinsights.com",
+      "criteo.com",
+      "doubleclick.net",
+      "fbthirdpartypixel.com",
+      "google-analytics.com",
+      "googleadservices.com",
+      "googlesyndication.com",
+      "googletagmanager.com",
+      "moatads.com",
+      "openx.net",
+      "outbrain.com",
+      "pubmatic.com",
+      "quantserve.com",
+      "rubiconproject.com",
+      "scorecardresearch.com",
+      "smartadserver.com",
+      "taboola.com"
+    ]
+  },
+  "Anthropic": {
+    "route": "AI",
+    "suffix": [
+      {
+        "value": "ant.dev",
+        "source": "dlc:anthropic"
+      },
+      "anthropic.com",
+      {
+        "value": "anthropic.team",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "antspace.dev",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "chatbotclaude.com",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "clau.de",
+        "source": "dlc:anthropic"
+      },
+      "claude.ai",
+      {
+        "value": "claude.app",
+        "source": "dlc:anthropic"
+      },
+      "claude.com",
+      {
+        "value": "claude.dev",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "claude.new",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "claude.site",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "claudeacademy.com",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "claudemcpclient.com",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "claudemcpcontent.com",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "claudepages.dev",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "claudestudio.com",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "claudeusercontent.com",
+        "source": "dlc:anthropic"
+      }
+    ],
+    "full": [
+      {
+        "value": "http-intake.logs.us5.datadoghq.com",
+        "source": "dlc:anthropic"
+      },
+      {
+        "value": "servd-anthropic-website.b-cdn.net",
+        "source": "dlc:anthropic"
+      }
+    ]
+  },
+  "Apple": {
+    "route": "Apple",
+    "suffix": [
+      "aaplimg.com",
+      "apple-cloudkit.com",
+      "apple-dns.net",
+      "apple.com",
+      "appstore.com",
+      "cdn-apple.com",
+      "icloud-content.com",
+      "icloud.com",
+      "itunes.com",
+      "mzstatic.com"
+    ]
+  },
+  "Bahamut": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "bahamut.akamaized.net",
+        "source": "dlc:bahamut"
+      },
+      "bahamut.com.tw",
+      "gamer.com.tw"
+    ],
+    "full": [
+      {
+        "value": "gamer-cds.cdn.hinet.net",
+        "source": "dlc:bahamut"
+      },
+      {
+        "value": "gamer2-cds.cdn.hinet.net",
+        "source": "dlc:bahamut"
+      }
+    ]
+  },
+  "Crypto": {
+    "route": "Proxy",
+    "suffix": [
+      "binance.com",
+      "bybit.com",
+      "coinbase.com",
+      "kraken.com",
+      "okx.com"
+    ]
+  },
+  "Discord": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "airhorn.solutions",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "airhornbot.com",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "bigbeans.solutions",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "dis.gd",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "discord-activities.com",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "discord.co",
+        "source": "dlc:discord"
+      },
+      "discord.com",
+      {
+        "value": "discord.design",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "discord.dev",
+        "source": "dlc:discord"
+      },
+      "discord.gg",
+      {
+        "value": "discord.gift",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "discord.gifts",
+        "source": "dlc:discord"
+      },
+      "discord.media",
+      {
+        "value": "discord.new",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "discord.store",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "discord.tools",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "discordactivities.com",
+        "source": "dlc:discord"
+      },
+      "discordapp.com",
+      {
+        "value": "discordapp.io",
+        "source": "dlc:discord"
+      },
+      "discordapp.net",
+      "discordcdn.com",
+      {
+        "value": "discordmerch.com",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "discordpartygames.com",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "discordsays.com",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "discordstatus.com",
+        "source": "dlc:discord"
+      },
+      {
+        "value": "watchanimeattheoffice.com",
+        "source": "dlc:discord"
+      }
+    ],
+    "full": [
+      {
+        "value": "hammerandchisel.ssl.zendesk.com",
+        "source": "dlc:discord"
+      }
+    ]
+  },
+  "Disney": {
+    "route": "Streaming",
+    "suffix": [
+      "bamgrid.com",
+      "disney-plus.net",
+      "disney.com",
+      "disneyplus.com",
+      "dssott.com"
+    ]
+  },
+  "Game": {
+    "route": "Game",
+    "suffix": [
+      "battle.net",
+      "blizzard.com",
+      "ea.com",
+      "epicgames.com",
+      "hoyolab.com",
+      "hoyoverse.com",
+      "leagueoflegends.com",
+      "minecraft.net",
+      "mojang.com",
+      "nintendo.com",
+      "nintendo.net",
+      "playstation.com",
+      "playstation.net",
+      "riotgames.com",
+      "roblox.com",
+      "supercell.com",
+      "ubisoft.com",
+      "xbox.com",
+      "xboxlive.com"
+    ]
+  },
+  "GitHub": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "atom.io",
+        "source": "dlc:github"
+      },
+      {
+        "value": "dependabot.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "gh.io",
+        "source": "dlc:github"
+      },
+      {
+        "value": "ghcr.io",
+        "source": "dlc:github"
+      },
+      {
+        "value": "ghe.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "git.io",
+        "source": "dlc:github"
+      },
+      {
+        "value": "github.ai",
+        "source": "dlc:github"
+      },
+      "github.blog",
+      {
+        "value": "github.career",
+        "source": "dlc:github"
+      },
+      "github.com",
+      {
+        "value": "github.community",
+        "source": "dlc:github"
+      },
+      "github.dev",
+      "github.io",
+      {
+        "value": "githubapp.com",
+        "source": "dlc:github"
+      },
+      "githubassets.com",
+      {
+        "value": "githubhackathon.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "githubnext.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "githubpreview.dev",
+        "source": "dlc:github"
+      },
+      {
+        "value": "githubstatus.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "githubsupport.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "githubuniverse.com",
+        "source": "dlc:github"
+      },
+      "githubusercontent.com",
+      {
+        "value": "myoctocat.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "npm.community",
+        "source": "dlc:github"
+      },
+      {
+        "value": "octocaptcha.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "opensource.guide",
+        "source": "dlc:github"
+      },
+      {
+        "value": "repo.new",
+        "source": "dlc:github"
+      },
+      {
+        "value": "thegithubshop.com",
+        "source": "dlc:github"
+      }
+    ],
+    "full": [
+      {
+        "value": "github-api.arkoselabs.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "github-cloud.s3.amazonaws.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "github-production-release-asset-2e65be.s3.amazonaws.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "github-production-repository-file-5c1aeb.s3.amazonaws.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "github-production-repository-image-32fea6.s3.amazonaws.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "github-production-upload-manifest-file-7fdce7.s3.amazonaws.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "github-production-user-asset-6210df.s3.amazonaws.com",
+        "source": "dlc:github"
+      }
+    ]
+  },
+  "GlobalMedia": {
+    "route": "Proxy",
+    "suffix": [
+      "bgm.tv",
+      "bloomberg.com",
+      "cnn.com",
+      "ddys.app",
+      "ddys.io",
+      "ddys.lat",
+      "emby.moe",
+      "ft.com",
+      "jianpian.tv",
+      "jianpian25.com",
+      "media-imdb.com",
+      "ncat22.com",
+      "ncat3.com",
+      "nytimes.com",
+      "reuters.com",
+      "strem.io",
+      "theguardian.com",
+      "tmdb.org",
+      "wsj.com"
+    ]
+  },
+  "Google": {
+    "route": "Proxy",
+    "suffix": [
+      "android.com",
+      "ggpht.com",
+      "google.com",
+      "google.dev",
+      "googleapis.com",
+      "googleusercontent.com",
+      "gstatic.com",
+      "gvt1.com",
+      "gvt2.com",
+      "withgoogle.com"
+    ]
+  },
+  "Hulu": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "112263.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "callhulu.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "findyourlimits.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "freehulu.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hooloo.tv",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hoolu.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hoolu.tv",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hu1u.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huloo.cc",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huloo.tv",
+        "source": "dlc:hulu"
+      },
+      "hulu.com",
+      {
+        "value": "hulu.jp",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulu.tv",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulu.us",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluaction.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluad.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluapp.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluasks.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulucall.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulufree.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulugans.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulugermany.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulugo.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluim.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluinstantmessenger.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluitaly.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulunet.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulunetwork.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluplus.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulupremium.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulupurchase.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluqa.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulurussia.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluspain.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulusports.com",
+        "source": "dlc:hulu"
+      },
+      "hulustream.com",
+      {
+        "value": "huluteam.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "hulutv.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "huluusa.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "joinmaidez.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "mushymush.tv",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "myhulu.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "originalhulu.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "payhulu.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "registerhulu.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "thehulubraintrust.com",
+        "source": "dlc:hulu"
+      },
+      {
+        "value": "wwwhuluplus.com",
+        "source": "dlc:hulu"
+      }
+    ]
+  },
+  "LAN": {
+    "ip": [
+      "10.0.0.0/8",
+      "100.64.0.0/10",
+      "127.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16"
+    ],
+    "route": "DIRECT",
+    "suffix": [
+      "home.arpa",
+      "lan",
+      "local",
+      "miwifi.com",
+      "router.com"
+    ],
+    "full": [
+      {
+        "value": "falogin.cn",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      },
+      {
+        "value": "melogin.cn",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      },
+      {
+        "value": "myrouter.local",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      },
+      {
+        "value": "orbilogin.com",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      },
+      {
+        "value": "router.asus.com",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      },
+      {
+        "value": "router.mi.com",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      },
+      {
+        "value": "routerlogin.com",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      },
+      {
+        "value": "routerlogin.net",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      },
+      {
+        "value": "tendawifi.com",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      },
+      {
+        "value": "tplinklogin.net",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      },
+      {
+        "value": "tplinkwifi.net",
+        "source": "vendor-router-admin",
+        "note": "router admin hostname (vendor public)"
+      }
+    ]
+  },
+  "Line": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "gcld-line.com",
+        "source": "dlc:line"
+      },
+      "lin.ee",
+      {
+        "value": "line-apps-beta.com",
+        "source": "dlc:line"
+      },
+      {
+        "value": "line-apps-rc.com",
+        "source": "dlc:line"
+      },
+      "line-apps.com",
+      {
+        "value": "line-beta.me",
+        "source": "dlc:line"
+      },
+      {
+        "value": "line-cdn.net",
+        "source": "dlc:line"
+      },
+      "line-scdn.net",
+      {
+        "value": "line.biz",
+        "source": "dlc:line"
+      },
+      "line.me",
+      {
+        "value": "line.naver.jp",
+        "source": "dlc:line"
+      },
+      {
+        "value": "linecorp.com",
+        "source": "dlc:line"
+      },
+      {
+        "value": "linefriends.com",
+        "source": "dlc:line"
+      },
+      {
+        "value": "linefriends.com.tw",
+        "source": "dlc:line"
+      },
+      {
+        "value": "linegame.jp",
+        "source": "dlc:line"
+      },
+      {
+        "value": "linemobile.com",
+        "source": "dlc:line"
+      },
+      {
+        "value": "linemyshop.com",
+        "source": "dlc:line"
+      },
+      {
+        "value": "lineshoppingseller.com",
+        "source": "dlc:line"
+      },
+      {
+        "value": "linetv.tw",
+        "source": "dlc:line"
+      },
+      {
+        "value": "nhncorp.jp",
+        "source": "dlc:line"
+      }
+    ]
+  },
+  "Max": {
+    "route": "Streaming",
+    "suffix": [
+      "hbo.com",
+      "hbomax.com",
+      "max.com"
+    ]
+  },
+  "Meta": {
+    "route": "Proxy",
+    "suffix": [
+      "cdninstagram.com",
+      "facebook.com",
+      "fbcdn.net",
+      "instagram.com",
+      "messenger.com",
+      "meta.com",
+      "oculus.com",
+      "threads.net"
+    ]
+  },
+  "Microsoft": {
+    "route": "Proxy",
+    "suffix": [
+      "aka.ms",
+      "azure.com",
+      "azurefd.net",
+      "bing.com",
+      "bingapis.com",
+      "cloud.microsoft",
+      "hotmail.com",
+      "live.com",
+      "live.net",
+      "microsoft.com",
+      "microsoftonline.com",
+      "microsoftpersonalcontent.com",
+      "msauth.net",
+      "msedge.net",
+      "msftauth.net",
+      "msftconnecttest.com",
+      "msftncsi.com",
+      "msn.com",
+      "nelreports.net",
+      "office.com",
+      "office.net",
+      "office365.com",
+      "onedrive.com",
+      "outlook.com",
+      "s-microsoft.com",
+      "sfx.ms",
+      "sharepoint.com",
+      "signalr.net",
+      "skype.com",
+      "static.microsoft",
+      "teams.microsoft.com",
+      "trafficmanager.net",
+      "virtualearth.net",
+      "visualstudio.com",
+      "vsassets.io",
+      "vscode-cdn.net",
+      "windows.com",
+      "windows.net",
+      "windowsupdate.com",
+      "xboxservices.com"
+    ],
+    "domain": [
+      "edge-consumer-static.azureedge.net"
+    ]
+  },
+  "Netflix": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "netflix.ca",
+        "source": "dlc:netflix"
+      },
+      "netflix.com",
+      {
+        "value": "netflix.com.edgesuite.net",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflix.net",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest0.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest1.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest10.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest2.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest3.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest4.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest5.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest6.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest7.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest8.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixdnstest9.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixinvestor.com",
+        "source": "dlc:netflix"
+      },
+      {
+        "value": "netflixtechblog.com",
+        "source": "dlc:netflix"
+      },
+      "nflxext.com",
+      {
+        "value": "nflximg.com",
+        "source": "dlc:netflix"
+      },
+      "nflximg.net",
+      {
+        "value": "nflxsearch.net",
+        "source": "dlc:netflix"
+      },
+      "nflxso.net",
+      "nflxvideo.net"
+    ]
+  },
+  "OpenAI": {
+    "route": "AI",
+    "suffix": [
+      {
+        "value": "chat.com",
+        "source": "dlc:openai"
+      },
+      "chatgpt.com",
+      {
+        "value": "chatgpt.livekit.cloud",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "chatgpt.site",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "crixet.com",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "host.livekit.cloud",
+        "source": "dlc:openai"
+      },
+      "oaistatic.com",
+      {
+        "value": "oaistatsig.com",
+        "source": "dlc:openai"
+      },
+      "oaiusercontent.com",
+      "openai.com",
+      {
+        "value": "openai.com.cdn.cloudflare.net",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "openai.org",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "openaifoundation.org",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "openaimerge.com",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "searchgpt.com",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "sora.com",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "turn.livekit.cloud",
+        "source": "dlc:openai"
+      }
+    ],
+    "full": [
+      {
+        "value": "browser-intake-datadoghq.com",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "openai.qualtrics.com",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "openaiapi-site.azureedge.net",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "openaicom.imgix.net",
+        "source": "dlc:openai"
+      },
+      {
+        "value": "production-openaicom-storage.azureedge.net",
+        "source": "dlc:openai"
+      }
+    ]
+  },
+  "PayPal": {
+    "route": "Proxy",
+    "suffix": [
+      "paypal.com",
+      "paypalobjects.com"
+    ]
+  },
+  "PrimeVideo": {
+    "route": "Streaming",
+    "suffix": [
+      "aiv-cdn.net",
+      "aiv-delivery.net",
+      {
+        "value": "amazonprimevideos.com",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "amazonvideo.cc",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "amazonvideo.com",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "prime-video.com",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "primevideo.cc",
+        "source": "dlc:primevideo"
+      },
+      "primevideo.com",
+      {
+        "value": "primevideo.info",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "primevideo.org",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "primevideo.tv",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "prod.service.minerva.devices.a2z.com",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "pv-cdn.net",
+        "source": "dlc:primevideo"
+      }
+    ],
+    "full": [
+      {
+        "value": "d1v5ir2lpwr8os.cloudfront.net",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "d22qjgkvxw22r6.cloudfront.net",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "d25xi40x97liuc.cloudfront.net",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "d27xxe7juh1us6.cloudfront.net",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "dmqdd6hw24ucf.cloudfront.net",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "images-eu.ssl-images-amazon.com",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "images-fe.ssl-images-amazon.com",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "images-na.ssl-images-amazon.com",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "msh.amazon.co.uk",
+        "source": "dlc:primevideo"
+      },
+      {
+        "value": "static.siege-amazon.com",
+        "source": "dlc:primevideo"
+      }
+    ]
+  },
+  "Reddit": {
+    "route": "Proxy",
+    "suffix": [
+      "redd.it",
+      {
+        "value": "reddit.app.link",
+        "source": "dlc:reddit"
+      },
+      "reddit.com",
+      {
+        "value": "reddit.map.fastly.net",
+        "source": "dlc:reddit"
+      },
+      {
+        "value": "redditblog.com",
+        "source": "dlc:reddit"
+      },
+      {
+        "value": "reddithelp.com",
+        "source": "dlc:reddit"
+      },
+      {
+        "value": "redditinc.com",
+        "source": "dlc:reddit"
+      },
+      {
+        "value": "redditmail.com",
+        "source": "dlc:reddit"
+      },
+      "redditmedia.com",
+      {
+        "value": "redditspace.com",
+        "source": "dlc:reddit"
+      },
+      "redditstatic.com",
+      {
+        "value": "redditstatus.com",
+        "source": "dlc:reddit"
+      }
+    ]
+  },
+  "Signal": {
+    "route": "Proxy",
+    "suffix": [
+      "signal.art",
+      {
+        "value": "signal.group",
+        "source": "dlc:signal"
+      },
+      {
+        "value": "signal.link",
+        "source": "dlc:signal"
+      },
+      {
+        "value": "signal.me",
+        "source": "dlc:signal"
+      },
+      "signal.org",
+      {
+        "value": "signal.tube",
+        "source": "dlc:signal"
+      },
+      {
+        "value": "signalusers.org",
+        "source": "dlc:signal"
+      },
+      {
+        "value": "whispersystems.org",
+        "source": "dlc:signal"
+      }
+    ]
+  },
+  "Speedtest": {
+    "route": "Proxy",
+    "suffix": [
+      "fast.com",
+      "ookla.com",
+      "speedtest.net"
+    ]
+  },
+  "Spotify": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "byspotify.com",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "lifeatspotify.com",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "pscdn.co",
+        "source": "dlc:spotify"
+      },
+      "scdn.co",
+      {
+        "value": "spoti.fi",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "spotify-everywhere.com",
+        "source": "dlc:spotify"
+      },
+      "spotify.com",
+      {
+        "value": "spotify.com.edgesuite.net",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "spotify.design",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "spotify.link",
+        "source": "dlc:spotify"
+      },
+      "spotifycdn.com",
+      {
+        "value": "spotifycdn.net",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "spotifycharts.com",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "spotifycodes.com",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "spotifyforbrands.com",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "spotifyforvendors.com",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "spotifyjobs.com",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "tospotify.com",
+        "source": "dlc:spotify"
+      }
+    ],
+    "full": [
+      {
+        "value": "audio-ak-spotify-com.akamaized.net",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "audio4-ak-spotify-com.akamaized.net",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "cdn-spotify-experiments.conductrics.com",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "heads-ak-spotify-com.akamaized.net",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "heads4-ak-spotify-com.akamaized.net",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "spotify.map.fastly.net",
+        "source": "dlc:spotify"
+      },
+      {
+        "value": "spotify.map.fastlylb.net",
+        "source": "dlc:spotify"
+      }
+    ]
+  },
+  "Steam": {
+    "domain": [
+      "steamcdn-a.akamaihd.net"
+    ],
+    "route": "Game",
+    "suffix": [
+      {
+        "value": "dota2.com",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "edge.steam-dns.top.comcast.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "playartifact.com",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "s.team",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam-api.com",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam-chat.com",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam.apac.qtlglb.com",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam.cdn.on.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam.cdn.orcon.net.nz",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam.cdn.slingshot.co.nz",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam.cdn.webra.ru",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam.eca.qtlglb.com",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam.naeu.qtlglb.com",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam.ru.qtlglb.com",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steam.tv",
+        "source": "dlc:steam"
+      },
+      "steamcommunity.com",
+      {
+        "value": "steamconnecttest.com",
+        "source": "dlc:steam"
+      },
+      "steamcontent.com",
+      {
+        "value": "steamdeck.com",
+        "source": "dlc:steam"
+      },
+      "steamgames.com",
+      {
+        "value": "steamos.cloud",
+        "source": "dlc:steam"
+      },
+      "steampowered.com",
+      {
+        "value": "steamserver.net",
+        "source": "dlc:steam"
+      },
+      "steamstatic.com",
+      {
+        "value": "steamusercontent.com",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "underlords.com",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "valve.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "valvesoftware.com",
+        "source": "dlc:steam"
+      }
+    ],
+    "full": [
+      {
+        "value": "a4e8s8k3.map2.ssl.hwcdn.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "f3b7q2p3.ssl.hwcdn.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steambroadcast.akamaized.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steamcommunity-a.akamaihd.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steamcommunity-a.akamaihd.net.edgesuite.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steammobile.akamaized.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steampipe-kr.akamaized.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steampipe-partner.akamaized.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steampipe.akamaized.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steamstore-a.akamaihd.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steamusercontent-a.akamaihd.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steamuserimages-a.akamaihd.net",
+        "source": "dlc:steam"
+      },
+      {
+        "value": "steamvideo-a.akamaihd.net",
+        "source": "dlc:steam"
+      }
+    ]
+  },
+  "Telegram": {
+    "ip": [
+      "149.154.160.0/20",
+      "185.76.151.0/24",
+      "91.108.12.0/22",
+      "91.108.16.0/22",
+      "91.108.20.0/22",
+      "91.108.4.0/22",
+      "91.108.56.0/22",
+      "91.108.8.0/22"
+    ],
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "cdn-telegram.org",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "comments.app",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "contest.com",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "fragment.com",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "graph.org",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "quiz.directory",
+        "source": "dlc:telegram"
+      },
+      "t.me",
+      {
+        "value": "tdesktop.com",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "telega.one",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "telegra.ph",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "telegram-cdn.org",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "telegram.dog",
+        "source": "dlc:telegram"
+      },
+      "telegram.me",
+      "telegram.org",
+      {
+        "value": "telegram.space",
+        "source": "dlc:telegram"
+      },
+      "telesco.pe",
+      {
+        "value": "tg.dev",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "ton.org",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "toncenter.com",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "tx.me",
+        "source": "dlc:telegram"
+      },
+      {
+        "value": "usercontent.dev",
+        "source": "dlc:telegram"
+      }
+    ]
+  },
+  "TikTok": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "bytedapm.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "muscdn.com",
+        "source": "dlc:tiktok"
+      },
+      "musical.ly",
+      {
+        "value": "tik-tokapi.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktok-minis.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktok-row.net",
+        "source": "dlc:tiktok"
+      },
+      "tiktok.com",
+      {
+        "value": "tiktokcdn-eu.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokcdn-us.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokcdn-us.com.edgesuite.net",
+        "source": "dlc:tiktok"
+      },
+      "tiktokcdn.com",
+      {
+        "value": "tiktokcdn.com.akamaized.net",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokcdn.com.edgesuite.net",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokd.net",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokd.org",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokeu-cdn.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokglobalshopv.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokminis.us",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokrow-cdn.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokshop.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokstaticb.com",
+        "source": "dlc:tiktok"
+      },
+      "tiktokv.com",
+      {
+        "value": "tiktokv.com.edgekey.net",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokv.com.edgesuite.net",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokv.eu",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokv.us",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokvapp.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokw.eu",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "tiktokw.us",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "ttcdn-us.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "ttlivecdn.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "ttoverseaus.net",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "ttwstatic.com",
+        "source": "dlc:tiktok"
+      }
+    ],
+    "full": [
+      {
+        "value": "p16-tiktok-dm-sticker-sign-sg.ibyteimg.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "p16-tiktokcdn-com.akamaized.net",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "roovza-launches.appsflyersdk.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "roovza.inapps.appsflyersdk.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "roovza.launches.appsflyersdk.com",
+        "source": "dlc:tiktok"
+      },
+      {
+        "value": "roovza.skadsdk.appsflyersdk.com",
+        "source": "dlc:tiktok"
+      }
+    ]
+  },
+  "Twitch": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "ext-twitch.tv",
+        "source": "dlc:twitch"
+      },
+      "jtvnw.net",
+      {
+        "value": "live-video.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "ttvnw.net",
+        "source": "dlc:twitch"
+      },
+      "twitch.tv",
+      "twitchcdn.net",
+      {
+        "value": "twitchcon.com",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "twitchsvc.net",
+        "source": "dlc:twitch"
+      }
+    ],
+    "full": [
+      {
+        "value": "d1g1f25tn8m2e6.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d1m7jfoe9zdc1j.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d1mhjrowxxagfy.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d1ndex63qxojbr.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d1oca24q5dwo6d.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d1w2poirtb3as9.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d1xhnb4ptk05mw.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d1ymi26ma8va5x.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d2aba1wr3818hz.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d2dylwb3shzel1.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d2e2de1etea730.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d2nvs31859zcd8.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d2um2qdswy1tb0.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d2vjef5jvl6bfs.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d2xmjdvx03ij56.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d36nr0u3xmc4mm.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d3aqoihi2n8ty8.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d3c27h4odz752x.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d3stzm2eumvgb4.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d3vd9lfkzbru3h.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d6d4ismr40iw.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "d6tizftlrpuof.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "ddacn6pr5v0tl.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "dgeft87wbj63p.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "dqrpb9wgowsf5.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "ds0h3roq6wcgc.cloudfront.net",
+        "source": "dlc:twitch"
+      },
+      {
+        "value": "dykkng5hnh52u.cloudfront.net",
+        "source": "dlc:twitch"
+      }
+    ]
+  },
+  "Twitter": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "ads-twitter.com",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "cms-twdigitalassets.com",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "periscope.tv",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "pscp.tv",
+        "source": "dlc:twitter"
+      },
+      "t.co",
+      {
+        "value": "tellapart.com",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "tweetdeck.com",
+        "source": "dlc:twitter"
+      },
+      "twimg.com",
+      {
+        "value": "twitpic.com",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twitter.biz",
+        "source": "dlc:twitter"
+      },
+      "twitter.com",
+      {
+        "value": "twitter.jp",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twitter.map.fastly.net",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twittercommunity.com",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twitterflightschool.com",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twitterinc.com",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twitteroauth.com",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twitterstat.us",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twtrdns.net",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twttr.com",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twttr.net",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "twvid.com",
+        "source": "dlc:twitter"
+      },
+      {
+        "value": "vine.co",
+        "source": "dlc:twitter"
+      },
+      "x.com"
+    ]
+  },
+  "WhatsApp": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "wa.me",
+        "source": "dlc:whatsapp"
+      },
+      {
+        "value": "whatsapp-plus.info",
+        "source": "dlc:whatsapp"
+      },
+      {
+        "value": "whatsapp-plus.me",
+        "source": "dlc:whatsapp"
+      },
+      {
+        "value": "whatsapp-plus.net",
+        "source": "dlc:whatsapp"
+      },
+      {
+        "value": "whatsapp.cc",
+        "source": "dlc:whatsapp"
+      },
+      "whatsapp.com",
+      {
+        "value": "whatsapp.info",
+        "source": "dlc:whatsapp"
+      },
+      "whatsapp.net",
+      {
+        "value": "whatsapp.org",
+        "source": "dlc:whatsapp"
+      },
+      {
+        "value": "whatsapp.tv",
+        "source": "dlc:whatsapp"
+      },
+      {
+        "value": "whatsappbrand.com",
+        "source": "dlc:whatsapp"
+      }
+    ]
+  },
+  "_comment": "Hand-curated seed categories. _comment is a maintainer note only: the generator skips underscore keys (except _aggregates, which defines aggregate subscriptions) and it produces no rules. route is a placeholder policy-group name. Entries may carry source/note provenance.",
+  "Nvidia": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "geforce.co.kr",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "geforce.co.uk",
+        "source": "dlc:nvidia"
+      },
+      "geforce.com",
+      {
+        "value": "geforce.com.tw",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "gputechconf.co.kr",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "gputechconf.com",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "gputechconf.com.au",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "gputechconf.com.tw",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "gputechconf.eu",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "gputechconf.in",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "gputechconf.jp",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "hf.co",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "hf.space",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.asia",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.at",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.be",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.ch",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.co.at",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.co.in",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.co.jp",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.co.kr",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.co.uk",
+        "source": "dlc:nvidia"
+      },
+      "nvidia.com",
+      {
+        "value": "nvidia.com.au",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.com.br",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.com.mx",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.com.pe",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.com.pl",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.com.tr",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.com.tw",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.com.ua",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.com.ve",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.cz",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.de",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.dk",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.es",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.eu",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.fi",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.fr",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.in",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.it",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.jp",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.lu",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.mx",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.nl",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.no",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.pl",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.ro",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.ru",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.se",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.tw",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidiaforhp.com",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidiagrid.net",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "shotwithgeforce.com",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "tegrazone.co",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "tegrazone.co.kr",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "tegrazone.com",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "tegrazone.jp",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "tegrazone.kr",
+        "source": "dlc:nvidia"
+      }
+    ],
+    "full": [
+      {
+        "value": "nvidia.custhelp.com",
+        "source": "dlc:nvidia"
+      },
+      {
+        "value": "nvidia.tt.omtrdc.net",
+        "source": "dlc:nvidia"
+      }
+    ]
+  },
+  "Kaspersky": {
+    "route": "Proxy",
+    "suffix": [
+      "kaspersky-labs.com",
+      {
+        "value": "kaspersky.be",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.ca",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.co.in",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.co.jp",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.co.kr",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.co.th",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.co.uk",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.co.za",
+        "source": "dlc:kaspersky"
+      },
+      "kaspersky.com",
+      {
+        "value": "kaspersky.com.au",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.com.br",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.com.hk",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.com.pl",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.com.tr",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.com.tw",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.com.vn",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.cz",
+        "source": "dlc:kaspersky"
+      },
+      "kaspersky.de",
+      {
+        "value": "kaspersky.dk",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.dz",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.es",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.fi",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.fr",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.gr",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.it",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.kz",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.ma",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.my",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.nl",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.pt",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.ro",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.rs",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.ru",
+        "source": "dlc:kaspersky"
+      },
+      {
+        "value": "kaspersky.se",
+        "source": "dlc:kaspersky"
+      },
+      "ksord.com"
+    ]
+  },
+  "_aggregates": {
+    "AI": {
+      "route": "AI",
+      "include": [
+        "AI",
+        "Anthropic",
+        "OpenAI"
+      ]
+    },
+    "GlobalMedia": {
+      "route": "Proxy",
+      "include": [
+        "GlobalMedia",
+        "Netflix",
+        "Disney",
+        "Hulu",
+        "Max",
+        "PrimeVideo",
+        "Spotify",
+        "Twitch",
+        "YouTube",
+        "AppleTV",
+        "Crunchyroll",
+        "Viki",
+        "BBC",
+        "Vimeo",
+        "SoundCloud",
+        "Dailymotion"
+      ]
+    },
+    "Game": {
+      "route": "Game",
+      "include": [
+        "Game",
+        "Steam"
+      ]
+    }
+  },
+  "Pinterest": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "pin.it",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinimg.com",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.at",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.be",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.ca",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.ch",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.cl",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.co",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.co.at",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.co.in",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.co.kr",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.co.nz",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.co.uk",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.com",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.com.au",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.com.bo",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.com.ec",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.com.mx",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.com.pe",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.com.py",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.com.uy",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.com.vn",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.de",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.dk",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.ec",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.engineering",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.es",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.fr",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.hu",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.id",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.ie",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.in",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.info",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.it",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.jp",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.kr",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.mx",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.net",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.nl",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.nz",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.pe",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.ph",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.pt",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.ru",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.se",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.th",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.tw",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.uk",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.vn",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterestmail.com",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinimg.com.cdn.cloudflare.net",
+        "source": "dlc:pinterest"
+      },
+      {
+        "value": "pinterest.map.fastly.net",
+        "source": "dlc:pinterest"
+      }
+    ]
+  },
+  "LinkedIn": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "bizographics.com",
+        "source": "dlc:linkedin"
+      },
+      {
+        "value": "l-0005.dc-msedge.net",
+        "source": "dlc:linkedin"
+      },
+      {
+        "value": "l-0005.l-msedge.net",
+        "source": "dlc:linkedin"
+      },
+      {
+        "value": "licdn.com",
+        "source": "dlc:linkedin"
+      },
+      {
+        "value": "linkedin.at",
+        "source": "dlc:linkedin"
+      },
+      {
+        "value": "linkedin.com",
+        "source": "dlc:linkedin"
+      },
+      {
+        "value": "lnkd.in",
+        "source": "dlc:linkedin"
+      }
+    ],
+    "full": [
+      {
+        "value": "e122475.dscg.akamaiedge.net",
+        "source": "dlc:linkedin"
+      },
+      {
+        "value": "linkedin.sc.omtrdc.net",
+        "source": "dlc:linkedin"
+      }
+    ]
+  },
+  "Snapchat": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "sc-cdn.net",
+        "source": "dlc:snap"
+      },
+      {
+        "value": "sc-gw.com",
+        "source": "dlc:snap"
+      },
+      {
+        "value": "sc-static.net",
+        "source": "dlc:snap"
+      },
+      {
+        "value": "snap-dev.net",
+        "source": "dlc:snap"
+      },
+      {
+        "value": "snap.com",
+        "source": "dlc:snap"
+      },
+      {
+        "value": "snapchat.com",
+        "source": "dlc:snap"
+      },
+      {
+        "value": "snapkit.co",
+        "source": "dlc:snap"
+      }
+    ],
+    "full": [
+      {
+        "value": "impala-media-production.s3.amazonaws.com",
+        "source": "dlc:snap"
+      }
+    ]
+  },
+  "Dropbox": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "addtodropbox.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dash.ai",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "db.tt",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "docsend.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropbox-dns.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropbox.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropbox.tech",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxapi.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxbusiness.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxcaptcha.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxexperiment.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxforum.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxforums.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxinsiders.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxlegal.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxmail.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxpartners.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxstatic.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxteam.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "dropboxusercontent.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "getdropbox.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "hellofax.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "hellosign.com",
+        "source": "dlc:dropbox"
+      }
+    ],
+    "full": [
+      {
+        "value": "dropbox.zendesk.com",
+        "source": "dlc:dropbox"
+      },
+      {
+        "value": "paper-attachments.s3.amazonaws.com",
+        "source": "dlc:dropbox"
+      }
+    ]
+  },
+  "Notion": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "notion-static.com",
+        "source": "dlc:notion"
+      },
+      {
+        "value": "notion-status.com",
+        "source": "dlc:notion"
+      },
+      {
+        "value": "notion.com",
+        "source": "dlc:notion"
+      },
+      {
+        "value": "notion.new",
+        "source": "dlc:notion"
+      },
+      {
+        "value": "notion.site",
+        "source": "dlc:notion"
+      },
+      {
+        "value": "notion.so",
+        "source": "dlc:notion"
+      },
+      {
+        "value": "notionusercontent.com",
+        "source": "dlc:notion"
+      }
+    ]
+  },
+  "Zoom": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "zoom.com",
+        "source": "dlc:zoom"
+      },
+      {
+        "value": "zoom.us",
+        "source": "dlc:zoom"
+      }
+    ]
+  },
+  "Slack": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "slack-core.com",
+        "source": "dlc:slack"
+      },
+      {
+        "value": "slack-edge.com",
+        "source": "dlc:slack"
+      },
+      {
+        "value": "slack-files.com",
+        "source": "dlc:slack"
+      },
+      {
+        "value": "slack-imgs.com",
+        "source": "dlc:slack"
+      },
+      {
+        "value": "slack-msgs.com",
+        "source": "dlc:slack"
+      },
+      {
+        "value": "slack-redir.net",
+        "source": "dlc:slack"
+      },
+      {
+        "value": "slack.com",
+        "source": "dlc:slack"
+      },
+      {
+        "value": "slackb.com",
+        "source": "dlc:slack"
+      },
+      {
+        "value": "slackcertified.com",
+        "source": "dlc:slack"
+      },
+      {
+        "value": "slackdemo.com",
+        "source": "dlc:slack"
+      },
+      {
+        "value": "slackhq.com",
+        "source": "dlc:slack"
+      }
+    ]
+  },
+  "Wikipedia": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "mediawiki.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikibooks.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikidata.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikimediafoundation.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikimedia.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikinews.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikipedia.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikiquote.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikisource.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikiversity.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikivoyage.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wiktionary.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wmfusercontent.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "w.wiki",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "toolforge.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikimediacloud.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wmcloud.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wmflabs.org",
+        "source": "dlc:wikimedia"
+      }
+    ]
+  },
+  "Adobe": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "adobe.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "adobe.io",
+        "source": "manual:official"
+      },
+      {
+        "value": "adobecc.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "adobelogin.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "typekit.net",
+        "source": "manual:official"
+      }
+    ]
+  },
+  "Amazon": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "amazon.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "amazon.co.jp",
+        "source": "manual:official"
+      },
+      {
+        "value": "amazon.co.uk",
+        "source": "manual:official"
+      },
+      {
+        "value": "amazon.de",
+        "source": "manual:official"
+      },
+      {
+        "value": "amazon.ca",
+        "source": "manual:official"
+      },
+      {
+        "value": "amazon.com.au",
+        "source": "manual:official"
+      },
+      {
+        "value": "amazon.in",
+        "source": "manual:official"
+      },
+      {
+        "value": "amazon.sg",
+        "source": "manual:official"
+      },
+      {
+        "value": "images-amazon.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "media-amazon.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "a.co",
+        "source": "manual:official"
+      }
+    ]
+  },
+  "eBay": {
+    "route": "Proxy",
+    "suffix": [
+      {
+        "value": "ebay.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "ebay.co.uk",
+        "source": "manual:official"
+      },
+      {
+        "value": "ebay.de",
+        "source": "manual:official"
+      },
+      {
+        "value": "ebay.ca",
+        "source": "manual:official"
+      },
+      {
+        "value": "ebay.com.au",
+        "source": "manual:official"
+      },
+      {
+        "value": "ebayimg.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "ebaystatic.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "ebayinc.com",
+        "source": "manual:official"
+      }
+    ]
+  },
+  "YouTube": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "youtube.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "youtu.be",
+        "source": "manual:official"
+      },
+      {
+        "value": "ytimg.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "googlevideo.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "youtube-nocookie.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "withyoutube.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "youtubekids.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "youtubei.googleapis.com",
+        "source": "manual:official"
+      }
+    ]
+  },
+  "AppleTV": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "tv.apple.com",
+        "source": "dlc:apple-tvplus"
+      }
+    ],
+    "full": [
+      {
+        "value": "apple-tv-plus-press.apple.com",
+        "source": "dlc:apple-tvplus"
+      },
+      {
+        "value": "hls-amt.itunes.apple.com",
+        "source": "dlc:apple-tvplus"
+      },
+      {
+        "value": "hls.itunes.apple.com",
+        "source": "dlc:apple-tvplus"
+      },
+      {
+        "value": "np-edge.itunes.apple.com",
+        "source": "dlc:apple-tvplus"
+      },
+      {
+        "value": "play-edge.itunes.apple.com",
+        "source": "dlc:apple-tvplus"
+      },
+      {
+        "value": "tv.applemusic.com",
+        "source": "dlc:apple-tvplus"
+      },
+      {
+        "value": "uts-api.itunes.apple.com",
+        "source": "dlc:apple-tvplus"
+      }
+    ]
+  },
+  "Crunchyroll": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "crunchyroll.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "vrv.co",
+        "source": "manual:official"
+      },
+      {
+        "value": "funimation.com",
+        "source": "manual:official"
+      }
+    ]
+  },
+  "Viki": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "viki.com",
+        "source": "manual:official"
+      }
+    ]
+  },
+  "BBC": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "bbc-reporting-api.app",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bbc.co.uk",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bbc.com",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bbc.in",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bbc.mp-pxcdn.com",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bbc.net.uk",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bbcfmt.s.llnwi.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bbci.co.uk",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bbcmedia.co.uk",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bbcpersian.com",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bbcverticals.com",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "bidi.net.uk",
+        "source": "dlc:bbc"
+      }
+    ],
+    "full": [
+      {
+        "value": "aod-pod-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "as-dash-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "as-hls-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "ve-dash-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "ve-uhd-push-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "vod-dash-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "vod-dash-ww-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "vod-hls-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "vod-sub-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "vod-thumb-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "vod-thumb-ww-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "vs-cmaf-push-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "vs-cmaf-pushb-ww-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "vs-hls-push-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      },
+      {
+        "value": "vs-hls-pushb-uk-live.akamaized.net",
+        "source": "dlc:bbc"
+      }
+    ]
+  },
+  "Vimeo": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "vhx.tv",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vhxqa1.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vhxqa2.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vhxqa3.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vhxqa4.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vhxqa6.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vimeo-staging.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vimeo-staging2.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vimeo.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vimeo.fr",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vimeobusiness.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vimeocdn.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vimeogoods.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vimeoondemand.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "vimeostatus.com",
+        "source": "dlc:vimeo"
+      },
+      {
+        "value": "livestream.com",
+        "source": "dlc:vimeo"
+      }
+    ]
+  },
+  "SoundCloud": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "sndcdn.com",
+        "source": "dlc:soundcloud"
+      },
+      {
+        "value": "soundcloud.cloud",
+        "source": "dlc:soundcloud"
+      },
+      {
+        "value": "soundcloud.com",
+        "source": "dlc:soundcloud"
+      }
+    ]
+  },
+  "Dailymotion": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "dailymotion.com",
+        "source": "dlc:dailymotion"
+      },
+      {
+        "value": "dm-event.net",
+        "source": "dlc:dailymotion"
+      },
+      {
+        "value": "dmcdn.net",
+        "source": "dlc:dailymotion"
+      }
+    ]
+  },
+  "ParamountPlus": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "paramountplus.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "paramount.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "cbs.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "cbsi.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "cbsinteractive.com",
+        "source": "manual:official"
+      }
+    ]
+  },
+  "Peacock": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "peacocktv.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "peacock.com",
+        "source": "manual:official"
+      },
+      {
+        "value": "nbc.com",
+        "source": "manual:official"
+      }
+    ]
+  },
+  "DAZN": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "dazn.com",
+        "source": "dlc:dazn"
+      },
+      {
+        "value": "dazn-api.com",
+        "source": "dlc:dazn"
+      },
+      {
+        "value": "dazndn.com",
+        "source": "dlc:dazn"
+      },
+      {
+        "value": "daznfeeds.com",
+        "source": "dlc:dazn"
+      },
+      {
+        "value": "daznplayer.com",
+        "source": "dlc:dazn"
+      },
+      {
+        "value": "daznservices.com",
+        "source": "dlc:dazn"
+      },
+      {
+        "value": "indazn.com",
+        "source": "dlc:dazn"
+      },
+      {
+        "value": "indaznlab.com",
+        "source": "dlc:dazn"
+      }
+    ]
+  },
+  "AbemaTV": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "abema.io",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "abema.tv",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "abema-tv.com",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "abematv.co.jp",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "adx.promo",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "ameba.jp",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "amebame.com",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "amebaownd.com",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "amebaowndme.com",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "ameblo.jp",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "bucketeer.jp",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "dokusho-ojikan.jp",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "hayabusa.dev",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "hayabusa.io",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "hayabusa.media",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "winticket.jp",
+        "source": "dlc:abema"
+      }
+    ],
+    "full": [
+      {
+        "value": "abematv.akamaized.net",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "ds-linear-abematv.akamaized.net",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "ds-vod-abematv.akamaized.net",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "linear-abematv.akamaized.net",
+        "source": "dlc:abema"
+      },
+      {
+        "value": "vod-abematv.akamaized.net",
+        "source": "dlc:abema"
+      }
+    ]
+  },
+  "Viu": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "viu.tv",
+        "source": "dlc:viu"
+      },
+      {
+        "value": "viu.com",
+        "source": "dlc:viu"
+      }
+    ],
+    "full": [
+      {
+        "value": "api.viu.now.com",
+        "source": "dlc:viu"
+      },
+      {
+        "value": "dfp6rglgjqszk.cloudfront.net",
+        "source": "dlc:viu"
+      },
+      {
+        "value": "d1k2us671qcoau.cloudfront.net",
+        "source": "dlc:viu"
+      },
+      {
+        "value": "d2anahhhmp1ffz.cloudfront.net",
+        "source": "dlc:viu"
+      }
+    ]
+  },
+  "WeTV": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "wetv.vip",
+        "source": "manual:official"
+      },
+      {
+        "value": "wetv.com",
+        "source": "manual:official"
+      }
+    ]
+  },
+  "BilibiliIntl": {
+    "route": "Streaming",
+    "suffix": [
+      {
+        "value": "bilibili.tv",
+        "source": "dlc:bilibili@!cn",
+        "note": "哔哩哔哩国际版（东南亚）；大陆 bilibili.com 不收录"
+      },
+      {
+        "value": "biliintl.com",
+        "source": "dlc:bilibili@!cn"
+      }
+    ],
+    "full": [
+      {
+        "value": "upos-hz-mirrorakam.akamaized.net",
+        "source": "dlc:bilibili-cdn@!cn",
+        "note": "国际版 CDN 精确主机；与大陆共享的 bilivideo/hdslb 等后缀不收"
+      }
+    ]
+  }
+}

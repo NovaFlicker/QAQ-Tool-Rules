@@ -1,0 +1,31 @@
+# Self-check only on the generator branch: code + synthetic example seed.
+# Real seed lives on this branch after maintainer review; outputs go to main.
+# CI generates from the example only and logs counts, never domain details.
+# Generator logs print counts only.
+name: ci
+
+on:
+  push:
+    branches: [generator]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests (synthetic fixtures only)
+        run: python3 -m unittest discover -s tests
+      - name: Generate from synthetic example seed
+        run: >-
+          python3 generator.py --input data/seed.example.json
+          --out dist-example --base-url "https://example.com/rules"
+      - name: Validate example output
+        run: python3 validate_dist.py dist-example
