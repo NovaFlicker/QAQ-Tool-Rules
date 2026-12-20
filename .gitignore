@@ -23,3 +23,4 @@ dist-local/
 
 # 真实 seed 在本分支，经维护者审核后上传；rules.json 为旧格式，不提交
 data/rules.json
+sync-report.json

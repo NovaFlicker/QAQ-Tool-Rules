@@ -17,7 +17,9 @@ from pathlib import Path
 
 CLIENTS = ["Mihomo", "QuantumultX", "Surge", "Loon", "Shadowrocket",
            "SingBox"]
-ALLOWED_BARE_SUFFIX = {"local", "lan"}  # LAN 分类里的局域网后缀
+ALLOWED_BARE_SUFFIX = {"local", "lan", "home", "example", "internal",
+                       "invalid", "localdomain", "localhost",
+                       "test"}  # LAN 分类里的局域网/保留后缀
 # 形如 DOMAIN-SUFFIX,com / host-suffix,com,策略 的裸 TLD 超宽规则
 BROAD_SUFFIX = re.compile(
     r"^(?:DOMAIN-SUFFIX|host-suffix),([a-z0-9-]+)(?:,|$)", re.IGNORECASE)

@@ -82,7 +82,9 @@ def validate(entry):
         v = v.lower().rstrip(".")
         # Single-label suffixes are only allowed for LAN names; anything
         # else (e.g. a bare TLD) would be far too broad.
-        if "." not in v and v not in ("local", "lan"):
+        if "." not in v and v not in ("local", "lan", "home", "example",
+                                      "internal", "invalid", "localdomain",
+                                      "localhost", "test"):
             raise ValueError(f"single-label suffix too broad: {entry}")
         if "." in v and not DOMAIN_RE.match(v):
             raise ValueError(f"invalid domain: {entry}")
@@ -120,7 +122,8 @@ def dedupe_and_subsume(entries):
     for e in uniq:
         if e["type"] in ("DOMAIN", "DOMAIN-SUFFIX"):
             covered = any(
-                e["value"] != s and e["value"].endswith("." + s)
+                (e["type"] == "DOMAIN" and e["value"] == s)
+                or (e["value"] != s and e["value"].endswith("." + s))
                 for s in suffixes[e["category"]]
             )
             if covered:
@@ -430,6 +433,10 @@ def root_readme(services, counts, routes, aggregates, base_url):
         "  单品牌整表补充、聚合类候选差集，条目在 seed 中带 source 溯源",
         "- 候选发现参考 SukkaW/Surge（AGPL-3.0）、ACL4SSR（CC-BY-SA-4.0），",
         "  仅作候选参考、经人工审核后收录，不整表复制",
+        "- LAN 局域网规则补充：[Repcz/Tool](https://github.com/Repcz/Tool/blob/X/Surge/Rules/Lan.list)",
+        "  的 Lan.list（home/lan/local 与私有/保留 IP 段），条目在 seed 中带 source 溯源",
+        "- LAN 局域网规则补充：[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)",
+        "  的 private.txt（路由器管理主机、保留后缀与反向解析段），条目在 seed 中带 source 溯源",
         "- 感谢各规则社区维护者", "",
         "## 许可", "",
         "本仓库代码与整理数据采用 MIT 许可证（见 LICENSE）。", "",

@@ -163,14 +163,16 @@ def fetch(url, cache_dir, offline=False, pause=0.25):
     return text
 
 
-def parse_dlc(text, attr=None):
+def parse_dlc(text, attr=None, exclude_attrs=()):
     """Parse one DLC data file -> (entries, includes).
 
     entry: (type, value); bare lines and domain: are DOMAIN-SUFFIX,
     full: is exact DOMAIN, keyword: DOMAIN-KEYWORD, regexp: is skipped
     (counted in the returned entries as ('REGEXP-SKIPPED', value)).
     attr: keep only lines carrying @attr; attr='!cn' keeps lines
-    without @cn. include: lines are returned for the caller to expand.
+    without @cn. exclude_attrs: drop lines carrying any of these
+    (sync drops @cn mainland and @ads). include: lines are returned
+    for the caller to expand.
     """
     entries, includes = [], []
     for raw in text.splitlines():
@@ -181,6 +183,8 @@ def parse_dlc(text, attr=None):
         head, attrs = parts[0], [p[1:] for p in parts[1:] if p.startswith("@")]
         if head.startswith("include:"):
             includes.append(head[len("include:"):])
+            continue
+        if any(a in attrs for a in exclude_attrs):
             continue
         if attr:
             if attr.startswith("!"):

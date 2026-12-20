@@ -76,6 +76,71 @@ class TestGenerator(unittest.TestCase):
         with self.assertRaises(ValueError):
             g.validate(entry("DOMAIN-SUFFIX", "com"))
         g.validate(entry("DOMAIN-SUFFIX", "local"))  # LAN name allowed
+        g.validate(entry("DOMAIN-SUFFIX", "lan"))
+        g.validate(entry("DOMAIN-SUFFIX", "home"))
+
+    def test_lan_repcz_entries_render_all_clients(self):
+        entries = [g.validate(e) for e in g.expand_seed({"LAN": {
+            "route": "DIRECT",
+            "suffix": [{"value": "home",
+                        "source": "repcz-tool:Lan.list"}],
+            "ip": [{"value": "0.0.0.0/8",
+                    "source": "repcz-tool:Lan.list"},
+                   {"value": "224.0.0.0/4",
+                    "source": "repcz-tool:Lan.list"},
+                   {"value": "::1/128",
+                    "source": "repcz-tool:Lan.list"},
+                   {"value": "fc00::/7",
+                    "source": "repcz-tool:Lan.list"},
+                   {"value": "fe80::/10",
+                    "source": "repcz-tool:Lan.list"}],
+        }})]
+        self.assertTrue(all(e["source"] == "repcz-tool:Lan.list"
+                            for e in entries))
+        files = g.service_files(entries, "LAN", [],
+                                "https://example.com/r")
+        self.assertIn("DOMAIN-SUFFIX,home", files["Surge/LAN/LAN.list"])
+        self.assertIn("IP-CIDR6,fc00::/7,no-resolve",
+                      files["Mihomo/LAN/LAN.yaml"])
+        self.assertIn("ip6-cidr,fe80::/10,LAN,no-resolve",
+                      files["QuantumultX/LAN/LAN.list"])
+        self.assertIn("IP-CIDR,224.0.0.0/4,no-resolve",
+                      files["Loon/LAN/LAN.list"])
+        self.assertIn("IP-CIDR6,::1/128,no-resolve",
+                      files["Shadowrocket/LAN/LAN.list"])
+        import json
+        rule = json.loads(files["SingBox/LAN/LAN.json"])["rules"][0]
+        self.assertEqual(rule["domain_suffix"], ["home"])
+        self.assertIn("fc00::/7", rule["ip_cidr"])
+        self.assertIn("0.0.0.0/8", rule["ip_cidr"])
+
+    def test_lan_loyalsoldier_entries_render_all_clients(self):
+        src = "loyalsoldier-surge-rules:private.txt"
+        for bare in ("example", "internal", "invalid", "localdomain",
+                     "localhost", "test"):
+            g.validate(entry("DOMAIN-SUFFIX", bare))
+        entries = [g.validate(e) for e in g.expand_seed({"LAN": {
+            "route": "DIRECT",
+            "suffix": [{"value": "internal", "source": src},
+                       {"value": "168.192.in-addr.arpa", "source": src},
+                       {"value": "ts.net", "source": src}],
+            "full": [{"value": "tplogin.cn", "source": src}],
+        }})]
+        self.assertTrue(all(e["source"] == src for e in entries))
+        files = g.service_files(entries, "LAN", [],
+                                "https://example.com/r")
+        self.assertIn("DOMAIN-SUFFIX,internal", files["Surge/LAN/LAN.list"])
+        self.assertIn("DOMAIN-SUFFIX,168.192.in-addr.arpa",
+                      files["Mihomo/LAN/LAN.yaml"])
+        self.assertIn("host,tplogin.cn,LAN",
+                      files["QuantumultX/LAN/LAN.list"])
+        self.assertIn("DOMAIN-SUFFIX,ts.net", files["Loon/LAN/LAN.list"])
+        self.assertIn("DOMAIN,tplogin.cn",
+                      files["Shadowrocket/LAN/LAN.list"])
+        import json
+        rule = json.loads(files["SingBox/LAN/LAN.json"])["rules"][0]
+        self.assertIn("internal", rule["domain_suffix"])
+        self.assertEqual(rule["domain"], ["tplogin.cn"])
 
     def test_domain_set_rendering(self):
         out = g.render_domain_set(
