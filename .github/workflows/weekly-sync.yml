@@ -1,0 +1,89 @@
+# Weekly upstream sync (schedule triggers only run from the default
+# branch, so this thin workflow lives on main; all logic is on the
+# generator branch). Syncs whole categories from v2fly DLC, commits
+# the seed back to generator, regenerates outputs onto main.
+# Logs print counts only. The seed commit also triggers the
+# generator seed-push workflow; regeneration is idempotent, so the
+# second run finds no output change and commits nothing.
+name: weekly-sync
+
+on:
+  schedule:
+    - cron: "23 21 * * 0"  # Monday 05:23 Asia/Shanghai
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Sync + generate + validate only, commit nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: qaq-publish
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      # actions/checkout cannot fetch this SHA-256 repository; manual
+      # checkout of both branches (see generator ci.yml).
+      - name: Checkout generator + main (SHA-256 repository)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for spec in "gen generator" "main-out main"; do
+            set -- $spec
+            git init -q --object-format=sha256 "$1"
+            git -C "$1" remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            git -C "$1" fetch -q --depth=1 origin "$2"
+            git -C "$1" checkout -q -B "$2" FETCH_HEAD
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sync upstream (DLC whole categories; diff = candidates)
+        working-directory: gen
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            cp data/seed.json /tmp/seed-sync.json
+            python3 sync_upstream.py --seed /tmp/seed-sync.json \
+              --report ../sync-report.json
+          else
+            python3 sync_upstream.py --report ../sync-report.json
+          fi
+      - name: Regenerate + validate outputs (abort keeps old outputs)
+        working-directory: gen
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            bash publish_outputs.sh ../main-out /tmp/seed-sync.json --dry-run
+          else
+            bash publish_outputs.sh ../main-out data/seed.json --dry-run
+          fi
+      - name: Commit seed to generator (if changed)
+        if: ${{ inputs.dry_run != true }}
+        working-directory: gen
+        run: |
+          git add data/seed.json
+          if git diff --cached --quiet; then
+            echo "seed unchanged; nothing to commit"
+          else
+            SUMMARY=$(python3 -c "import json; r=json.load(open('../sync-report.json')); a=sum(v['added'] for v in r['synced'].values()); d=sum(v['removed'] for v in r['synced'].values()); print(f\"{len(r['synced'])} categories +{a}/-{d}, {len(r['skipped'])} skipped\")")
+            git -c user.name="github-actions[bot]" \
+                -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+                commit -q -m "Weekly upstream sync: $SUMMARY"
+            git push origin HEAD:generator
+          fi
+      - name: Publish outputs to main (if changed)
+        if: ${{ inputs.dry_run != true }}
+        working-directory: gen
+        run: bash publish_outputs.sh ../main-out data/seed.json
+      - name: Upload sync report (candidates for review)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sync-report-${{ github.run_id }}
+          path: sync-report.json
+          if-no-files-found: ignore

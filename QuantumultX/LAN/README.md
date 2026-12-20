@@ -1,6 +1,6 @@
 # LAN
 
-规则数：20（QuantumultX）
+规则数：149（QuantumultX）
 
 订阅地址：
 

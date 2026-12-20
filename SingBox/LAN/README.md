@@ -1,6 +1,6 @@
 # LAN
 
-规则数：20（SingBox）
+规则数：149（SingBox）
 
 订阅地址：
 

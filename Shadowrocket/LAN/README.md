@@ -1,6 +1,6 @@
 # LAN
 
-规则数：20（Shadowrocket）
+规则数：149（Shadowrocket）
 
 订阅地址：
 
