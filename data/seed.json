@@ -137,6 +137,10 @@
         "source": "dlc:anthropic"
       },
       {
+        "value": "o1158394.ingest.us.sentry.io",
+        "source": "dlc:anthropic"
+      },
+      {
         "value": "servd-anthropic-website.b-cdn.net",
         "source": "dlc:anthropic"
       }
@@ -401,6 +405,14 @@
         "source": "dlc:github"
       },
       {
+        "value": "npmjs.com",
+        "source": "dlc:github"
+      },
+      {
+        "value": "npmjs.org",
+        "source": "dlc:github"
+      },
+      {
         "value": "octocaptcha.com",
         "source": "dlc:github"
       },
@@ -418,6 +430,10 @@
       }
     ],
     "full": [
+      {
+        "value": "copilot-workspace.githubnext.com",
+        "source": "dlc:github"
+      },
       {
         "value": "github-api.arkoselabs.com",
         "source": "dlc:github"
@@ -1559,14 +1575,6 @@
     ],
     "full": [
       {
-        "value": "browser-intake-datadoghq.com",
-        "source": "dlc:openai"
-      },
-      {
-        "value": "openai.qualtrics.com",
-        "source": "dlc:openai"
-      },
-      {
         "value": "openaiapi-site.azureedge.net",
         "source": "dlc:openai"
       },
@@ -1856,9 +1864,6 @@
     ]
   },
   "Steam": {
-    "domain": [
-      "steamcdn-a.akamaihd.net"
-    ],
     "route": "Game",
     "suffix": [
       {
@@ -1959,6 +1964,9 @@
         "source": "dlc:steam"
       }
     ],
+    "domain": [
+      "steamcdn-a.akamaihd.net"
+    ],
     "full": [
       {
         "value": "a4e8s8k3.map2.ssl.hwcdn.net",
@@ -2015,16 +2023,6 @@
     ]
   },
   "Telegram": {
-    "ip": [
-      "149.154.160.0/20",
-      "185.76.151.0/24",
-      "91.108.12.0/22",
-      "91.108.16.0/22",
-      "91.108.20.0/22",
-      "91.108.4.0/22",
-      "91.108.56.0/22",
-      "91.108.8.0/22"
-    ],
     "route": "Proxy",
     "suffix": [
       {
@@ -2099,6 +2097,16 @@
         "value": "usercontent.dev",
         "source": "dlc:telegram"
       }
+    ],
+    "ip": [
+      "149.154.160.0/20",
+      "185.76.151.0/24",
+      "91.108.12.0/22",
+      "91.108.16.0/22",
+      "91.108.20.0/22",
+      "91.108.4.0/22",
+      "91.108.56.0/22",
+      "91.108.8.0/22"
     ]
   },
   "TikTok": {
@@ -2393,10 +2401,6 @@
   "Twitter": {
     "route": "Proxy",
     "suffix": [
-      {
-        "value": "ads-twitter.com",
-        "source": "dlc:twitter"
-      },
       {
         "value": "cms-twdigitalassets.com",
         "source": "dlc:twitter"
@@ -2955,6 +2959,10 @@
         "source": "dlc:pinterest"
       },
       {
+        "value": "pinimg.com.cdn.cloudflare.net",
+        "source": "dlc:pinterest"
+      },
+      {
         "value": "pinterest.at",
         "source": "dlc:pinterest"
       },
@@ -3091,6 +3099,10 @@
         "source": "dlc:pinterest"
       },
       {
+        "value": "pinterest.map.fastly.net",
+        "source": "dlc:pinterest"
+      },
+      {
         "value": "pinterest.mx",
         "source": "dlc:pinterest"
       },
@@ -3144,14 +3156,6 @@
       },
       {
         "value": "pinterestmail.com",
-        "source": "dlc:pinterest"
-      },
-      {
-        "value": "pinimg.com.cdn.cloudflare.net",
-        "source": "dlc:pinterest"
-      },
-      {
-        "value": "pinterest.map.fastly.net",
         "source": "dlc:pinterest"
       }
     ]
@@ -3448,6 +3452,14 @@
         "source": "dlc:wikimedia"
       },
       {
+        "value": "toolforge.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "w.wiki",
+        "source": "dlc:wikimedia"
+      },
+      {
         "value": "wikibooks.org",
         "source": "dlc:wikimedia"
       },
@@ -3456,11 +3468,15 @@
         "source": "dlc:wikimedia"
       },
       {
-        "value": "wikimediafoundation.org",
+        "value": "wikimedia.org",
         "source": "dlc:wikimedia"
       },
       {
-        "value": "wikimedia.org",
+        "value": "wikimediacloud.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wikimediafoundation.org",
         "source": "dlc:wikimedia"
       },
       {
@@ -3492,27 +3508,15 @@
         "source": "dlc:wikimedia"
       },
       {
-        "value": "wmfusercontent.org",
-        "source": "dlc:wikimedia"
-      },
-      {
-        "value": "w.wiki",
-        "source": "dlc:wikimedia"
-      },
-      {
-        "value": "toolforge.org",
-        "source": "dlc:wikimedia"
-      },
-      {
-        "value": "wikimediacloud.org",
-        "source": "dlc:wikimedia"
-      },
-      {
         "value": "wmcloud.org",
         "source": "dlc:wikimedia"
       },
       {
         "value": "wmflabs.org",
+        "source": "dlc:wikimedia"
+      },
+      {
+        "value": "wmfusercontent.org",
         "source": "dlc:wikimedia"
       }
     ]
@@ -3849,6 +3853,10 @@
     "route": "Streaming",
     "suffix": [
       {
+        "value": "livestream.com",
+        "source": "dlc:vimeo"
+      },
+      {
         "value": "vhx.tv",
         "source": "dlc:vimeo"
       },
@@ -3906,10 +3914,6 @@
       },
       {
         "value": "vimeostatus.com",
-        "source": "dlc:vimeo"
-      },
-      {
-        "value": "livestream.com",
         "source": "dlc:vimeo"
       }
     ]
@@ -3994,11 +3998,11 @@
     "route": "Streaming",
     "suffix": [
       {
-        "value": "dazn.com",
+        "value": "dazn-api.com",
         "source": "dlc:dazn"
       },
       {
-        "value": "dazn-api.com",
+        "value": "dazn.com",
         "source": "dlc:dazn"
       },
       {
@@ -4031,15 +4035,15 @@
     "route": "Streaming",
     "suffix": [
       {
+        "value": "abema-tv.com",
+        "source": "dlc:abema"
+      },
+      {
         "value": "abema.io",
         "source": "dlc:abema"
       },
       {
         "value": "abema.tv",
-        "source": "dlc:abema"
-      },
-      {
-        "value": "abema-tv.com",
         "source": "dlc:abema"
       },
       {
@@ -4122,11 +4126,11 @@
     "route": "Streaming",
     "suffix": [
       {
-        "value": "viu.tv",
+        "value": "viu.com",
         "source": "dlc:viu"
       },
       {
-        "value": "viu.com",
+        "value": "viu.tv",
         "source": "dlc:viu"
       }
     ],
@@ -4136,15 +4140,15 @@
         "source": "dlc:viu"
       },
       {
-        "value": "dfp6rglgjqszk.cloudfront.net",
-        "source": "dlc:viu"
-      },
-      {
         "value": "d1k2us671qcoau.cloudfront.net",
         "source": "dlc:viu"
       },
       {
         "value": "d2anahhhmp1ffz.cloudfront.net",
+        "source": "dlc:viu"
+      },
+      {
+        "value": "dfp6rglgjqszk.cloudfront.net",
         "source": "dlc:viu"
       }
     ]
