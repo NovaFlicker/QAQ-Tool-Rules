@@ -1,8 +1,9 @@
 # NAME: Anthropic
 # CLIENT: Loon
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 20
+# TOTAL: 21
 DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.com

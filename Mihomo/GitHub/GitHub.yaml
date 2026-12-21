@@ -1,7 +1,7 @@
 # NAME: GitHub
 # CLIENT: Mihomo
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 35
+# TOTAL: 37
 payload:
   - DOMAIN,github-api.arkoselabs.com
   - DOMAIN,github-cloud.s3.amazonaws.com
@@ -34,6 +34,8 @@ payload:
   - DOMAIN-SUFFIX,githubusercontent.com
   - DOMAIN-SUFFIX,myoctocat.com
   - DOMAIN-SUFFIX,npm.community
+  - DOMAIN-SUFFIX,npmjs.com
+  - DOMAIN-SUFFIX,npmjs.org
   - DOMAIN-SUFFIX,octocaptcha.com
   - DOMAIN-SUFFIX,opensource.guide
   - DOMAIN-SUFFIX,repo.new

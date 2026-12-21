@@ -1,6 +1,6 @@
 # GitHub
 
-规则数：35（Mihomo）
+规则数：37（Mihomo）
 
 订阅地址：
 

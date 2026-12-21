@@ -1,8 +1,8 @@
 {
   "files": {
     "Loon/AI/AI.list": {
-      "lines": 66,
-      "sha256": "6bd801c5f157f0e90679c43b3b346f1aef124fd437454f3e1f102651c2e9669b"
+      "lines": 65,
+      "sha256": "3119e34c9449d1cf4c0d885e3fbe11077c2bef0587673378d029472a5e454f9e"
     },
     "Loon/AbemaTV/AbemaTV.list": {
       "lines": 21,
@@ -21,8 +21,8 @@
       "sha256": "0966b5adfd7899fd34bb222b106bb4a977d4004b8579bacd3f3259b3e895aa26"
     },
     "Loon/Anthropic/Anthropic.list": {
-      "lines": 20,
-      "sha256": "fc43a92a0e833db6b3dcb3ba6b6417fc08c1497874007a7bf43523944f05ea83"
+      "lines": 21,
+      "sha256": "70651c99a95bb352099e058556256583e5109453061c2686a2ad240f8ead34ca"
     },
     "Loon/Apple/Apple.list": {
       "lines": 10,
@@ -77,8 +77,8 @@
       "sha256": "8754e56820fb42d2c08855496acd829c9f04f7818021da38c7866731c138b618"
     },
     "Loon/GitHub/GitHub.list": {
-      "lines": 35,
-      "sha256": "6acca3024583ddafe661cd9bbe26dbfc3f0175d262231a5c620ae3b4e3e068f7"
+      "lines": 37,
+      "sha256": "1fe062ff735acaf4c56289300c2286cfb42a76d613967ea6d7f9e4343b61b5db"
     },
     "Loon/GlobalMedia/GlobalMedia.list": {
       "lines": 249,
@@ -133,8 +133,8 @@
       "sha256": "461e3fc42998ea5bd93ec2e1b35eaa292938ba426588f1a99970a01334736537"
     },
     "Loon/OpenAI/OpenAI.list": {
-      "lines": 22,
-      "sha256": "edbb3bbaebe4fafc94f84255c1e32fd919c46df0b54cead415815be0081ea685"
+      "lines": 20,
+      "sha256": "bf201e3395363950f893a22261f9f787afa9614c12f95522323c3ab2d5eadc2e"
     },
     "Loon/ParamountPlus/ParamountPlus.list": {
       "lines": 5,
@@ -201,8 +201,8 @@
       "sha256": "b594e1d7632be5efee258a478aa44fcb4db3f5e3186d020e7213a96a5779d264"
     },
     "Loon/Twitter/Twitter.list": {
-      "lines": 24,
-      "sha256": "7cf853786d6bf43915aac3cdfa50d85a35d0699627c5a5693e822127a5d8aaf8"
+      "lines": 23,
+      "sha256": "0c55f8db955fe0bb6abcc90da207ef22acc85ba8f3c589a90cd084c73ad792e1"
     },
     "Loon/Viki/Viki.list": {
       "lines": 1,
@@ -241,12 +241,12 @@
       "sha256": "6ae09b9214627c1124c52429460f931a23fb83b0fe06dcc90a5e091d70798a69"
     },
     "Mihomo/AI/AI.yaml": {
-      "lines": 67,
-      "sha256": "d336f6df9fc0d97fcdedba287f56216e83148470680ded5f8e4e0894b0dda3ad"
+      "lines": 66,
+      "sha256": "67fb1a543ae5a5b856d4157155eced4a8cc4d985a07fe3bc079bb3167a14ea03"
     },
     "Mihomo/AI/AI_Domain.yaml": {
-      "lines": 67,
-      "sha256": "c332bf9fcc054396a57d783bd8547daee0e856a41db5d7151b59c52ee7eefa5c"
+      "lines": 66,
+      "sha256": "b1e75d1ea0ab80cc2599d1d36f0600fdc6a478d62ac5f5c4df7a8d5b9438249e"
     },
     "Mihomo/AbemaTV/AbemaTV.yaml": {
       "lines": 22,
@@ -281,12 +281,12 @@
       "sha256": "e2e899210aa7bd12e4308f7bfdd472938602ff5d5e394c7dee36951be6c99710"
     },
     "Mihomo/Anthropic/Anthropic.yaml": {
-      "lines": 21,
-      "sha256": "f76baebd7bae3f981b218ae91cf62a3c2638943c91eda480283298e6dfb66427"
+      "lines": 22,
+      "sha256": "f114b99eb1559af0a192dc267213018b5859ab9beb067186b3879a0569ad9b2f"
     },
     "Mihomo/Anthropic/Anthropic_Domain.yaml": {
-      "lines": 21,
-      "sha256": "eaf0032ef23e49cb99e320abf9781b46d756420658ad0969cf8f88da59cff31a"
+      "lines": 22,
+      "sha256": "11e32f860e117eb8449c48edc09d26c1084f6c40c6fa0fd0153a69c892bda4be"
     },
     "Mihomo/Apple/Apple.yaml": {
       "lines": 11,
@@ -393,12 +393,12 @@
       "sha256": "7b74638748abe0e0b109cdd732d6f8da54ecbf4a96d344efccbd565f41b4866b"
     },
     "Mihomo/GitHub/GitHub.yaml": {
-      "lines": 36,
-      "sha256": "08316694ddfd392033f61d99cd28dd679bcc4f5e84fd4adb374fe650b61e94b1"
+      "lines": 38,
+      "sha256": "c65d83680c5b98ff40aa261e4904da1fe10af3b07235a2e725ad8aff6ebc1273"
     },
     "Mihomo/GitHub/GitHub_Domain.yaml": {
-      "lines": 36,
-      "sha256": "3430bdb0a0fdc408e547c38abbe0a5f359035080e5747efd9d94dc68315b9c5f"
+      "lines": 38,
+      "sha256": "6f137c0ab964aefb13b311be07bcd448f5355d51beda67639bf1a74d2cc0d059"
     },
     "Mihomo/GlobalMedia/GlobalMedia.yaml": {
       "lines": 250,
@@ -509,12 +509,12 @@
       "sha256": "c9a780399ed4a4bcb173f417c4e46334a6c3713068a6043510d20b9d550227d9"
     },
     "Mihomo/OpenAI/OpenAI.yaml": {
-      "lines": 23,
-      "sha256": "5a9236e899524fd01d10a7188c3fbce1d48bafc4377b2f3362c601dad4d7e142"
+      "lines": 21,
+      "sha256": "98347e6b82423c6abbba4a3e72529e9b01b6da79d92cc94a6213f6820e3a94c6"
     },
     "Mihomo/OpenAI/OpenAI_Domain.yaml": {
-      "lines": 23,
-      "sha256": "789ddc5f61ee84a510cd2bbd397f632b39d08051c113f4f752ef9cdaaa246372"
+      "lines": 21,
+      "sha256": "d70342bec59735c322967b0bb42177ec4c61431790b35a46dbd1364e93957916"
     },
     "Mihomo/ParamountPlus/ParamountPlus.yaml": {
       "lines": 6,
@@ -649,12 +649,12 @@
       "sha256": "b30c5a42d3dcef571ce38205146758857d2c59f3338edaa989f56a9a093d342e"
     },
     "Mihomo/Twitter/Twitter.yaml": {
-      "lines": 25,
-      "sha256": "c3890550d95a2dae501f53168da7351976906ebb8b54d5542f63d503b7593983"
+      "lines": 24,
+      "sha256": "d067cfa4a056d91db00f09c1101eeb1b94eeecb68a304853ede57ff0de22f44d"
     },
     "Mihomo/Twitter/Twitter_Domain.yaml": {
-      "lines": 25,
-      "sha256": "fbaa54066dd20ed59a081c7d5bb83d75ed734a505dc22dfe06ab110884a39a78"
+      "lines": 24,
+      "sha256": "7aafc9fa735a5aae3d6ac228c9f91bc6ea79c91ccba81e034fc27eca91241400"
     },
     "Mihomo/Viki/Viki.yaml": {
       "lines": 2,
@@ -729,8 +729,8 @@
       "sha256": "c1d305d58e7ba6ccbffb82204d0c784e62696668cce5ff011d912312a63408e4"
     },
     "QuantumultX/AI/AI.list": {
-      "lines": 66,
-      "sha256": "fedae4202a734069498d625ea994d3e1701b1f63af1dfb5f4507a74b993f1fe4"
+      "lines": 65,
+      "sha256": "eca91ec26d98dcc192f21fcf9f7d160c4163b335aa60dda9f5436fc8e36213ff"
     },
     "QuantumultX/AbemaTV/AbemaTV.list": {
       "lines": 21,
@@ -749,8 +749,8 @@
       "sha256": "b9a9cab0192f5ef71df5a2b3e9972bd1dfdfdc510a7f9040d0e5464046417e99"
     },
     "QuantumultX/Anthropic/Anthropic.list": {
-      "lines": 20,
-      "sha256": "914a91b05f11c4058cb43ac1fb17fcc0a97b35495a2b3e60f3a71f3bbf8f2492"
+      "lines": 21,
+      "sha256": "b14e8134ddd79f2c0e39b63ce3ba16c50d1d9bb27269803cd6704eadd67bbaf6"
     },
     "QuantumultX/Apple/Apple.list": {
       "lines": 10,
@@ -805,8 +805,8 @@
       "sha256": "bcb299d408b2e32fab4ae95636190a146e81d8df5130aff45843944cc981bc97"
     },
     "QuantumultX/GitHub/GitHub.list": {
-      "lines": 35,
-      "sha256": "dda086c38ca92c362b943ec0578222480062a2683db01d97edce3afe2885c5a6"
+      "lines": 37,
+      "sha256": "9834ed5b88fde63351972e4ab8a4ca407784fdc5ae24e0478b996c458ec244bd"
     },
     "QuantumultX/GlobalMedia/GlobalMedia.list": {
       "lines": 249,
@@ -861,8 +861,8 @@
       "sha256": "e57baed79c6760f7c28cb5b105b0697d48cced3b7781e11699ea2cbe0e64e281"
     },
     "QuantumultX/OpenAI/OpenAI.list": {
-      "lines": 22,
-      "sha256": "e2ba6b5350257391e545b3a34d2e48558665d8de0215020c5316c3ad226ccd42"
+      "lines": 20,
+      "sha256": "a07905a4a0df80ff81ae43f7d6dfc6d32701c087f98e287c14f5de5ec913efc8"
     },
     "QuantumultX/ParamountPlus/ParamountPlus.list": {
       "lines": 5,
@@ -929,8 +929,8 @@
       "sha256": "decfd464ac26ae5b39ed55a1402a9840db7af0c9d8153b90c91ed92c59c4971a"
     },
     "QuantumultX/Twitter/Twitter.list": {
-      "lines": 24,
-      "sha256": "241aaee8574f894725eb80762495293188eaa403cac96eb59f2ce4598e6a3e2a"
+      "lines": 23,
+      "sha256": "bea842281342b8bd1329714a32e54ac41ca68972f4caae4fa43f5d3b16b7e410"
     },
     "QuantumultX/Viki/Viki.list": {
       "lines": 1,
@@ -969,12 +969,12 @@
       "sha256": "a1691785cef4c8c6df770766ca345db12e79d80c5a7ad2c8e41985a0bd89fed5"
     },
     "Shadowrocket/AI/AI.list": {
-      "lines": 66,
-      "sha256": "494582b32988cd8d80d16f6a388a3450a06a4cb6571c5c3f9e1600c85b90c922"
+      "lines": 65,
+      "sha256": "7a7933e2e5066e3c4009757a74fc6f14c1bb1cef3c1c358de0ad76ebfba84b7a"
     },
     "Shadowrocket/AI/AI_Domain.list": {
-      "lines": 66,
-      "sha256": "d7991dba4c2ec36b9d025d90297613049125ed28436ca9d598785f276ebb9e89"
+      "lines": 65,
+      "sha256": "ca8203ed8e755d02dd9493295d2c143b4b6cd870137cfdf8ba323976f1afa765"
     },
     "Shadowrocket/AbemaTV/AbemaTV.list": {
       "lines": 21,
@@ -1009,12 +1009,12 @@
       "sha256": "c1d4fe4d489468a7523862c782fdc4a4585ca6c8c058015c5f1c70153105f781"
     },
     "Shadowrocket/Anthropic/Anthropic.list": {
-      "lines": 20,
-      "sha256": "bab1c8492a06434757a1bd40a6f15367e65fe042a2e9ea03b405a598e0e69706"
+      "lines": 21,
+      "sha256": "217e2d495caf46073416e8a623a8bde67f25c933bef382bc4280b336825c373b"
     },
     "Shadowrocket/Anthropic/Anthropic_Domain.list": {
-      "lines": 20,
-      "sha256": "1d07ad4a710de42a2de7ed9e7f28cb5de8172c717b83ee9c382817ea86ad3058"
+      "lines": 21,
+      "sha256": "7f6e04db64f3e80aca26f41c3467c8fa4b88bf529181db68f65f82eeedac21b3"
     },
     "Shadowrocket/Apple/Apple.list": {
       "lines": 10,
@@ -1121,12 +1121,12 @@
       "sha256": "f872d67822fd46e0be8f2e39f2ca228bf5e536c65c338cf8bd3980002cea209b"
     },
     "Shadowrocket/GitHub/GitHub.list": {
-      "lines": 35,
-      "sha256": "fc3d3be003d1adbf107c59ad8494565c7f873633c33464aba119cc261ba46e9e"
+      "lines": 37,
+      "sha256": "9572c35a52f62d9280213e3d8cfcd5e0b5032ad0353d35e64f984b4eba45c157"
     },
     "Shadowrocket/GitHub/GitHub_Domain.list": {
-      "lines": 35,
-      "sha256": "f28c5bd2d4eba58f5504995e791c78854f919612884eb5f15d3ee46816d7ceb1"
+      "lines": 37,
+      "sha256": "770c34c6d3e6352e91874381310a7827a3580458f495ad0d766d4034b7b7c1b3"
     },
     "Shadowrocket/GlobalMedia/GlobalMedia.list": {
       "lines": 249,
@@ -1233,12 +1233,12 @@
       "sha256": "f96df01b953b6b410f048377727cde195f2037a6801fc9c51a0c090b22bc9b58"
     },
     "Shadowrocket/OpenAI/OpenAI.list": {
-      "lines": 22,
-      "sha256": "11ff9e80b379ee4c35ce7e037a2f1330bf809674c9ee76b78bc9a24e8d3b5a26"
+      "lines": 20,
+      "sha256": "6bb949778a42ba6e1ef3e4695d23ebc8440d2d61e14c0c33cac5e699fa43d0d3"
     },
     "Shadowrocket/OpenAI/OpenAI_Domain.list": {
-      "lines": 22,
-      "sha256": "58de66526e2cc869fa38850105087cc2881d452a95b7bd6b9c787813bb6276fe"
+      "lines": 20,
+      "sha256": "cd1c713432cc46d20de81389d48a23ccc2fb3429f02ef0f559ca3d7561c745c0"
     },
     "Shadowrocket/ParamountPlus/ParamountPlus.list": {
       "lines": 5,
@@ -1369,12 +1369,12 @@
       "sha256": "2c587cfa1191753a1950b3fb26fe7e55f066af2dcdef7034631856074476a724"
     },
     "Shadowrocket/Twitter/Twitter.list": {
-      "lines": 24,
-      "sha256": "6e4b2260ea56658b1200b6e68fb39001d24fb1cbae71c61021c020dffdd7a7c8"
+      "lines": 23,
+      "sha256": "0c09493b56bda319eaf09c4762976a777e48849366a8e76951881b45b0b21f41"
     },
     "Shadowrocket/Twitter/Twitter_Domain.list": {
-      "lines": 24,
-      "sha256": "66651074826423ba5ca898d3c69ab41124129dd09777a89f3d9a5506ac2016f3"
+      "lines": 23,
+      "sha256": "28a907a6c2ab30ea234346c8dc0479758e1aa89422e9991f86849fa7d4565fdc"
     },
     "Shadowrocket/Viki/Viki.list": {
       "lines": 1,
@@ -1449,8 +1449,8 @@
       "sha256": "6e2e679b3c134c9017facc0399f6a10924e1f58c77b9e9778447a332ffe69ee7"
     },
     "SingBox/AI/AI.json": {
-      "lines": 66,
-      "sha256": "119b966c9e886af87fff34fb55463fb329999bf98bd4b2f63a9535253e6a06b0"
+      "lines": 65,
+      "sha256": "12fb72478f6cefead7db92c5306b1d0909772586f14c569266f4af15c4140f78"
     },
     "SingBox/AbemaTV/AbemaTV.json": {
       "lines": 21,
@@ -1469,8 +1469,8 @@
       "sha256": "e1f8df7a0277a88cfb792a920526fdb618dbfedacae09db9a22197bd649336ca"
     },
     "SingBox/Anthropic/Anthropic.json": {
-      "lines": 20,
-      "sha256": "3a7f5dec74d88fedc9aecc6997e02138a128b62185ca67cf1aa947109a32dc1b"
+      "lines": 21,
+      "sha256": "c5e69462a2e6fb6ec7254010086901ae1ba14431e927395b6350863ca11b9ab3"
     },
     "SingBox/Apple/Apple.json": {
       "lines": 10,
@@ -1525,8 +1525,8 @@
       "sha256": "aae465ea6aecc059387c0bc7dc12db30001dc5af639439a4aadf571521f9a5c4"
     },
     "SingBox/GitHub/GitHub.json": {
-      "lines": 35,
-      "sha256": "6d37802037895d7a2e8f7e91feeb6aeb9af6c3280624ed0261da21a994e5255b"
+      "lines": 37,
+      "sha256": "e8eae09fd2a4cc3d8aeec03cba11285e2e294ab355b9e48a6cdb2de52dd3ff81"
     },
     "SingBox/GlobalMedia/GlobalMedia.json": {
       "lines": 249,
@@ -1581,8 +1581,8 @@
       "sha256": "de14b9177569e007a85f9c489f3fc9c167b5612a4e32292751a15837a4906920"
     },
     "SingBox/OpenAI/OpenAI.json": {
-      "lines": 22,
-      "sha256": "7917257399d02f76c84c1ae4805b8cc51c44136c9c0f5db20d192ae04f67dc25"
+      "lines": 20,
+      "sha256": "aa4133f783514952d947f4653bb41029706fe139aca5342ef1c2dc5bfecd209e"
     },
     "SingBox/ParamountPlus/ParamountPlus.json": {
       "lines": 5,
@@ -1649,8 +1649,8 @@
       "sha256": "cfabd0463d7facd7a6bb1ff2b79c188a65d1c78374c4d9d21f1218e8904f91d1"
     },
     "SingBox/Twitter/Twitter.json": {
-      "lines": 24,
-      "sha256": "a19c8766b246590849cab6c0a91b70636059d7ec78334ffb1f457b2bb6ef0511"
+      "lines": 23,
+      "sha256": "6fe1fb2cc3d5751562d60a4f8b417dee8c338b735cbf34a1841baf3b68f6822f"
     },
     "SingBox/Viki/Viki.json": {
       "lines": 1,
@@ -1689,12 +1689,12 @@
       "sha256": "eaf4c4d4d427a7fd300f470e2528d1d9f6b001902badc180e69911eb042f5146"
     },
     "Surge/AI/AI.list": {
-      "lines": 66,
-      "sha256": "73709a6d7b0c1cbf14657abd31af340945ce18f61f14fbcf2363d960b54e202a"
+      "lines": 65,
+      "sha256": "a163ed23ca88f737924f3d2a58d2a236e7ad6e842b9515e08b2b04d11bd276a3"
     },
     "Surge/AI/AI_Domain.txt": {
-      "lines": 66,
-      "sha256": "c998c7196ac10709e2c9a1d0d364cf30552a936a95126013510a7f69a46fd80d"
+      "lines": 65,
+      "sha256": "12840f707c306a8a5179c06f39501edb034658357d55d0d4a42c7a3d2b7d0a93"
     },
     "Surge/AbemaTV/AbemaTV.list": {
       "lines": 21,
@@ -1729,12 +1729,12 @@
       "sha256": "2c96df53be71fda0c6d04021b6bc9be5f7726f18b1a87e738b1766670028d3f5"
     },
     "Surge/Anthropic/Anthropic.list": {
-      "lines": 20,
-      "sha256": "c5840b11373ae9414c9314d96cda73a452b54e2a6a4e3fa90d7b7542972bf6a8"
+      "lines": 21,
+      "sha256": "d00ef07a1a29278b83f563d833462b04b796af298d43393fc60ac7636ed455da"
     },
     "Surge/Anthropic/Anthropic_Domain.txt": {
-      "lines": 20,
-      "sha256": "421af366471ef5acc5dc1558dde709d7e28adc9656c8798ce8765ec2fbbedbfe"
+      "lines": 21,
+      "sha256": "7cc087575e5296fd72a06c33944517da7c566f3a54d7a569d24f7eb2a02bf17e"
     },
     "Surge/Apple/Apple.list": {
       "lines": 10,
@@ -1841,12 +1841,12 @@
       "sha256": "3a280c77c5676cf0175f978c905cf3637ec6965c98476db543604ec34928592d"
     },
     "Surge/GitHub/GitHub.list": {
-      "lines": 35,
-      "sha256": "a76779f67c086d6e983ecfae030d556326d5ab6e1b1ccf17c71907309fd3403e"
+      "lines": 37,
+      "sha256": "cca46901b4aedd15831ec26da8ec3e8814aee21372a2aefda7186a1c0dd4a7ae"
     },
     "Surge/GitHub/GitHub_Domain.txt": {
-      "lines": 35,
-      "sha256": "399f39fee4f8dac751ebce0c06cd8c255478e1b6d49cd40221ac1e3b8c485f4f"
+      "lines": 37,
+      "sha256": "9af08691d9509a4048aca43f1f5312490e14e26cd2ad4d81bdd60ee9d100b8c5"
     },
     "Surge/GlobalMedia/GlobalMedia.list": {
       "lines": 249,
@@ -1953,12 +1953,12 @@
       "sha256": "4190ba0c1daa01ffcebdb90283f8359a771cdbf320728a9b9dfbcbcdbae96039"
     },
     "Surge/OpenAI/OpenAI.list": {
-      "lines": 22,
-      "sha256": "9dcc6f4b0e34571f863067da8e7d0230e6853db03a5a512b58fc080ae77674a9"
+      "lines": 20,
+      "sha256": "e954b0aaad6fccb3848c8bd570a95f219cb85ad9c058375cfb9f8fee03d4b38d"
     },
     "Surge/OpenAI/OpenAI_Domain.txt": {
-      "lines": 22,
-      "sha256": "64e4a2b6c685f6f90e7bed8b44b6b8639629037232fc5cf38c3932469739dd22"
+      "lines": 20,
+      "sha256": "923731b450fe2f3058ef1f4814570dc48d4fa355a7b2c781953cffe815bf0b51"
     },
     "Surge/ParamountPlus/ParamountPlus.list": {
       "lines": 5,
@@ -2089,12 +2089,12 @@
       "sha256": "f1cc9a38e67e40d4b3fb6fee418c4030944078083eef43ec0984666f3f44a56f"
     },
     "Surge/Twitter/Twitter.list": {
-      "lines": 24,
-      "sha256": "9f18ce9c8812c1f85f6155fc5b43d55b53b00398e39c1f963936fd8be16f93ca"
+      "lines": 23,
+      "sha256": "16a4020aa27d640a128a084aa24350f4e7f841df07bf94711d3f723a6f55e315"
     },
     "Surge/Twitter/Twitter_Domain.txt": {
-      "lines": 24,
-      "sha256": "bd014953bf273263e27d58234b93be0d9e6c3fc84591c6cf53d6d976cd92647e"
+      "lines": 23,
+      "sha256": "d4832f54c98c1964e4463d5270015e88e3fdb5472609a88493dfc19956a3bebc"
     },
     "Surge/Viki/Viki.list": {
       "lines": 1,
@@ -2169,5 +2169,5 @@
       "sha256": "ae07633d9566205a4c312233fff1fbd69a3a9105672fcf1761803ed27f673a9b"
     }
   },
-  "total_lines": 13161
+  "total_lines": 13152
 }

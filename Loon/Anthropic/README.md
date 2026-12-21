@@ -1,6 +1,6 @@
 # Anthropic
 
-规则数：20（Loon）
+规则数：21（Loon）
 
 订阅地址：
 

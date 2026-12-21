@@ -3,8 +3,6 @@
   "rules": [
     {
       "domain": [
-        "browser-intake-datadoghq.com",
-        "openai.qualtrics.com",
         "openaiapi-site.azureedge.net",
         "openaicom.imgix.net",
         "production-openaicom-storage.azureedge.net"

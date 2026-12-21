@@ -1,8 +1,7 @@
 # NAME: Twitter
 # CLIENT: QuantumultX
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 24
-host-suffix,ads-twitter.com,Twitter
+# TOTAL: 23
 host-suffix,cms-twdigitalassets.com,Twitter
 host-suffix,periscope.tv,Twitter
 host-suffix,pscp.tv,Twitter

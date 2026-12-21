@@ -1,9 +1,7 @@
 # NAME: OpenAI
 # CLIENT: QuantumultX
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 22
-host,browser-intake-datadoghq.com,OpenAI
-host,openai.qualtrics.com,OpenAI
+# TOTAL: 20
 host,openaiapi-site.azureedge.net,OpenAI
 host,openaicom.imgix.net,OpenAI
 host,production-openaicom-storage.azureedge.net,OpenAI

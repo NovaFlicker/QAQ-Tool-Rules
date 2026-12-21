@@ -1,6 +1,6 @@
 # OpenAI
 
-规则数：22（SingBox）
+规则数：20（SingBox）
 
 订阅地址：
 

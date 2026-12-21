@@ -1,6 +1,6 @@
 # OpenAI
 
-规则数：22（Shadowrocket）
+规则数：20（Shadowrocket）
 
 订阅地址：
 

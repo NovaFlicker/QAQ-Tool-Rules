@@ -1,6 +1,6 @@
 # GitHub
 
-规则数：35（Surge）
+规则数：37（Surge）
 
 订阅地址：
 

@@ -1,6 +1,6 @@
 # Twitter
 
-规则数：24（QuantumultX）
+规则数：23（QuantumultX）
 
 订阅地址：
 

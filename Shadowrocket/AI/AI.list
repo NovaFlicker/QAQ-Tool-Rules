@@ -1,13 +1,12 @@
 # NAME: AI
 # CLIENT: Shadowrocket
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 66
+# TOTAL: 65
 DOMAIN,aistudio.google.com
-DOMAIN,browser-intake-datadoghq.com
 DOMAIN,copilot.microsoft.com
 DOMAIN,gemini.google.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
-DOMAIN,openai.qualtrics.com
+DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,openaiapi-site.azureedge.net
 DOMAIN,openaicom.imgix.net
 DOMAIN,production-openaicom-storage.azureedge.net

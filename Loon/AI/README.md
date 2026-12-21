@@ -2,7 +2,7 @@
 
 聚合订阅，包含：AI、Anthropic、OpenAI（地区限定服务不并入聚合，见根 README）。
 
-规则数：66（Loon）
+规则数：65（Loon）
 
 订阅地址：
 

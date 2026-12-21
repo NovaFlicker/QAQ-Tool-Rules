@@ -1,6 +1,6 @@
 # GitHub
 
-规则数：35（Shadowrocket）
+规则数：37（Shadowrocket）
 
 订阅地址：
 

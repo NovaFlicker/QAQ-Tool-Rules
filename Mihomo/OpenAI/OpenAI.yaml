@@ -1,10 +1,8 @@
 # NAME: OpenAI
 # CLIENT: Mihomo
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 22
+# TOTAL: 20
 payload:
-  - DOMAIN,browser-intake-datadoghq.com
-  - DOMAIN,openai.qualtrics.com
   - DOMAIN,openaiapi-site.azureedge.net
   - DOMAIN,openaicom.imgix.net
   - DOMAIN,production-openaicom-storage.azureedge.net

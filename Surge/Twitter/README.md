@@ -1,6 +1,6 @@
 # Twitter
 
-规则数：24（Surge）
+规则数：23（Surge）
 
 订阅地址：
 

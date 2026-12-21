@@ -1,6 +1,6 @@
 # GitHub
 
-规则数：35（SingBox）
+规则数：37（SingBox）
 
 订阅地址：
 

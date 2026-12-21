@@ -1,14 +1,13 @@
 # NAME: AI
 # CLIENT: Mihomo domain
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 66
+# TOTAL: 65
 payload:
   - 'aistudio.google.com'
-  - 'browser-intake-datadoghq.com'
   - 'copilot.microsoft.com'
   - 'gemini.google.com'
   - 'http-intake.logs.us5.datadoghq.com'
-  - 'openai.qualtrics.com'
+  - 'o1158394.ingest.us.sentry.io'
   - 'openaiapi-site.azureedge.net'
   - 'openaicom.imgix.net'
   - 'production-openaicom-storage.azureedge.net'

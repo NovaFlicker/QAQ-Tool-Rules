@@ -1,7 +1,7 @@
 # NAME: GitHub
 # CLIENT: Surge
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 35
+# TOTAL: 37
 github-api.arkoselabs.com
 github-cloud.s3.amazonaws.com
 github-production-release-asset-2e65be.s3.amazonaws.com
@@ -33,6 +33,8 @@ github-production-user-asset-6210df.s3.amazonaws.com
 .githubusercontent.com
 .myoctocat.com
 .npm.community
+.npmjs.com
+.npmjs.org
 .octocaptcha.com
 .opensource.guide
 .repo.new

@@ -1,6 +1,6 @@
 # OpenAI
 
-规则数：22（Mihomo）
+规则数：20（Mihomo）
 
 订阅地址：
 

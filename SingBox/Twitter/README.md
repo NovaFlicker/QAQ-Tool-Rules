@@ -1,6 +1,6 @@
 # Twitter
 
-规则数：24（SingBox）
+规则数：23（SingBox）
 
 订阅地址：
 

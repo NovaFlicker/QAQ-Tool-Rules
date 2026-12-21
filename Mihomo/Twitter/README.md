@@ -1,6 +1,6 @@
 # Twitter
 
-规则数：24（Mihomo）
+规则数：23（Mihomo）
 
 订阅地址：
 

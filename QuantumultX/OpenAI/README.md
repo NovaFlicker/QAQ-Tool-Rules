@@ -1,6 +1,6 @@
 # OpenAI
 
-规则数：22（QuantumultX）
+规则数：20（QuantumultX）
 
 订阅地址：
 

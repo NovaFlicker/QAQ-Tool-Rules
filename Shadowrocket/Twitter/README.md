@@ -1,6 +1,6 @@
 # Twitter
 
-规则数：24（Shadowrocket）
+规则数：23（Shadowrocket）
 
 订阅地址：
 

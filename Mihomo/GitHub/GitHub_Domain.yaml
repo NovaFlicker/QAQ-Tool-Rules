@@ -1,7 +1,7 @@
 # NAME: GitHub
 # CLIENT: Mihomo domain
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 35
+# TOTAL: 37
 payload:
   - 'github-api.arkoselabs.com'
   - 'github-cloud.s3.amazonaws.com'
@@ -34,6 +34,8 @@ payload:
   - '.githubusercontent.com'
   - '.myoctocat.com'
   - '.npm.community'
+  - '.npmjs.com'
+  - '.npmjs.org'
   - '.octocaptcha.com'
   - '.opensource.guide'
   - '.repo.new'

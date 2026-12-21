@@ -1,9 +1,7 @@
 # NAME: OpenAI
 # CLIENT: Surge
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 22
-browser-intake-datadoghq.com
-openai.qualtrics.com
+# TOTAL: 20
 openaiapi-site.azureedge.net
 openaicom.imgix.net
 production-openaicom-storage.azureedge.net

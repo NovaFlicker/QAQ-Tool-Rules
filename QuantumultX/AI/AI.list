@@ -1,13 +1,12 @@
 # NAME: AI
 # CLIENT: QuantumultX
 # GENERATED: rule-generator-mvp (canonical source, do not edit)
-# TOTAL: 66
+# TOTAL: 65
 host,aistudio.google.com,AI
-host,browser-intake-datadoghq.com,AI
 host,copilot.microsoft.com,AI
 host,gemini.google.com,AI
 host,http-intake.logs.us5.datadoghq.com,AI
-host,openai.qualtrics.com,AI
+host,o1158394.ingest.us.sentry.io,AI
 host,openaiapi-site.azureedge.net,AI
 host,openaicom.imgix.net,AI
 host,production-openaicom-storage.azureedge.net,AI

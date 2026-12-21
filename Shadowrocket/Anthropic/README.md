@@ -1,6 +1,6 @@
 # Anthropic
 
-规则数：20（Shadowrocket）
+规则数：21（Shadowrocket）
 
 订阅地址：
 

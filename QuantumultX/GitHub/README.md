@@ -1,6 +1,6 @@
 # GitHub
 
-规则数：35（QuantumultX）
+规则数：37（QuantumultX）
 
 订阅地址：
 

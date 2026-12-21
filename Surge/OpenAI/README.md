@@ -1,6 +1,6 @@
 # OpenAI
 
-规则数：22（Surge）
+规则数：20（Surge）
 
 订阅地址：
 

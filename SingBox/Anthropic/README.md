@@ -1,6 +1,6 @@
 # Anthropic
 
-规则数：20（SingBox）
+规则数：21（SingBox）
 
 订阅地址：
 
